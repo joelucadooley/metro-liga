@@ -2,7 +2,7 @@
   "matchday": 28,
   "lastMatchDate": "2026-11-28",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-28T21:57:01.223256+00:00",
+  "updated": "2026-11-28T22:02:24.703111+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -118,7 +118,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby Paseo de la Castellana pares to line 8 platform in the direction of Aeropuerto T4 Out of ser",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Nuevos Ministerios. There is another escalator in the same d",
       "seasonPts": 28,
       "checks": 28,
       "wins": 0,
