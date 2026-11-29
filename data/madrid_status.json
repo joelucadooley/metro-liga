@@ -2,7 +2,7 @@
   "matchday": 29,
   "lastMatchDate": "2026-11-29",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-29T18:56:27.028015+00:00",
+  "updated": "2026-11-29T19:01:59.582878+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -22,7 +22,7 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of lifts: Lifts From entrance General Díaz Porlier to lobby Out of service due to check-up. Coming into service in the next hours. Services: Acc",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform on line 1 in the direction Pinar de Chamartin Out of service. We are examining",
       "seasonPts": 29,
       "checks": 29,
       "wins": 0,
@@ -54,7 +54,7 @@
     },
     "L4": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of line 10 platforms to corridor leading to line 5 platforms and lobby Santa Bárbara Out of service due t",
+      "description": "We regret to inform you of alterations in the operation of lifts: Lifts From entrance Glorieta de Bilbao semiesq. Luchana to lobby central Out of service due to check-up. Coming into service in the ne",
       "seasonPts": 29,
       "checks": 29,
       "wins": 0,
