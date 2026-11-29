@@ -2,11 +2,11 @@
   "matchday": 29,
   "lastMatchDate": "2026-11-29",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-29T17:06:34.568835+00:00",
+  "updated": "2026-11-29T17:11:44.592287+00:00",
   "lines": {
     "L1": {
-      "severity": "minor",
-      "description": "Elevator failure Acceso Paseo Ciudadela y andén destino Aeroport/ Riba-roja de Túria Station Alameda Elevator failure Andén destino Marítim Station Alameda Elevator failure Andén destinos Aeroport / Torrent Avinguda y Rafelbunyol Station València Sud",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 81,
       "checks": 29,
       "wins": 26,
