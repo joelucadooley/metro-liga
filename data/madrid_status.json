@@ -2,11 +2,11 @@
   "matchday": 29,
   "lastMatchDate": "2026-11-29",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-29T16:56:30.693431+00:00",
+  "updated": "2026-11-29T17:02:01.924176+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Walkways From lobby Interchange to hallway for lines 1, 9 and 10 Out of service due to check-up. Coming into servi",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway leading to platforms Out of service. We are examining the reasons for the stop. S",
       "seasonPts": 29,
       "checks": 29,
       "wins": 0,
@@ -22,7 +22,7 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Interchange to lobby Out of service. We are examining the reasons for the stop. Services:",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform on line 1 in the direction Pinar de Chamartin Out of service. We are examining",
       "seasonPts": 29,
       "checks": 29,
       "wins": 0,
