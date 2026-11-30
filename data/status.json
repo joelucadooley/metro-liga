@@ -2,10 +2,10 @@
   "matchday": 30,
   "lastMatchDate": "2026-11-30",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-30T12:36:06.646031+00:00",
+  "updated": "2026-11-30T12:41:04.872922+00:00",
   "lines": {
     "L1": {
-      "severity": "incident",
+      "severity": "minor",
       "description": "to: Until 14/12/2026, the escalator that connects the platform direction Fondo to the Palomar hall at Torras i Bages station, temporarily out of service due to improvement works. · Enllaç tancat: From today, and until December 30th, the connection halls between both plattforms at L1, and the ones connecting both plattforma al L3 at Catalunya station, are closed due to improvement works.",
       "seasonPts": 29,
       "checks": 30,
