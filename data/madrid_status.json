@@ -2,7 +2,7 @@
   "matchday": 30,
   "lastMatchDate": "2026-11-30",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-30T19:56:33.926860+00:00",
+  "updated": "2026-11-30T20:01:58.344298+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -54,7 +54,7 @@
     },
     "L4": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of lifts: Lifts From entrance Glorieta de Bilbao semiesq. Luchana to lobby central Out of service. We are examining the reasons for the stop. Se",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of line 10 platforms to corridor leading to line 5 platforms and lobby Santa Bárbara Out of service due t",
       "seasonPts": 30,
       "checks": 30,
       "wins": 0,
@@ -70,7 +70,7 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance La Corbeta esq. La Rioja to lobby Out of service. We are examining the reasons for the stop. S",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform hallways to platform in the direction of Casa de Campo Out of service due to check-up. Coming into servi",
       "seasonPts": 30,
       "checks": 30,
       "wins": 0,
