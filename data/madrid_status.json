@@ -2,7 +2,7 @@
   "matchday": 30,
   "lastMatchDate": "2026-11-30",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-30T13:11:37.785639+00:00",
+  "updated": "2026-11-30T13:16:37.020701+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -102,7 +102,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Honduras to lobby Out of service due to repair works. Expected date of coming into servic",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Doctor Fleming to lobby Out of service due to improvement works. Expected date of coming",
       "seasonPts": 30,
       "checks": 30,
       "wins": 0,
