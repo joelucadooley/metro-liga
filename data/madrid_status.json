@@ -2,7 +2,7 @@
   "matchday": 30,
   "lastMatchDate": "2026-11-30",
   "lastResetMonth": "2026-11",
-  "updated": "2026-11-30T08:41:39.548983+00:00",
+  "updated": "2026-11-30T08:46:44.228163+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -166,7 +166,7 @@
     },
     "L11": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby Marcelo Usera to hallway for platforms on line 6 and hallway platforms on line 11 Waiting f",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Walkways From corridor of line 11 platforms to corridor leading to line 6 platforms Waiting for information. Servi",
       "seasonPts": 38,
       "checks": 30,
       "wins": 4,
