@@ -2,11 +2,11 @@
   "matchday": 1,
   "lastMatchDate": "2026-12-01",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-01T16:11:53.243350+00:00",
+  "updated": "2026-12-01T16:21:40.146484+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "Elevator failure Acceso Paseo Ciudadela y andén destino Aeroport/ Riba-roja de Túria Station Alameda Elevator failure Andén destino Marítim Station Alameda Elevator failure Andén destinos Aeroport / Torrent Avinguda y Rafelbunyol Station Patraix Elev",
+      "description": "Elevator failure Andén destinos Aeroport / Torrent Avinguda y Rafelbunyol Station Safranar Elevator failure Andén destino Torrent Avinguda / Castelló Station Mislata Elevator failure Acceso Av. Gregorio Gea, 42 Station Empalme Elevator failure Andén ",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
