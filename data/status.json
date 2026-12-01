@@ -2,7 +2,7 @@
   "matchday": 1,
   "lastMatchDate": "2026-12-01",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-01T22:54:35.282975+00:00",
+  "updated": "2026-12-01T23:01:35.926253+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -17,7 +17,7 @@
       ]
     },
     "L2": {
-      "severity": "minor",
+      "severity": "clear",
       "description": null,
       "seasonPts": 1,
       "checks": 1,
