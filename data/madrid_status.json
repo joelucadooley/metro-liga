@@ -2,11 +2,11 @@
   "matchday": 1,
   "lastMatchDate": "2026-12-01",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-01T11:56:18.682437+00:00",
+  "updated": "2026-12-01T12:02:36.494868+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby Interchange (Renfe) to hallway for lines 1, 2 and 3. There is another escalator in the same",
+      "description": "We regret to inform you of alterations in the operation of lifts: Lifts From entrance General Martínez Campos to lobby Martínez Campos Out of service due to check-up. Coming into service in the next h",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -18,7 +18,7 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Paseo de Ginebra to lobby Out of service due to check-up. Coming into service in the next",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby Interchange (Renfe) to hallway for lines 1, 2 and 3. There is another escalator in the same",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
