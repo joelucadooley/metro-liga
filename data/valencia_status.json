@@ -2,11 +2,11 @@
   "matchday": 1,
   "lastMatchDate": "2026-12-01",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-01T17:46:48.057108+00:00",
+  "updated": "2026-12-01T17:51:46.367651+00:00",
   "lines": {
     "L1": {
-      "severity": "minor",
-      "description": "Elevator failure Andén destinos Aeroport / Torrent Avinguda y Rafelbunyol Station Safranar Elevator failure Andén destino Torrent Avinguda / Castelló Station Mislata Elevator failure Acceso Av. Gregorio Gea, 42 Station Empalme Elevator failure Andén ",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
