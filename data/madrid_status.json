@@ -1,150 +1,114 @@
 {
-  "matchday": 30,
-  "lastMatchDate": "2026-11-30",
-  "lastResetMonth": "2026-11",
-  "updated": "2026-11-30T23:56:39.896767+00:00",
+  "matchday": 1,
+  "lastMatchDate": "2026-12-01",
+  "lastResetMonth": "2026-12",
+  "updated": "2026-12-01T00:02:04.447772+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From line corridors to Interchange lobby Out of service due to check-up. Coming into service in the nex",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L2": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby to hallway leading to platforms on line 6 Out of service due to check-up. Coming into service in the next",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L3": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform 2 in the direction of Juan de la Cierva Waiting for information. Services: Acces",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L4": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From corridor of lobby Alberto Aguilera and corridor of line 4 platforms to line 6 platform in the dire",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L5": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of line 5 and line 6 platforms to platform 2 on line 6 in the direction of Avda. de América Out of servic",
-      "seasonPts": 30,
-      "checks": 30,
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Alcántara to hallway leading to platforms on line 6 Out of service. We are examining the reasons for the st",
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L6": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 90,
-      "checks": 30,
-      "wins": 30,
+      "seasonPts": 3,
+      "checks": 1,
+      "wins": 1,
       "draws": 0,
       "losses": 0,
       "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
         "W"
       ]
     },
     "L7": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway for platforms Out of service due to check-up. Coming into service in the next ho",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L8": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Bulevar de Castellana to lobby Centro Comercial-Renfe. There is another lift in the same locat",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L9": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Puerta de Arganda Waiting for information. Services: Accessi",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
@@ -152,63 +116,47 @@
       "severity": "incident",
       "description": "Service disruption reported",
       "seasonPts": 0,
-      "checks": 30,
+      "checks": 1,
       "wins": 0,
       "draws": 0,
-      "losses": 30,
+      "losses": 1,
       "recentForm": [
-        "L",
-        "L",
-        "L",
-        "L",
         "L"
       ]
     },
     "L11": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From central platform on line 6 to hallway leading to platform to line 6, to hallway leading to platfor",
-      "seasonPts": 38,
-      "checks": 30,
-      "wins": 4,
-      "draws": 26,
+      "seasonPts": 1,
+      "checks": 1,
+      "wins": 0,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     },
     "L12": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 90,
-      "checks": 30,
-      "wins": 30,
+      "seasonPts": 3,
+      "checks": 1,
+      "wins": 1,
       "draws": 0,
       "losses": 0,
       "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
         "W"
       ]
     },
     "R": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform 2 on line 6 in the direction of Argüelles and platform on line 10 in the direct",
-      "seasonPts": 30,
-      "checks": 30,
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 30,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
         "D"
       ]
     }

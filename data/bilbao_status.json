@@ -1,38 +1,30 @@
 {
-  "matchday": 30,
-  "lastMatchDate": "2026-11-30",
-  "lastResetMonth": "2026-11",
-  "updated": "2026-11-30T23:57:01.426472+00:00",
+  "matchday": 1,
+  "lastMatchDate": "2026-12-01",
+  "lastResetMonth": "2026-12",
+  "updated": "2026-12-01T00:02:23.125465+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 90,
-      "checks": 30,
-      "wins": 30,
+      "seasonPts": 3,
+      "checks": 1,
+      "wins": 1,
       "draws": 0,
       "losses": 0,
       "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
         "W"
       ]
     },
     "L2": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 90,
-      "checks": 30,
-      "wins": 30,
+      "seasonPts": 3,
+      "checks": 1,
+      "wins": 1,
       "draws": 0,
       "losses": 0,
       "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
         "W"
       ]
     }
