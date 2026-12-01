@@ -2,11 +2,11 @@
   "matchday": 1,
   "lastMatchDate": "2026-12-01",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-01T07:31:55.942419+00:00",
+  "updated": "2026-12-01T07:36:43.688287+00:00",
   "lines": {
     "L1": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "Elevator failure Andén destinos Aeroport / Torrent Avinguda y Rafelbunyol Station Roses Elevator failure Station Aragó Elevator failure Acceso Av de Aragón, 32 Station Patraix Elevator failure Andén destino Lliria / Bétera Start your next route",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
