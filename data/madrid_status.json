@@ -2,7 +2,7 @@
   "matchday": 1,
   "lastMatchDate": "2026-12-01",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-01T12:41:47.100490+00:00",
+  "updated": "2026-12-01T12:46:41.243449+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -90,7 +90,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Bulevar de Castellana to lobby Centro Comercial-Renfe. There is another lift in the same locat",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Centro Comercial corridor line 6 to platform 2 line 6 in the direction of Republica Argentina Out",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
