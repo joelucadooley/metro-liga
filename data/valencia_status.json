@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T17:36:21.831125+00:00",
+  "updated": "2026-12-02T18:09:56.401123+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -44,8 +44,8 @@
       ]
     },
     "L4": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "Elevator failure Andén destino Marítim Station Jesús Elevator failure Andén destino Torrent Avinguda /Castelló Station Faitanar Elevator failure Start your next route My trips Timetables and planner Stations",
       "seasonPts": 6,
       "checks": 2,
       "wins": 2,
@@ -57,8 +57,8 @@
       ]
     },
     "L5": {
-      "severity": "minor",
-      "description": "Elevator failure Andén destino Marítim Station Alameda Elevator failure Andén destino Marítim Station Jesús Elevator failure Andén destino Torrent Avinguda /Castelló Start your next route My trips Timetables and planner Stations",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 6,
       "checks": 2,
       "wins": 2,
