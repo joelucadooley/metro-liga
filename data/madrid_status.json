@@ -2,11 +2,11 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T11:26:25.658041+00:00",
+  "updated": "2026-12-02T11:32:25.088049+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Pinar de Chamartín Out of service. We are examining the reas",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From platform on line 10 in the direction of Puerta del Sur to intermediate level and hallway leading",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -58,7 +58,7 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of lifts: Lifts From entrance Albarracín to lobby Out of service. We are examining the reasons for the stop. Services: Accessible station Lifts",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Casa De Campo Waiting for information. Services: Accessible stati",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -110,7 +110,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of lobby Manuel Montilla to platform in the direction of Paco de Lucía Out of service. We are examining t",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of lobby Manuel Montilla to platform in the direction of Paco de Lucía Waiting for information. Services:",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -136,7 +136,7 @@
     },
     "L11": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Walkways From corridor of line 11 platforms to corridor leading to line 6 platforms Out of service due to check-up",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to entrance Avda. Carabanchel Alto Out of service due to repair works. Expected date of comi",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
