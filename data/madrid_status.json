@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T09:26:19.577836+00:00",
+  "updated": "2026-12-02T09:31:46.992570+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -162,7 +162,7 @@
     },
     "R": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform 1 on line 6 in the direction of Puerta del Ángel and platform on line 10 in the",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Paseo de la Florida to platform 1 on line 6 in the direction of Puerta del Ángel and platform on",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
