@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T15:24:01.154618+00:00",
+  "updated": "2026-12-02T15:28:47.793558+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -110,7 +110,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway leading to platforms on lines 8 and 9 Out of service due to repair works. Expect",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Puerta de Arganda Out of service. We are examining the reas",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
