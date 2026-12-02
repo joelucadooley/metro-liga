@@ -2,11 +2,11 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T13:41:36.132489+00:00",
+  "updated": "2026-12-02T13:50:04.124007+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From platform on line 10 in the direction of Puerta del Sur to intermediate level and hallway leading",
+      "description": "We regret to inform you of alterations in the operation of lifts: Lifts From entrance General Martínez Campos to lobby Martínez Campos Out of service due to repair works. Expected date of coming into",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -32,7 +32,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform central Out of service due to repair works. Expected date of coming into service: 02-",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Tertulia to lobby Out of service due to repair works. Expected date of coming into servic",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
