@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T12:03:12.377410+00:00",
+  "updated": "2026-12-02T12:07:23.135117+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -44,8 +44,8 @@
       ]
     },
     "L4": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of line 10 platforms to corridor leading to line 5 platforms and lobby Santa Bárbara Out of service due t",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
