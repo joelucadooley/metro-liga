@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T09:41:29.975128+00:00",
+  "updated": "2026-12-02T09:46:40.734450+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -18,8 +18,8 @@
       ]
     },
     "L2": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Principe de Vergara of lobby Principe de Vergara to corridor leading of Lines 2 and 9. There i",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -84,7 +84,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Hospital del Henares Out of service due to check-up. Coming into",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Estadio Metropolitano Out of service. We are examining the r",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -97,7 +97,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway leading to platforms on lines 8 and 9 Waiting for information. Services: Accessi",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Agustín de Betancourt to lobby Orense Out of service due to check-up. Coming into service",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
