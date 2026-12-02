@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T20:41:35.251072+00:00",
+  "updated": "2026-12-02T20:47:10.516388+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -84,7 +84,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Estadio Metropolitano Out of service. We are examining the reason",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform line 7b Hospital del Henares Out of service due to check-up. Coming into service in t",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
