@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T16:14:48.260637+00:00",
+  "updated": "2026-12-02T16:21:27.722642+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -58,7 +58,7 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "Elevator failure Andén destino Marítim Station Alameda Elevator failure Andén destino Marítim Station Av. del Cid Elevator failure Acceso Av del Cid, 76 Station Machado Elevator failure Acceso C/ Emilio Baró, 85 Station",
+      "description": "Elevator failure Andén destino Marítim Station Alameda Elevator failure Andén destino Marítim Station Machado Elevator failure Acceso C/ Emilio Baró, 85 Station Jesús Elevator failure Andén destino Torrent Avinguda /Castelló Start your next route",
       "seasonPts": 6,
       "checks": 2,
       "wins": 2,
