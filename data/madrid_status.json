@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T11:56:23.045559+00:00",
+  "updated": "2026-12-02T12:03:12.377410+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -44,8 +44,8 @@
       ]
     },
     "L4": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of line 10 platforms to corridor leading to line 5 platforms and lobby Santa Bárbara Out of service due t",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -84,7 +84,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Hospital del Henares Out of service. We are examining the reasons",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Estadio Metropolitano Out of service. We are examining the r",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
