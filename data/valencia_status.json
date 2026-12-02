@@ -2,7 +2,7 @@
   "matchday": 2,
   "lastMatchDate": "2026-12-02",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-02T20:06:36.591698+00:00",
+  "updated": "2026-12-02T20:15:02.814823+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -45,7 +45,7 @@
     },
     "L4": {
       "severity": "minor",
-      "description": "Elevator failure Andén destino Marítim Station Jesús Elevator failure Andén destino Torrent Avinguda /Castelló Station Faitanar Elevator failure Station Àngel Guimerà Elevator failure Acceso Gran Vía Fernando el Católico Start your next route",
+      "description": "Elevator failure Andén destino Marítim Station Jesús Elevator failure Andén destino Torrent Avinguda /Castelló Station Faitanar Elevator failure Start your next route My trips Timetables and planner Stations",
       "seasonPts": 6,
       "checks": 2,
       "wins": 2,
