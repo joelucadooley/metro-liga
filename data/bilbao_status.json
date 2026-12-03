@@ -2,11 +2,11 @@
   "matchday": 3,
   "lastMatchDate": "2026-12-03",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-03T18:02:48.619133+00:00",
+  "updated": "2026-12-03T18:12:06.901254+00:00",
   "lines": {
     "L1": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "N DATA Issue: Due to technical reasons, delays in L1 towards Etxebarri towards Search Search home Metro Bilbao network Map and network status Map of the network status Lines and zone maps Use the map to find out about the stations, lines and areas of",
       "seasonPts": 9,
       "checks": 3,
       "wins": 3,
