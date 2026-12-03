@@ -2,7 +2,7 @@
   "matchday": 3,
   "lastMatchDate": "2026-12-03",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-03T13:56:34.148764+00:00",
+  "updated": "2026-12-03T14:02:37.142665+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -118,7 +118,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of lobby Sánchez Pacheco to platform in the direction of Puerta de Arganda Out of service due to repair w",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of lobby Manuel Montilla to platform in the direction of Puerta de Arganda Out of service. We are examini",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
