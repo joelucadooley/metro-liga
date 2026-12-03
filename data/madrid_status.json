@@ -2,7 +2,7 @@
   "matchday": 3,
   "lastMatchDate": "2026-12-03",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-03T19:11:41.033814+00:00",
+  "updated": "2026-12-03T19:17:01.102963+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -34,7 +34,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Avda. del Casar to lobby Out of service. We are examining the reasons for the stop. Servi",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Avda. del Casar to lobby Out of service due to check-up. Coming into service in the next",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
