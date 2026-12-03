@@ -2,7 +2,7 @@
   "matchday": 3,
   "lastMatchDate": "2026-12-03",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-03T20:56:38.348740+00:00",
+  "updated": "2026-12-03T21:02:16.819458+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -145,8 +145,8 @@
       ]
     },
     "L11": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Plaza Elíptica Out of service due to check-up. Coming into s",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
