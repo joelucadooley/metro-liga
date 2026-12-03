@@ -2,11 +2,11 @@
   "matchday": 3,
   "lastMatchDate": "2026-12-03",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-03T16:26:32.356604+00:00",
+  "updated": "2026-12-03T16:31:54.589472+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From platform 1 of Line 1 to platform 2 of Line 5 Out of service due to repair works. Expected date of comin",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform central on line 1 in the direction of Valdecarros and platform central on line 4 in t",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
@@ -20,7 +20,7 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Las Rosas Out of service. We are examining the reasons for the st",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Puerta del Sol to lobby Mayor Out of service. We are examining the reasons for the stop. Escal",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
@@ -118,7 +118,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Costa Brava to lobby Out of service. We are examining the reasons for the stop. Services:",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Costa Brava to lobby Out of service due to check-up. Coming into service in the next hour",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
