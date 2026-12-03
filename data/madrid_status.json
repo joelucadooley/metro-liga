@@ -2,7 +2,7 @@
   "matchday": 3,
   "lastMatchDate": "2026-12-03",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-03T15:11:42.446798+00:00",
+  "updated": "2026-12-03T15:17:35.556441+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -19,8 +19,8 @@
       ]
     },
     "L2": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Las Rosas Out of service. We are examining the reasons for the st",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
