@@ -2,11 +2,11 @@
   "matchday": 4,
   "lastMatchDate": "2026-12-04",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-04T23:11:49.706521+00:00",
+  "updated": "2026-12-04T23:16:35.532633+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From platform 1 of Line 1 to platform 2 of Line 5 Out of service due to repair works. Expected date of comin",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From line corridors to Interchange lobby Out of service due to check-up. Coming into service in the nex",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -66,7 +66,7 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Velero of lobby Velero to lobby Out of service. We are examining the reasons for the stop",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Corbeta to lobby Out of service due to check-up. Coming into service in the next hours. S",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -96,7 +96,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Gonzalo de Córdoba to lobby Out of service. We are examining the reasons for the stop. Fr",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway for platforms Waiting for information. From entrance Gonzalo de Córdoba to lobby",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
