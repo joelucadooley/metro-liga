@@ -2,7 +2,7 @@
   "matchday": 4,
   "lastMatchDate": "2026-12-04",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-04T23:41:29.879794+00:00",
+  "updated": "2026-12-04T23:46:39.784368+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -185,8 +185,8 @@
       ]
     },
     "R": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform 2 on line 6 in the direction of Argüelles and platform on line 10 in the direct",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
