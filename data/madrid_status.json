@@ -2,7 +2,7 @@
   "matchday": 4,
   "lastMatchDate": "2026-12-04",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-04T17:56:48.960496+00:00",
+  "updated": "2026-12-04T18:01:57.612703+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -111,7 +111,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Bulevar de Castellana to lobby Centro Comercial-Renfe. There is another lift in the same locat",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Castellana to platform line 8 in the direction of Aeropuerto T4 and platform line 10 in the direc",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
