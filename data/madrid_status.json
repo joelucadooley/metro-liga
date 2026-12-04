@@ -2,7 +2,7 @@
   "matchday": 4,
   "lastMatchDate": "2026-12-04",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-04T05:26:27.930817+00:00",
+  "updated": "2026-12-04T05:36:29.828305+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -156,7 +156,7 @@
     },
     "L11": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of La Fortuna Out of service due to check-up. Coming into servi",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of La Fortuna Out of service. We are examining the reasons for",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -186,7 +186,7 @@
     },
     "R": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway and line 2 platform in the direction of Las Rosas Out of service due to check-up",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Paseo de la Florida to platform 1 on line 6 in the direction of Puerta del Ángel and platform on",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
