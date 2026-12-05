@@ -2,7 +2,7 @@
   "matchday": 5,
   "lastMatchDate": "2026-12-05",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-05T00:26:41.907406+00:00",
+  "updated": "2026-12-05T00:31:51.264497+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -102,7 +102,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway for platforms Waiting for information. From entrance Gonzalo de Córdoba to lobby",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway for platforms Waiting for information. Services: Accessible station Lifts Escala",
       "seasonPts": 5,
       "checks": 5,
       "wins": 0,
