@@ -2,7 +2,7 @@
   "matchday": 5,
   "lastMatchDate": "2026-12-05",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-05T15:56:55.294982+00:00",
+  "updated": "2026-12-05T16:01:52.382014+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -21,8 +21,8 @@
       ]
     },
     "L2": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby to hallway leading to platforms on line 6 Out of service due to check-up. Coming into service in the next",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 7,
       "checks": 5,
       "wins": 1,
