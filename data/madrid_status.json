@@ -2,11 +2,11 @@
   "matchday": 6,
   "lastMatchDate": "2026-12-06",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-06T06:22:18.936288+00:00",
+  "updated": "2026-12-06T06:26:39.752160+00:00",
   "lines": {
     "L1": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From corridor of line 10 platforms to corridor leading to line 1 platforms and lobby Barceló Out of ser",
+      "severity": "incident",
+      "description": "Service disruption reported",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
