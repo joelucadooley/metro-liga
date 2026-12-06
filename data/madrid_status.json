@@ -2,7 +2,7 @@
   "matchday": 6,
   "lastMatchDate": "2026-12-06",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-06T12:26:25.560197+00:00",
+  "updated": "2026-12-06T12:32:09.133828+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -21,8 +21,8 @@
       ]
     },
     "L2": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Principe de Vergara of lobby Principe de Vergara to corridor leading of Lines 2 and 9. There i",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 8,
       "checks": 6,
       "wins": 1,
