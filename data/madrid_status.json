@@ -2,11 +2,11 @@
   "matchday": 6,
   "lastMatchDate": "2026-12-06",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-06T11:56:25.617956+00:00",
+  "updated": "2026-12-06T12:01:54.927368+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Castellana to platform on line 1 in the direction of Pinar de Chamartín Out of service. We are ex",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From platform 1 of Line 1 to platform 2 of Line 5 Out of service due to check-up. Coming into service in the",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
