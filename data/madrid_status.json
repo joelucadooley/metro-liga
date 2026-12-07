@@ -2,11 +2,11 @@
   "matchday": 7,
   "lastMatchDate": "2026-12-07",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-07T15:56:46.745845+00:00",
+  "updated": "2026-12-07T16:02:16.072176+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Walkways From lobby Interchange to hallway for lines 1, 9 and 10 Out of service due to check-up. Coming into servi",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform on line 10 in the direction of Tres Olivos, to mezzanine and platform on line 1 in th",
       "seasonPts": 7,
       "checks": 7,
       "wins": 0,
