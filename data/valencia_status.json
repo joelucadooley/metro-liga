@@ -2,11 +2,11 @@
   "matchday": 7,
   "lastMatchDate": "2026-12-07",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-07T06:21:48.664012+00:00",
+  "updated": "2026-12-07T06:26:33.851204+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "Elevator failure Acceso Av Pio XII, 27 Station Àngel Guimerà Elevator failure Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim Station Nou d'Octubre Elevator failure Acceso Av del Cid, 124 Station Paiporta Elevator failure Andén d",
+      "description": "Elevator failure Acceso Av Pio XII, 27 Station Àngel Guimerà Elevator failure Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim Station Nou d'Octubre Elevator failure Acceso Av del Cid, 124 Station Empalme Elevator failure Andén de",
       "seasonPts": 19,
       "checks": 7,
       "wins": 6,
