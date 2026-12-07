@@ -2,11 +2,11 @@
   "matchday": 7,
   "lastMatchDate": "2026-12-07",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-07T08:11:32.932640+00:00",
+  "updated": "2026-12-07T08:16:33.530157+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From hallway of line 1 and lobby Barceló to hallway leading to line 10 platforms and platform in the di",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From platform 1 of Line 1 to platform 2 of Line 5 Out of service due to check-up. Coming into service in the",
       "seasonPts": 7,
       "checks": 7,
       "wins": 0,
