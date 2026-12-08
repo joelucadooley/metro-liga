@@ -2,7 +2,7 @@
   "matchday": 8,
   "lastMatchDate": "2026-12-08",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-08T17:11:30.554147+00:00",
+  "updated": "2026-12-08T17:17:14.752661+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -70,7 +70,7 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform hallways to platform in the direction of Casa de Campo Out of service. We are examining the reasons for",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform hallways to platform in the direction of Alameda de Osuna Waiting for information. Services: Escalators",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
