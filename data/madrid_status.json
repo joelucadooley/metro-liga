@@ -2,7 +2,7 @@
   "matchday": 8,
   "lastMatchDate": "2026-12-08",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-08T15:41:37.019946+00:00",
+  "updated": "2026-12-08T15:46:35.382383+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -134,7 +134,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Melchor Fernández Almagro to hallway leading to platforms Out of service due to repair works. Expected date",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform in the direction of Arganda del Rey to hallway leading to platforms to lobby Plaza Mondariz Out of serv",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
