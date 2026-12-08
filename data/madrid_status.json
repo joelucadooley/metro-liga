@@ -2,7 +2,7 @@
   "matchday": 8,
   "lastMatchDate": "2026-12-08",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-08T18:41:44.304526+00:00",
+  "updated": "2026-12-08T18:46:44.506575+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -21,8 +21,8 @@
       ]
     },
     "L2": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform on line 1 in the direction Pinar de Chamartin Out of service. We are examining",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 10,
       "checks": 8,
       "wins": 1,
