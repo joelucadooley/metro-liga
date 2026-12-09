@@ -2,10 +2,10 @@
   "matchday": 9,
   "lastMatchDate": "2026-12-09",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-09T01:31:16.294909+00:00",
+  "updated": "2026-12-09T01:35:56.055108+00:00",
   "lines": {
     "L1": {
-      "severity": "clear",
+      "severity": "incident",
       "description": null,
       "seasonPts": 11,
       "checks": 9,
@@ -21,7 +21,7 @@
       ]
     },
     "L2": {
-      "severity": "minor",
+      "severity": "incident",
       "description": null,
       "seasonPts": 23,
       "checks": 9,
@@ -37,7 +37,7 @@
       ]
     },
     "L3": {
-      "severity": "minor",
+      "severity": "incident",
       "description": null,
       "seasonPts": 9,
       "checks": 9,
@@ -53,7 +53,7 @@
       ]
     },
     "L4": {
-      "severity": "clear",
+      "severity": "incident",
       "description": null,
       "seasonPts": 11,
       "checks": 9,
@@ -69,7 +69,7 @@
       ]
     },
     "L5": {
-      "severity": "clear",
+      "severity": "incident",
       "description": null,
       "seasonPts": 11,
       "checks": 9,
@@ -149,7 +149,7 @@
       ]
     },
     "L11": {
-      "severity": "clear",
+      "severity": "incident",
       "description": null,
       "seasonPts": 27,
       "checks": 9,
