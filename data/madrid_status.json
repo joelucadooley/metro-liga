@@ -2,7 +2,7 @@
   "matchday": 9,
   "lastMatchDate": "2026-12-09",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-09T09:11:44.238323+00:00",
+  "updated": "2026-12-09T09:16:56.781311+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -22,7 +22,7 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From platform hallways to platform in the direction of Cuatro Caminos Out of service. We are examining",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From platform hallways to platform in the direction of Cuatro Caminos Waiting for information. Service",
       "seasonPts": 11,
       "checks": 9,
       "wins": 1,
@@ -118,7 +118,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Avda. de Logroño to lobby Out of service. We are examining the reasons for the stop. Serv",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Nuevos Ministerios. There is another lift in the same location Ou",
       "seasonPts": 9,
       "checks": 9,
       "wins": 0,
