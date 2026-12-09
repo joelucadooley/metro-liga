@@ -2,7 +2,7 @@
   "matchday": 9,
   "lastMatchDate": "2026-12-09",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-09T15:21:10.218756+00:00",
+  "updated": "2026-12-09T15:26:09.315070+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -38,7 +38,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "to: Until 17/12/2026, the escalator descending from the Numància entrance hall to the lower hall of Sants Estació station will be temporarily out of service due to improvement works. · Enllaç tancat: From today, and until December 30th, the connection halls between both plattforms at L1, and the ones connecting both plattforma al L3 at Catalunya station, are closed due to improvement works.",
+      "description": "to: Until 13 January, the escalator going up from the Trinitat Nova plattform at Palau Reial station is temporarily out of service due to improvement works. · to: Until 17/12/2026, the escalator descending from the Numància entrance hall to the lower hall of Sants Estació station will be temporarily out of service due to improvement works.",
       "seasonPts": 9,
       "checks": 9,
       "wins": 0,
