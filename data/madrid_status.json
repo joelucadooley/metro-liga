@@ -2,7 +2,7 @@
   "matchday": 9,
   "lastMatchDate": "2026-12-09",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-09T13:26:43.094194+00:00",
+  "updated": "2026-12-09T13:32:16.019579+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -102,7 +102,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Hospital del Henares Out of service. We are examining the reasons",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Plaza Guernica and Avda. San Sebastián to lobby Out of service. We are examining the reasons f",
       "seasonPts": 9,
       "checks": 9,
       "wins": 0,
