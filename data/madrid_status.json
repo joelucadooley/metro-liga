@@ -2,11 +2,11 @@
   "matchday": 10,
   "lastMatchDate": "2026-12-10",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-10T15:11:36.442472+00:00",
+  "updated": "2026-12-10T15:16:51.970091+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform on line 10 in the direction Tres Olivos Out of service. We are examining the rea",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform on line 10 in the direction Tres Olivos Out of service due to check-up. Coming i",
       "seasonPts": 10,
       "checks": 10,
       "wins": 0,
@@ -165,8 +165,8 @@
       ]
     },
     "L11": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Abrantes esq. Papagayo and Alfonso Martínez Conde to lobby Out of service due to repair works.",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 16,
       "checks": 10,
       "wins": 3,
