@@ -2,11 +2,11 @@
   "matchday": 10,
   "lastMatchDate": "2026-12-10",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-10T09:36:54.673693+00:00",
+  "updated": "2026-12-10T09:41:58.796286+00:00",
   "lines": {
     "L1": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "Elevator failure Acceso Av Pio XII, 27 Station Àngel Guimerà Elevator failure Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim Station Jesús Elevator failure Andén destino Torrent Avinguda /Castelló Station València Sud Elevator f",
       "seasonPts": 28,
       "checks": 10,
       "wins": 9,
