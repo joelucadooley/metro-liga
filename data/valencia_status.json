@@ -2,11 +2,11 @@
   "matchday": 11,
   "lastMatchDate": "2026-12-11",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-11T07:41:58.753995+00:00",
+  "updated": "2026-12-11T07:47:01.345357+00:00",
   "lines": {
     "L1": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "Elevator failure Andén destino Marítim Station Campanar Elevator failure Acceso Av Pio XII, 27 Station Àngel Guimerà Elevator failure Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim Station L'Alcúdia Elevator failure Andén destin",
       "seasonPts": 31,
       "checks": 11,
       "wins": 10,
