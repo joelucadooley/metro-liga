@@ -2,11 +2,11 @@
   "matchday": 12,
   "lastMatchDate": "2026-12-12",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-12T13:11:29.511323+00:00",
+  "updated": "2026-12-12T13:16:31.947254+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby Alberto Palacios to entrance Fuencarral/Gran Vía Waiting for information. Services: Accessib",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From platform 1 of Line 1 to platform 2 of Line 5 Out of service. We are examining the reasons for the stop.",
       "seasonPts": 12,
       "checks": 12,
       "wins": 0,
