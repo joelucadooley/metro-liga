@@ -1,16 +1,16 @@
 {
-  "matchday": 11,
-  "lastMatchDate": "2026-12-11",
+  "matchday": 12,
+  "lastMatchDate": "2026-12-12",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-11T23:56:25.319237+00:00",
+  "updated": "2026-12-12T00:02:02.028418+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From line corridors to Interchange lobby Out of service due to check-up. Coming into service in the nex",
-      "seasonPts": 11,
-      "checks": 11,
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
@@ -23,10 +23,10 @@
     "L2": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Las Rosas Out of service due to check-up. Coming into service in",
-      "seasonPts": 13,
-      "checks": 11,
+      "seasonPts": 14,
+      "checks": 12,
       "wins": 1,
-      "draws": 10,
+      "draws": 11,
       "losses": 0,
       "recentForm": [
         "D",
@@ -38,11 +38,11 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Valle de Tobalina to lobby Out of service. We are examining the reasons for the stop. Ser",
-      "seasonPts": 11,
-      "checks": 11,
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Valle de Tobalina to lobby Out of service. We are examining the reasons for the stop. Fro",
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
@@ -55,10 +55,10 @@
     "L4": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Alberto Aguilera esq. Gaztambide to lobby Alberto Aguilera Out of service due to check-up. Com",
-      "seasonPts": 11,
-      "checks": 11,
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
@@ -71,10 +71,10 @@
     "L5": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading from platforms on line 7 to platform central on line 7 Out of service. We are examinin",
-      "seasonPts": 11,
-      "checks": 11,
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
@@ -87,9 +87,9 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 33,
-      "checks": 11,
-      "wins": 11,
+      "seasonPts": 36,
+      "checks": 12,
+      "wins": 12,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -103,10 +103,10 @@
     "L7": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Estadio Metropolitano Out of service due to repair works. Ex",
-      "seasonPts": 11,
-      "checks": 11,
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
@@ -119,10 +119,10 @@
     "L8": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Castellana to platform line 8 in the direction of Aeropuerto T4 and platform line 10 in the direc",
-      "seasonPts": 11,
-      "checks": 11,
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
@@ -135,10 +135,10 @@
     "L9": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Herrera Oria to hallway leading to platforms Out of service. We are examining the reasons for the stop. Ser",
-      "seasonPts": 11,
-      "checks": 11,
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
@@ -152,10 +152,10 @@
       "severity": "incident",
       "description": "Service disruption reported",
       "seasonPts": 0,
-      "checks": 11,
+      "checks": 12,
       "wins": 0,
       "draws": 0,
-      "losses": 11,
+      "losses": 12,
       "recentForm": [
         "L",
         "L",
@@ -167,25 +167,25 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 17,
-      "checks": 11,
-      "wins": 3,
+      "seasonPts": 20,
+      "checks": 12,
+      "wins": 4,
       "draws": 8,
       "losses": 0,
       "recentForm": [
-        "D",
         "W",
         "W",
         "D",
-        "D"
+        "D",
+        "W"
       ]
     },
     "L12": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 33,
-      "checks": 11,
-      "wins": 11,
+      "seasonPts": 36,
+      "checks": 12,
+      "wins": 12,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -199,10 +199,10 @@
     "R": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform 2 on line 6 in the direction of Argüelles and platform on line 10 in the direct",
-      "seasonPts": 11,
-      "checks": 11,
+      "seasonPts": 12,
+      "checks": 12,
       "wins": 0,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "D",
