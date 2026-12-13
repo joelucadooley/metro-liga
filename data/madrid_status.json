@@ -2,7 +2,7 @@
   "matchday": 13,
   "lastMatchDate": "2026-12-13",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-13T07:56:29.977578+00:00",
+  "updated": "2026-12-13T08:01:59.917295+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -198,7 +198,7 @@
     },
     "R": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Paseo de la Florida to platform 1 on line 6 in the direction of Puerta del Ángel and platform on",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Plaza de Isabel II to lobby Out of service due to check-up. Coming into service in the next ho",
       "seasonPts": 13,
       "checks": 13,
       "wins": 0,
