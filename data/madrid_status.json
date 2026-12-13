@@ -2,11 +2,11 @@
   "matchday": 13,
   "lastMatchDate": "2026-12-13",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-13T06:56:50.287176+00:00",
+  "updated": "2026-12-13T07:02:09.843105+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From the Line 10 platform towards Tres Olivos to the Line 10 platform distributor corridor and access t",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From platform 1 in the direction of Guzmán el Bueno to hallway leading to platforms Out of service due",
       "seasonPts": 13,
       "checks": 13,
       "wins": 0,
@@ -134,7 +134,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Paco de Lucía Out of service due to check-up. Coming into se",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Paco de Lucía Waiting for information. Services: Accessible",
       "seasonPts": 12,
       "checks": 13,
       "wins": 0,
