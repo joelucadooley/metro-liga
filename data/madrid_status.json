@@ -2,11 +2,11 @@
   "matchday": 13,
   "lastMatchDate": "2026-12-13",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-13T06:11:42.266515+00:00",
+  "updated": "2026-12-13T06:17:00.970145+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From the platform of Line 10 towards Casa de Campo to the corridor distributor of platforms of Line 10",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From the Line 10 platform towards Tres Olivos to the Line 10 platform distributor corridor and access t",
       "seasonPts": 13,
       "checks": 13,
       "wins": 0,
