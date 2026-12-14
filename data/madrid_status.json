@@ -2,7 +2,7 @@
   "matchday": 14,
   "lastMatchDate": "2026-12-14",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T05:26:27.155871+00:00",
+  "updated": "2026-12-14T05:32:18.758700+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -22,7 +22,7 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Las Rosas Out of service due to check-up. Coming into servic",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From central platform of line 6 to hallway leading to platform Out of service due to check-up. Coming into service in",
       "seasonPts": 16,
       "checks": 14,
       "wins": 1,
@@ -118,7 +118,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Centro Comercial-Renfe to hallway leading to platforms on line 6. There is another lift in the sa",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby Renfe to entrances Centro Comercial and Renfe Out of service due to check-up. Coming into se",
       "seasonPts": 14,
       "checks": 14,
       "wins": 0,
