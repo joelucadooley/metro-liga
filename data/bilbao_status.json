@@ -2,7 +2,7 @@
   "matchday": 14,
   "lastMatchDate": "2026-12-14",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T09:46:58.895012+00:00",
+  "updated": "2026-12-14T09:51:56.849202+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -21,8 +21,8 @@
       ]
     },
     "L2": {
-      "severity": "minor",
-      "description": "Issue: Due to a person's indisposition, delays in L2 towards Etxebarri/Basauri. Search Search home Metro Bilbao network Map and network status Map of the network status Lines and zone maps Use the map to find out about the stations, lines and areas o",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 42,
       "checks": 14,
       "wins": 14,
