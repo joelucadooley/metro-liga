@@ -2,7 +2,7 @@
   "matchday": 14,
   "lastMatchDate": "2026-12-14",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T19:11:37.296595+00:00",
+  "updated": "2026-12-14T19:16:36.721567+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -134,7 +134,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform in the direction of Arganda del Rey to hallway leading to platforms to lobby Plaza Mondariz Out of serv",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform in the direction of Puerta de Arganda to hallway leading to platforms to lobby Fermín Caballero Out of",
       "seasonPts": 13,
       "checks": 14,
       "wins": 0,
