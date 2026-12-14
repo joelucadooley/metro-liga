@@ -2,7 +2,7 @@
   "matchday": 14,
   "lastMatchDate": "2026-12-14",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T15:56:33.046233+00:00",
+  "updated": "2026-12-14T16:02:36.572573+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -38,7 +38,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Moncloa Waiting for information. From lobby to platform in the di",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Santa Petronila to lobby Waiting for information. Services: Accessible station Lifts Esca",
       "seasonPts": 14,
       "checks": 14,
       "wins": 0,
@@ -70,7 +70,7 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading from platforms on line 7 to platform central on line 7 Out of service. We are examinin",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform hallways to platform in the direction of Casa de Campo Out of service due to check-up. Coming into servi",
       "seasonPts": 14,
       "checks": 14,
       "wins": 0,
