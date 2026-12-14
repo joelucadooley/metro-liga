@@ -2,7 +2,7 @@
   "matchday": 14,
   "lastMatchDate": "2026-12-14",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T16:16:44.574246+00:00",
+  "updated": "2026-12-14T16:27:33.460249+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -165,8 +165,8 @@
       ]
     },
     "L11": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Avda. Abrantes to lobby Out of service. We are examining the reasons for the stop. Services: A",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 24,
       "checks": 14,
       "wins": 5,
