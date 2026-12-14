@@ -2,7 +2,7 @@
   "matchday": 14,
   "lastMatchDate": "2026-12-14",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T21:51:38.320336+00:00",
+  "updated": "2026-12-14T22:01:28.436087+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -53,8 +53,8 @@
       ]
     },
     "L4": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Alberto Aguilera esq. Gaztambide to lobby Alberto Aguilera Out of service due to repair works.",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 14,
       "checks": 14,
       "wins": 0,
