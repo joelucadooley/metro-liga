@@ -2,11 +2,11 @@
   "matchday": 15,
   "lastMatchDate": "2026-12-15",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-15T20:27:06.065737+00:00",
+  "updated": "2026-12-15T20:32:20.321257+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform on line 10 in the direction of Tres Olivos, to mezzanine and platform on line 1 in th",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading on line 1-9-10 to platform on line 10 in the direction of Puerta del Sur Out of servic",
       "seasonPts": 15,
       "checks": 15,
       "wins": 0,
@@ -102,7 +102,7 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway for platforms Waiting for information. Services: Accessible station Lifts Escala",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway for platforms Waiting for information. From entrance Gonzalo de Córdoba to lobby",
       "seasonPts": 15,
       "checks": 15,
       "wins": 0,
