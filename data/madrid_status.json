@@ -2,7 +2,7 @@
   "matchday": 15,
   "lastMatchDate": "2026-12-15",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-15T09:02:22.803602+00:00",
+  "updated": "2026-12-15T09:06:32.998207+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -133,8 +133,8 @@
       ]
     },
     "L9": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform in the direction of Arganda del Rey to hallway leading to platforms to lobby Plaza Mondariz Out of serv",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 14,
       "checks": 15,
       "wins": 0,
@@ -149,8 +149,8 @@
       ]
     },
     "L10": {
-      "severity": "incident",
-      "description": "Service disruption reported",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 0,
       "checks": 15,
       "wins": 0,
@@ -165,8 +165,8 @@
       ]
     },
     "L11": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of La Fortuna Waiting for information. Services: Accessible sta",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 25,
       "checks": 15,
       "wins": 5,
@@ -197,8 +197,8 @@
       ]
     },
     "R": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform on line 2 in the direction of Cuatro Caminos and platform on line 5 in the direction",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 15,
       "checks": 15,
       "wins": 0,
