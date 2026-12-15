@@ -2,11 +2,11 @@
   "matchday": 15,
   "lastMatchDate": "2026-12-15",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-15T06:26:33.375449+00:00",
+  "updated": "2026-12-15T06:31:47.953814+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From platform on line 10 in the direction of Puerta del Sur to intermediate level and hallway leading",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From platform on line 9 in the direction of Paco de Lucía to hallway leading to platform to line 9, to",
       "seasonPts": 15,
       "checks": 15,
       "wins": 0,
@@ -38,7 +38,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Santa Petronila to lobby Out of service due to check-up. Coming into service in the next",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Legazpi to corridor leading to line 6 Out of service due to repair works. Expected date of coming",
       "seasonPts": 15,
       "checks": 15,
       "wins": 0,
