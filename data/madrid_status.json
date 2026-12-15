@@ -1,16 +1,16 @@
 {
-  "matchday": 14,
-  "lastMatchDate": "2026-12-14",
+  "matchday": 15,
+  "lastMatchDate": "2026-12-15",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T23:56:31.750866+00:00",
+  "updated": "2026-12-15T00:02:28.592368+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From line corridors to Interchange lobby Out of service due to check-up. Coming into service in the nex",
-      "seasonPts": 14,
-      "checks": 14,
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",
@@ -23,10 +23,10 @@
     "L2": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby to hallway leading to platforms on line 6 Out of service due to check-up. Coming into service in the next",
-      "seasonPts": 16,
-      "checks": 14,
+      "seasonPts": 17,
+      "checks": 15,
       "wins": 1,
-      "draws": 13,
+      "draws": 14,
       "losses": 0,
       "recentForm": [
         "D",
@@ -38,11 +38,11 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Tertulia to lobby Out of service due to check-up. Coming into service in the next hours.",
-      "seasonPts": 14,
-      "checks": 14,
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Legazpi to corridor leading to line 6 Out of service due to repair works. Expected date of coming",
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",
@@ -55,10 +55,10 @@
     "L4": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Alberto Aguilera esq. Gaztambide to lobby Alberto Aguilera Out of service. We are examining th",
-      "seasonPts": 14,
-      "checks": 14,
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",
@@ -71,10 +71,10 @@
     "L5": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform in the direction of Casa de Campo to lobby A. López Casero Out of service. We are examining the reasons",
-      "seasonPts": 14,
-      "checks": 14,
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",
@@ -87,9 +87,9 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 42,
-      "checks": 14,
-      "wins": 14,
+      "seasonPts": 45,
+      "checks": 15,
+      "wins": 15,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -103,10 +103,10 @@
     "L7": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Estadio Metropolitano Out of service. We are examining the r",
-      "seasonPts": 14,
-      "checks": 14,
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",
@@ -119,10 +119,10 @@
     "L8": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Centro Comercial-Renfe to hallway leading to platforms on line 6. There is another lift in the sa",
-      "seasonPts": 14,
-      "checks": 14,
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",
@@ -135,16 +135,16 @@
     "L9": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From platform in the direction of Arganda del Rey to hallway leading to platforms to lobby Plaza Mondariz Out of serv",
-      "seasonPts": 13,
-      "checks": 14,
+      "seasonPts": 14,
+      "checks": 15,
       "wins": 0,
-      "draws": 13,
+      "draws": 14,
       "losses": 1,
       "recentForm": [
         "D",
         "D",
-        "D",
         "L",
+        "D",
         "D"
       ]
     },
@@ -152,10 +152,10 @@
       "severity": "incident",
       "description": "Service disruption reported",
       "seasonPts": 0,
-      "checks": 14,
+      "checks": 15,
       "wins": 0,
       "draws": 0,
-      "losses": 14,
+      "losses": 15,
       "recentForm": [
         "L",
         "L",
@@ -167,25 +167,25 @@
     "L11": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From central platform on line 6 to hallway leading to platform to line 6, to hallway leading to platfor",
-      "seasonPts": 24,
-      "checks": 14,
+      "seasonPts": 25,
+      "checks": 15,
       "wins": 5,
-      "draws": 9,
+      "draws": 10,
       "losses": 0,
       "recentForm": [
         "D",
+        "W",
+        "W",
         "D",
-        "W",
-        "W",
         "D"
       ]
     },
     "L12": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 42,
-      "checks": 14,
-      "wins": 14,
+      "seasonPts": 45,
+      "checks": 15,
+      "wins": 15,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -199,10 +199,10 @@
     "R": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform on line 2 in the direction of Cuatro Caminos and platform on line 5 in the direction",
-      "seasonPts": 14,
-      "checks": 14,
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",

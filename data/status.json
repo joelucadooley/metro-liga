@@ -1,16 +1,16 @@
 {
-  "matchday": 14,
-  "lastMatchDate": "2026-12-14",
+  "matchday": 15,
+  "lastMatchDate": "2026-12-15",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-14T23:55:58.851903+00:00",
+  "updated": "2026-12-15T00:01:55.488474+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Enllaç tancat: From today, and until December 30th, the connection halls between both plattforms at L1, and the ones connecting both plattforma al L3 at Catalunya station, are closed due to improvement works. · Enllaç tancat: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work.",
-      "seasonPts": 16,
-      "checks": 14,
+      "seasonPts": 17,
+      "checks": 15,
       "wins": 1,
-      "draws": 13,
+      "draws": 14,
       "losses": 0,
       "recentForm": [
         "D",
@@ -23,9 +23,9 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 38,
-      "checks": 14,
-      "wins": 12,
+      "seasonPts": 41,
+      "checks": 15,
+      "wins": 13,
       "draws": 2,
       "losses": 0,
       "recentForm": [
@@ -39,10 +39,10 @@
     "L3": {
       "severity": "minor",
       "description": "to: Until 13 January, the escalator going up from the Trinitat Nova plattform at Palau Reial station is temporarily out of service due to improvement works. · to: Until 17/12/2026, the escalator descending from the Numància entrance hall to the lower hall of Sants Estació station will be temporarily out of service due to improvement works.",
-      "seasonPts": 14,
-      "checks": 14,
+      "seasonPts": 15,
+      "checks": 15,
       "wins": 0,
-      "draws": 14,
+      "draws": 15,
       "losses": 0,
       "recentForm": [
         "D",
@@ -55,10 +55,10 @@
     "L4": {
       "severity": "minor",
       "description": "Escales mecàniques fora de servei: Until 01/02/2027, the escalator from the platform direction La Pau to the lobby of the Verdaguer station (L4) temporarily out of service. · Escales mecàniques fora de servei: Until 01/02/2027, the escalator from the platform direction Trinitat Nova to the lobby of the Verdaguer station (L4) temporarily out of service.",
-      "seasonPts": 16,
-      "checks": 14,
+      "seasonPts": 17,
+      "checks": 15,
       "wins": 1,
-      "draws": 13,
+      "draws": 14,
       "losses": 0,
       "recentForm": [
         "D",
@@ -71,10 +71,10 @@
     "L5": {
       "severity": "minor",
       "description": "to: Until 12/01/2027, the escalator that connects the main hall of Carrer de Sants with the lower hall, at Badal station will be out of service due to maintenance work. · to: Until 12/01/2027, the escalator that connects the lower hall with the main hall of Carrer de Sants at Badal station will be out of service due to maintenance work.",
-      "seasonPts": 16,
-      "checks": 14,
+      "seasonPts": 17,
+      "checks": 15,
       "wins": 1,
-      "draws": 13,
+      "draws": 14,
       "losses": 0,
       "recentForm": [
         "D",
@@ -87,9 +87,9 @@
     "L9N": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 42,
-      "checks": 14,
-      "wins": 14,
+      "seasonPts": 45,
+      "checks": 15,
+      "wins": 15,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -103,9 +103,9 @@
     "L9S": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 42,
-      "checks": 14,
-      "wins": 14,
+      "seasonPts": 45,
+      "checks": 15,
+      "wins": 15,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -119,9 +119,9 @@
     "L10N": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 42,
-      "checks": 14,
-      "wins": 14,
+      "seasonPts": 45,
+      "checks": 15,
+      "wins": 15,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -135,9 +135,9 @@
     "L10S": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 42,
-      "checks": 14,
-      "wins": 14,
+      "seasonPts": 45,
+      "checks": 15,
+      "wins": 15,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -151,9 +151,9 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 42,
-      "checks": 14,
-      "wins": 14,
+      "seasonPts": 45,
+      "checks": 15,
+      "wins": 15,
       "draws": 0,
       "losses": 0,
       "recentForm": [
