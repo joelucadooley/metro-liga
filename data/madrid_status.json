@@ -2,7 +2,7 @@
   "matchday": 16,
   "lastMatchDate": "2026-12-16",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-16T21:51:31.873694+00:00",
+  "updated": "2026-12-16T22:02:54.225386+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -38,7 +38,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Santiago Amón to lobby Waiting for information. Services: Accessible station Lifts Escala",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Santa Petronila to lobby Waiting for information. Services: Accessible station Lifts Esca",
       "seasonPts": 16,
       "checks": 16,
       "wins": 0,
