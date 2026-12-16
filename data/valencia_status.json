@@ -2,7 +2,7 @@
   "matchday": 16,
   "lastMatchDate": "2026-12-16",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-16T17:17:12.428363+00:00",
+  "updated": "2026-12-16T17:22:13.124105+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -54,7 +54,7 @@
     },
     "L4": {
       "severity": "minor",
-      "description": "Elevator failure Andenes Station Jesús Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station Machado Elevator failure Acceso C/ Emilio Baró, 85 Station Faitanar Elevator failure Station",
+      "description": "Elevator failure Acceso Av de Aragón, 32 Station Jesús Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station Machado Elevator failure Acceso C/ Emilio Baró, 85 Station Faitanar Elevator failure Station",
       "seasonPts": 48,
       "checks": 16,
       "wins": 16,
