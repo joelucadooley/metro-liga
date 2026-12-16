@@ -2,7 +2,7 @@
   "matchday": 16,
   "lastMatchDate": "2026-12-16",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-16T11:56:43.468967+00:00",
+  "updated": "2026-12-16T12:02:05.219167+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -134,7 +134,7 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Puerta de Arganda Waiting for information. From lobby to pla",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Mirasierra to lobby Waiting for information. Services: Accessible station Lifts Escalator",
       "seasonPts": 15,
       "checks": 16,
       "wins": 0,
