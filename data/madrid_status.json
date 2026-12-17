@@ -2,7 +2,7 @@
   "matchday": 17,
   "lastMatchDate": "2026-12-17",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-17T16:11:42.527222+00:00",
+  "updated": "2026-12-17T16:16:58.866661+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -117,8 +117,8 @@
       ]
     },
     "L8": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to entrance Príncipe de Vergara impares-Plaza de República Dominicana Out of service. We are",
       "seasonPts": 17,
       "checks": 17,
       "wins": 0,
