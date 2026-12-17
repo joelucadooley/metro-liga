@@ -2,7 +2,7 @@
   "matchday": 17,
   "lastMatchDate": "2026-12-17",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-17T15:06:55.944960+00:00",
+  "updated": "2026-12-17T15:12:01.800039+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -38,7 +38,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station Colón Elevator failure Acceso C/ Colón, 33 Station Colón Elevator failure Andenes Station Nou d'Octubre Elevator failure Andén destino Rafelbunyol / Marítim Station",
+      "description": "Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station Colón Elevator failure Acceso C/ Colón, 33 Station Colón Elevator failure Andenes Station Nou d'Octubre Elevator failure Andén destino Rafelbunyol / Marítim Start your next route",
       "seasonPts": 17,
       "checks": 17,
       "wins": 0,
