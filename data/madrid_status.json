@@ -1,16 +1,16 @@
 {
-  "matchday": 16,
-  "lastMatchDate": "2026-12-16",
+  "matchday": 17,
+  "lastMatchDate": "2026-12-17",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-16T23:56:35.992323+00:00",
+  "updated": "2026-12-17T00:02:32.655911+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading on line 1-9-10 to platform on line 10 in the direction of Puerta del Sur Out of servic",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",
@@ -23,10 +23,10 @@
     "L2": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Las Rosas Waiting for information. Services: Accessible stat",
-      "seasonPts": 18,
-      "checks": 16,
+      "seasonPts": 19,
+      "checks": 17,
       "wins": 1,
-      "draws": 15,
+      "draws": 16,
       "losses": 0,
       "recentForm": [
         "D",
@@ -39,10 +39,10 @@
     "L3": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Legazpi to corridor leading to line 6 Out of service. We are examining the reasons for the stop.",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",
@@ -55,10 +55,10 @@
     "L4": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading From platforms on line 6 and corridor leading on line 3 to platform 2 on line 6 in the",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",
@@ -71,10 +71,10 @@
     "L5": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Canillejas to hallway leading to platforms Out of service. We are examining the reasons for the stop. Servi",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",
@@ -87,9 +87,9 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 48,
-      "checks": 16,
-      "wins": 16,
+      "seasonPts": 51,
+      "checks": 17,
+      "wins": 17,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -103,10 +103,10 @@
     "L7": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway for platforms Waiting for information. Services: Accessible station Lifts Escala",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",
@@ -119,10 +119,10 @@
     "L8": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Centro Comercial-Renfe to hallway leading to platforms on line 6. There is another lift in the sa",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",
@@ -135,14 +135,14 @@
     "L9": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Melchor Fernández Almagro to hallway leading to platforms Out of service due to repair works. Expected date",
-      "seasonPts": 15,
-      "checks": 16,
+      "seasonPts": 16,
+      "checks": 17,
       "wins": 0,
-      "draws": 15,
+      "draws": 16,
       "losses": 1,
       "recentForm": [
-        "D",
         "L",
+        "D",
         "D",
         "D",
         "D"
@@ -152,10 +152,10 @@
       "severity": "incident",
       "description": "Service disruption reported",
       "seasonPts": 0,
-      "checks": 16,
+      "checks": 17,
       "wins": 0,
       "draws": 0,
-      "losses": 16,
+      "losses": 17,
       "recentForm": [
         "L",
         "L",
@@ -167,14 +167,14 @@
     "L11": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From central platform on line 6 to hallway leading to platform to line 6, to hallway leading to platfor",
-      "seasonPts": 26,
-      "checks": 16,
+      "seasonPts": 27,
+      "checks": 17,
       "wins": 5,
-      "draws": 11,
+      "draws": 12,
       "losses": 0,
       "recentForm": [
         "W",
-        "W",
+        "D",
         "D",
         "D",
         "D"
@@ -183,9 +183,9 @@
     "L12": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 48,
-      "checks": 16,
-      "wins": 16,
+      "seasonPts": 51,
+      "checks": 17,
+      "wins": 17,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -199,10 +199,10 @@
     "R": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform 2 on line 6 in the direction of Argüelles and platform on line 10 in the direct",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",

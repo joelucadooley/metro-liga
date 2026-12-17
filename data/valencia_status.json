@@ -1,31 +1,31 @@
 {
-  "matchday": 16,
-  "lastMatchDate": "2026-12-16",
+  "matchday": 17,
+  "lastMatchDate": "2026-12-17",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-16T23:56:48.401231+00:00",
+  "updated": "2026-12-17T00:02:44.329878+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 38,
-      "checks": 16,
-      "wins": 11,
+      "seasonPts": 41,
+      "checks": 17,
+      "wins": 12,
       "draws": 5,
       "losses": 0,
       "recentForm": [
         "D",
         "D",
         "D",
-        "D",
+        "W",
         "W"
       ]
     },
     "L2": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 48,
-      "checks": 16,
-      "wins": 16,
+      "seasonPts": 51,
+      "checks": 17,
+      "wins": 17,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -39,10 +39,10 @@
     "L3": {
       "severity": "minor",
       "description": "Commercial services Environmental management and quality Contractor's profile Accessibility notices Here you can check for any changes in the service provided by our metro lines and the tram. Station Alameda Elevator failure Acceso Paseo Ciudadela y ",
-      "seasonPts": 16,
-      "checks": 16,
+      "seasonPts": 17,
+      "checks": 17,
       "wins": 0,
-      "draws": 16,
+      "draws": 17,
       "losses": 0,
       "recentForm": [
         "D",
@@ -55,25 +55,25 @@
     "L4": {
       "severity": "minor",
       "description": "Elevator failure Andén destino Marítim Station Aragó Elevator failure Acceso Av de Aragón, 32 Station Jesús Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station Faitanar Elevator failure Station",
-      "seasonPts": 48,
-      "checks": 16,
+      "seasonPts": 49,
+      "checks": 17,
       "wins": 16,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
       "recentForm": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "D"
       ]
     },
     "L5": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 48,
-      "checks": 16,
-      "wins": 16,
+      "seasonPts": 51,
+      "checks": 17,
+      "wins": 17,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -87,9 +87,9 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 48,
-      "checks": 16,
-      "wins": 16,
+      "seasonPts": 51,
+      "checks": 17,
+      "wins": 17,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -103,9 +103,9 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 48,
-      "checks": 16,
-      "wins": 16,
+      "seasonPts": 51,
+      "checks": 17,
+      "wins": 17,
       "draws": 0,
       "losses": 0,
       "recentForm": [
