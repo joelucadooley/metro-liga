@@ -2,11 +2,11 @@
   "matchday": 17,
   "lastMatchDate": "2026-12-17",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-17T07:51:54.688649+00:00",
+  "updated": "2026-12-17T07:56:53.372352+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "Elevator failure Acceso Av de Aragón, 32 Station Beniferri Elevator failure Acceso Av de las Cortes Valencianas, 35 Station Jesús Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station València Sud Elevator failure Andén destino Lliria / Bé",
+      "description": "Elevator failure Andén destino Marítim Station Aragó Elevator failure Acceso Av de Aragón, 32 Station Beniferri Elevator failure Acceso Av de las Cortes Valencianas, 35 Station València Sud Elevator failure Andén destino Lliria / Bétera Start your ne",
       "seasonPts": 41,
       "checks": 17,
       "wins": 12,
