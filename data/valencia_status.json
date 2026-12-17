@@ -2,7 +2,7 @@
   "matchday": 17,
   "lastMatchDate": "2026-12-17",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-17T01:22:16.080636+00:00",
+  "updated": "2026-12-17T01:26:37.187882+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -54,7 +54,7 @@
     },
     "L4": {
       "severity": "minor",
-      "description": "Elevator failure Andén destino Marítim Station Aragó Elevator failure Acceso Av de Aragón, 32 Station Jesús Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station Faitanar Elevator failure Station",
+      "description": "Elevator failure Andén destino Marítim Station Aragó Elevator failure Acceso Av de Aragón, 32 Station Faitanar Elevator failure Station Beniferri Elevator failure Acceso Av de las Cortes Valencianas, 35 Start your next route",
       "seasonPts": 49,
       "checks": 17,
       "wins": 16,
