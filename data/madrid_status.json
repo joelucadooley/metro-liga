@@ -2,7 +2,7 @@
   "matchday": 18,
   "lastMatchDate": "2026-12-18",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-18T08:11:39.211855+00:00",
+  "updated": "2026-12-18T08:16:39.209953+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -54,7 +54,7 @@
     },
     "L4": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading From platforms on line 6 and corridor leading on line 3 to platform 2 on line 6 in the",
+      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of line 10 platforms to corridor leading to line 5 platforms and lobby Santa Bárbara Out of service due t",
       "seasonPts": 18,
       "checks": 18,
       "wins": 0,
