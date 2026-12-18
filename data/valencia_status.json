@@ -2,7 +2,7 @@
   "matchday": 18,
   "lastMatchDate": "2026-12-18",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-18T17:02:23.994557+00:00",
+  "updated": "2026-12-18T17:07:09.099514+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
@@ -53,8 +53,8 @@
       ]
     },
     "L4": {
-      "severity": "minor",
-      "description": "Elevator failure Acceso Av de las Cortes Valencianas, 35 Station Jesús Elevator failure Acceso C/ Mora de Rubielos, 7 y andenes Station Patraix Elevator failure Andén destino Torrent Avinguda / Castelló Station Faitanar Elevator failure Station",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 52,
       "checks": 18,
       "wins": 17,
