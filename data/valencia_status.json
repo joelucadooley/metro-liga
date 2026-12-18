@@ -1,21 +1,21 @@
 {
-  "matchday": 17,
-  "lastMatchDate": "2026-12-17",
+  "matchday": 18,
+  "lastMatchDate": "2026-12-18",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-17T23:56:41.556750+00:00",
+  "updated": "2026-12-18T00:02:26.324892+00:00",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 41,
-      "checks": 17,
-      "wins": 12,
+      "seasonPts": 44,
+      "checks": 18,
+      "wins": 13,
       "draws": 5,
       "losses": 0,
       "recentForm": [
         "D",
         "D",
-        "D",
+        "W",
         "W",
         "W"
       ]
@@ -23,9 +23,9 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 51,
-      "checks": 17,
-      "wins": 17,
+      "seasonPts": 54,
+      "checks": 18,
+      "wins": 18,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -39,9 +39,9 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 17,
-      "checks": 17,
-      "wins": 0,
+      "seasonPts": 20,
+      "checks": 18,
+      "wins": 1,
       "draws": 17,
       "losses": 0,
       "recentForm": [
@@ -49,31 +49,31 @@
         "D",
         "D",
         "D",
-        "D"
+        "W"
       ]
     },
     "L4": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 49,
-      "checks": 17,
-      "wins": 16,
+      "seasonPts": 52,
+      "checks": 18,
+      "wins": 17,
       "draws": 1,
       "losses": 0,
       "recentForm": [
         "W",
         "W",
         "W",
-        "W",
-        "D"
+        "D",
+        "W"
       ]
     },
     "L5": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 51,
-      "checks": 17,
-      "wins": 17,
+      "seasonPts": 54,
+      "checks": 18,
+      "wins": 18,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -87,9 +87,9 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 51,
-      "checks": 17,
-      "wins": 17,
+      "seasonPts": 54,
+      "checks": 18,
+      "wins": 18,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -103,9 +103,9 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 51,
-      "checks": 17,
-      "wins": 17,
+      "seasonPts": 54,
+      "checks": 18,
+      "wins": 18,
       "draws": 0,
       "losses": 0,
       "recentForm": [
