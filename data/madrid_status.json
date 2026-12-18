@@ -2,7 +2,7 @@
   "matchday": 18,
   "lastMatchDate": "2026-12-18",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-18T19:16:54.626178+00:00",
+  "updated": "2026-12-18T19:22:54.138759+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -69,8 +69,8 @@
       ]
     },
     "L5": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Canillejas to hallway leading to platforms Out of service due to repair works. Expected date of coming into",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 18,
       "checks": 18,
       "wins": 0,
