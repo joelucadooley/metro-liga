@@ -2,7 +2,7 @@
   "matchday": 19,
   "lastMatchDate": "2026-12-19",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-19T16:11:38.057038+00:00",
+  "updated": "2026-12-19T16:16:33.799465+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -118,7 +118,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Emigrantes eq. Arequipa to lobby Out of service. We are examining the reasons for the stop. Se",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Castellana to lobby Castellana. There is another lift in the same location Out of service. We",
       "seasonPts": 19,
       "checks": 19,
       "wins": 0,
