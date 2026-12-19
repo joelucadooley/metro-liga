@@ -2,7 +2,7 @@
   "matchday": 19,
   "lastMatchDate": "2026-12-19",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-19T12:11:39.832854+00:00",
+  "updated": "2026-12-19T12:16:36.047090+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -166,7 +166,7 @@
     },
     "L11": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Marcelo Usera esq. Paseo de Santa Maria de la Cabeza to lobby Marcelo Usera Out of service. We",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Avda. de los Poblados to lobby Out of service. We are examining the reasons for the stop. Serv",
       "seasonPts": 31,
       "checks": 19,
       "wins": 6,
