@@ -2,7 +2,7 @@
   "matchday": 20,
   "lastMatchDate": "2026-12-20",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-20T16:41:44.053118+00:00",
+  "updated": "2026-12-20T16:46:46.021809+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -198,7 +198,7 @@
     },
     "R": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Plaza de Isabel II to lobby Out of service due to check-up. Coming into service in the next ho",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Plaza de Isabel II to lobby Out of service. We are examining the reasons for the stop. Service",
       "seasonPts": 20,
       "checks": 20,
       "wins": 0,
