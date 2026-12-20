@@ -1,16 +1,16 @@
 {
-  "matchday": 19,
-  "lastMatchDate": "2026-12-19",
+  "matchday": 20,
+  "lastMatchDate": "2026-12-20",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-19T23:56:56.704163+00:00",
+  "updated": "2026-12-20T00:02:09.402389+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to central platform on line 1 in the direction of Valdecarros and central platform on line 4",
-      "seasonPts": 19,
-      "checks": 19,
+      "seasonPts": 20,
+      "checks": 20,
       "wins": 0,
-      "draws": 19,
+      "draws": 20,
       "losses": 0,
       "recentForm": [
         "D",
@@ -23,10 +23,10 @@
     "L2": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of lifts: Lifts From entrance General Díaz Porlier to lobby Out of service due to improvement works. Expected date of coming into service: 23-12",
-      "seasonPts": 21,
-      "checks": 19,
+      "seasonPts": 22,
+      "checks": 20,
       "wins": 1,
-      "draws": 18,
+      "draws": 19,
       "losses": 0,
       "recentForm": [
         "D",
@@ -39,10 +39,10 @@
     "L3": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform 2 in the direction of Juan de la Cierva Waiting for information. Services: Accessible",
-      "seasonPts": 19,
-      "checks": 19,
+      "seasonPts": 20,
+      "checks": 20,
       "wins": 0,
-      "draws": 19,
+      "draws": 20,
       "losses": 0,
       "recentForm": [
         "D",
@@ -55,10 +55,10 @@
     "L4": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From hallway of line 10 platforms to corridor leading to line 5 platforms and lobby Santa Bárbara Out of service due t",
-      "seasonPts": 19,
-      "checks": 19,
+      "seasonPts": 20,
+      "checks": 20,
       "wins": 0,
-      "draws": 19,
+      "draws": 20,
       "losses": 0,
       "recentForm": [
         "D",
@@ -71,10 +71,10 @@
     "L5": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Canillejas to hallway leading to platforms Out of service due to check-up. Coming into service in the next",
-      "seasonPts": 19,
-      "checks": 19,
+      "seasonPts": 20,
+      "checks": 20,
       "wins": 0,
-      "draws": 19,
+      "draws": 20,
       "losses": 0,
       "recentForm": [
         "D",
@@ -87,9 +87,9 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 57,
-      "checks": 19,
-      "wins": 19,
+      "seasonPts": 60,
+      "checks": 20,
+      "wins": 20,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -103,10 +103,10 @@
     "L7": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Doctor Fleming together Parque Doctor Fleming to lobby Out of service. We are examining the re",
-      "seasonPts": 19,
-      "checks": 19,
+      "seasonPts": 20,
+      "checks": 20,
       "wins": 0,
-      "draws": 19,
+      "draws": 20,
       "losses": 0,
       "recentForm": [
         "D",
@@ -119,10 +119,10 @@
     "L8": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Walkways From hallway Renfe to hallway leading to line 10 in the direction of Tres Olivos and line 8 in the dire",
-      "seasonPts": 19,
-      "checks": 19,
+      "seasonPts": 20,
+      "checks": 20,
       "wins": 0,
-      "draws": 19,
+      "draws": 20,
       "losses": 0,
       "recentForm": [
         "D",
@@ -135,10 +135,10 @@
     "L9": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Melchor Fernández Almagro to hallway leading to platforms Waiting for information. From platform in the dir",
-      "seasonPts": 18,
-      "checks": 19,
+      "seasonPts": 19,
+      "checks": 20,
       "wins": 0,
-      "draws": 18,
+      "draws": 19,
       "losses": 1,
       "recentForm": [
         "D",
@@ -152,10 +152,10 @@
       "severity": "incident",
       "description": "Service disruption reported",
       "seasonPts": 0,
-      "checks": 19,
+      "checks": 20,
       "wins": 0,
       "draws": 0,
-      "losses": 19,
+      "losses": 20,
       "recentForm": [
         "L",
         "L",
@@ -167,25 +167,25 @@
     "L11": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Avda. de los Poblados to lobby Out of service. We are examining the reasons for the stop. Serv",
-      "seasonPts": 31,
-      "checks": 19,
+      "seasonPts": 32,
+      "checks": 20,
       "wins": 6,
-      "draws": 13,
+      "draws": 14,
       "losses": 0,
       "recentForm": [
         "D",
         "D",
         "D",
-        "D",
-        "W"
+        "W",
+        "D"
       ]
     },
     "L12": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 57,
-      "checks": 19,
-      "wins": 19,
+      "seasonPts": 60,
+      "checks": 20,
+      "wins": 20,
       "draws": 0,
       "losses": 0,
       "recentForm": [
@@ -199,10 +199,10 @@
     "R": {
       "severity": "minor",
       "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Renfe to platform 2 on line 6 in the direction of Argüelles and platform on line 10 in the direct",
-      "seasonPts": 19,
-      "checks": 19,
+      "seasonPts": 20,
+      "checks": 20,
       "wins": 0,
-      "draws": 19,
+      "draws": 20,
       "losses": 0,
       "recentForm": [
         "D",
