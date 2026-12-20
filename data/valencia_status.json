@@ -2,11 +2,11 @@
   "matchday": 20,
   "lastMatchDate": "2026-12-20",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-20T18:16:55.073183+00:00",
+  "updated": "2026-12-20T18:22:22.023334+00:00",
   "lines": {
     "L1": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "Commercial services Environmental management and quality Contractor's profile Accessibility notices Here you can check for any changes in the service provided by our metro lines and the tram. Station Beniferri Elevator failure Acceso Av de las Cortes",
       "seasonPts": 50,
       "checks": 20,
       "wins": 15,
