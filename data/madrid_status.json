@@ -2,7 +2,7 @@
   "matchday": 20,
   "lastMatchDate": "2026-12-20",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-20T13:06:33.488845+00:00",
+  "updated": "2026-12-20T13:12:06.067822+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -133,8 +133,8 @@
       ]
     },
     "L9": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Melchor Fernández Almagro to hallway leading to platforms Waiting for information. From platform in the dir",
+      "severity": "incident",
+      "description": "Service disruption reported",
       "seasonPts": 19,
       "checks": 20,
       "wins": 0,
