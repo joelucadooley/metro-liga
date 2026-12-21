@@ -2,11 +2,11 @@
   "matchday": 21,
   "lastMatchDate": "2026-12-21",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-21T20:11:35.121207+00:00",
+  "updated": "2026-12-21T20:17:30.817204+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From line corridors to Interchange lobby Out of service due to repair works. Expected date of coming in",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading on line 1-9-10 to platform on line 9 in the direction of Paco de Lucía Out of service",
       "seasonPts": 21,
       "checks": 21,
       "wins": 0,
