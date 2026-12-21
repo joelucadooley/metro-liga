@@ -2,7 +2,7 @@
   "matchday": 21,
   "lastMatchDate": "2026-12-21",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-21T10:26:39.314472+00:00",
+  "updated": "2026-12-21T10:32:11.222808+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -165,8 +165,8 @@
       ]
     },
     "L11": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Walkways From corridor of line 11 platforms to corridor leading to line 6 platforms Out of service. We are examini",
+      "severity": "clear",
+      "description": null,
       "seasonPts": 33,
       "checks": 21,
       "wins": 6,
