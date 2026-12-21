@@ -2,7 +2,7 @@
   "matchday": 21,
   "lastMatchDate": "2026-12-21",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-21T23:26:32.857744+00:00",
+  "updated": "2026-12-21T23:31:56.681455+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -166,7 +166,7 @@
     },
     "L11": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From central platform on line 6 to hallway leading to platform to line 6, to hallway leading to platfor",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading from platforms on Line 6 to platform 1 in the direction Usera Out of service. We are e",
       "seasonPts": 33,
       "checks": 21,
       "wins": 6,
