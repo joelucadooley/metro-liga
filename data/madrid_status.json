@@ -2,7 +2,7 @@
   "matchday": 21,
   "lastMatchDate": "2026-12-21",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-21T08:41:45.161958+00:00",
+  "updated": "2026-12-21T08:47:01.334773+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -118,7 +118,7 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Emigrantes eq. Arequipa to lobby Out of service. We are examining the reasons for the stop. Se",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From corridor leading on lines 6-8-10 y Renfe to platform line 10 in the direction of Puerta del Sur Out of",
       "seasonPts": 21,
       "checks": 21,
       "wins": 0,
