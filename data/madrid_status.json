@@ -2,7 +2,7 @@
   "matchday": 21,
   "lastMatchDate": "2026-12-21",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-21T00:33:01.130886+00:00",
+  "updated": "2026-12-21T00:36:31.998651+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -53,8 +53,8 @@
       ]
     },
     "L4": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From corridor of lobby Alberto Aguilera and corridor of line 4 platforms to line 6 platform in the dire",
       "seasonPts": 21,
       "checks": 21,
       "wins": 0,
