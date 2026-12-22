@@ -29,7 +29,7 @@ def read(browser, local, **_):
     page.goto(URL, wait_until="domcontentloaded", timeout=30_000)
     page.wait_for_selector("table.tablahorarios td.HRdato", timeout=25_000)
     board = parse(page.content())
-    return {"GRN_L1": judge_board(board) if local.hour in WATCH else closed()}
+    return {"GRN_L1": judge_board(board, open_now=local.hour in WATCH)}
 
 
 def parse(html):
@@ -45,9 +45,13 @@ def parse(html):
     return board
 
 
-def judge_board(board):
+def judge_board(board, open_now=True):
     # The last stop never shows times: every tram there is about to turn round.
     line = board[:-1]
+    if all(served for _, served in line):
+        return clear()
+    if not open_now:  # early or late, empty stops only mean the service is starting or ending
+        return closed()
     if not any(served for _, served in line):
         raise Unreadable("the departure board is empty")
 

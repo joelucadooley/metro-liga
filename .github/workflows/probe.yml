@@ -25,7 +25,17 @@ jobs:
           playwright install chromium --with-deps > /dev/null
       - run: python -m unittest discover tests
       - run: time python scripts/update.py
-      - run: python scripts/check_sources.py || true
-      - run: |
-          cat data/segunda_status.json
-          wc -c data/*.json
+      - name: Sevilla's lifts, whatever the time
+        run: |
+          cat > scripts/try_lifts.py <<'PY'
+          import json, time
+          from playwright.sync_api import sync_playwright
+          from cities import sevilla
+          with sync_playwright() as p:
+              page = p.chromium.launch().new_context(locale="en-GB").new_page()
+              page.goto(sevilla.URL, wait_until="domcontentloaded"); page.wait_for_timeout(3000)
+              t = time.time(); devices = sevilla.check_lifts(page)
+              broken = [d for d, ok in devices.items() if not ok]
+              print(len(devices), "devices in %.0fs," % (time.time() - t), len(broken), "off:", broken)
+          PY
+          python scripts/try_lifts.py

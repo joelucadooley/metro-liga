@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import league
-from cities.common import clear, closed, incident, minor, unknown
+from cities.common import clear, closed, for_display_only, incident, minor, unknown
 
 
 def spain(text):
@@ -117,6 +117,13 @@ class PagesThatCannotBeRead(unittest.TestCase):
     def test_closed_keeps_the_last_status(self):
         season = Season("2026-12-10T19:00").play(minor("lift")).play(closed(), 40)
         self.assertEqual(season.line["severity"], "minor")
+
+
+    def test_display_only_readings_show_up_but_do_not_score(self):
+        season = Season("2026-12-10T06:00").play(for_display_only(clear()), 200)
+        self.assertEqual(season.line["severity"], "clear")
+        season.jump("2026-12-11T00:02").play(clear())
+        self.assertEqual(season.record, (0, 0, 0, 0))
 
 
 class NewMonth(unittest.TestCase):

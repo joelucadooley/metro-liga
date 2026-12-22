@@ -27,6 +27,11 @@ def closed():
     return {"severity": "closed", "description": None}
 
 
+def for_display_only(reading):
+    """Show this on the site, but don't let it count towards the day's result."""
+    return {**reading, "counts": False}
+
+
 def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
 

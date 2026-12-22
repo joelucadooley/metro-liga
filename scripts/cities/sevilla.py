@@ -11,7 +11,7 @@ has to be out in two of those checks in a row to count.
 import re
 from datetime import datetime, timedelta
 
-from .common import (Unreadable, clean, clear, closed, incident, judge,
+from .common import (Unreadable, clean, clear, for_display_only, incident, judge,
                      list_problems, minor)
 
 LINES = ["SVQ_L1"]
@@ -73,7 +73,7 @@ def check_lifts(page):
         if station.startswith("Selecciona"):
             continue
         picker.click(timeout=10_000)
-        options.filter(has_text=re.compile(f"^{re.escape(station)}$")).click(timeout=10_000)
+        page.get_by_role("option", name=station, exact=True).click(timeout=10_000)
         with page.expect_response(lambda r: "/estados-tce/" in r.url, timeout=15_000) as answer:
             page.get_by_role("button", name="Consultar").click()
         devices.update(parse_lifts(station, answer.value.json()))
@@ -105,15 +105,16 @@ def combine(notice, memory, now, local):
     if kind == "incident":
         return incident(text)
 
-    last = memory.get("checkedAt")
-    if not last or now - datetime.fromisoformat(last) > LIFTS_LAST:
-        if local.hour in LIFT_HOURS:
-            raise Unreadable("the lifts haven't been checked yet")
-        return closed()
-
     problems = [text] if kind == "minor" else []
-    problems += describe(memory["confirmed"])
-    return minor(list_problems(problems)) if problems else clear()
+    last = memory.get("checkedAt")
+    lifts_known = last and now - datetime.fromisoformat(last) <= LIFTS_LAST
+    if lifts_known:
+        problems += describe(memory["confirmed"])
+    elif local.hour in LIFT_HOURS:
+        raise Unreadable("the lifts haven't been checked")
+
+    reading = minor(list_problems(problems)) if problems else clear()
+    return reading if lifts_known else for_display_only(reading)
 
 
 def describe(broken):

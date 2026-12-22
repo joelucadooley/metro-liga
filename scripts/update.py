@@ -10,6 +10,7 @@ GitHub runs this every five minutes (.github/workflows/fetch-status.yml).
 """
 
 import argparse
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -29,6 +30,7 @@ LEAGUES = {
 }
 
 TRIES = 2
+TOO_SLOW = 45  # seconds. After a first try this slow, don't spend as long again.
 # Reading a page only needs its text, so don't make the operators serve the rest.
 SKIP = {"image", "media", "font"}
 
@@ -39,6 +41,7 @@ def name_of(city):
 
 def read_city(city, chromium, now, memory):
     """One city's readings. If its site can't be read, its lines come back as unknown."""
+    started = time.monotonic()
     for attempt in range(1, TRIES + 1):
         browser = chromium.new_context(
             locale="en-GB", extra_http_headers={"Accept-Language": "en-GB,en;q=0.9"})
@@ -51,6 +54,8 @@ def read_city(city, chromium, now, memory):
             print(f"    try {attempt}: {type(error).__name__}: {str(error).splitlines()[0]}")
         finally:
             browser.close()
+        if time.monotonic() - started > TOO_SLOW:
+            break
     return {line: unknown(f"Can't read {city.SITE} right now") for line in city.LINES}
 
 

@@ -115,6 +115,7 @@ html, body, #root {
 
 .app {
   min-height: 100vh;
+  display: flow-root;   /* keeps the card's margin inside, so no white strip below it */
   font-family: 'Oswald', sans-serif;
   color: #111;
   transition: background 0.4s;

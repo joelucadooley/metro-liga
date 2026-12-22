@@ -119,7 +119,7 @@ def record(line, reading, now, counts):
     line["severity"] = severity
     line["description"] = reading["description"]
     line["readAt"] = now.isoformat(timespec="seconds")
-    if not counts:
+    if not counts or not reading.get("counts", True):
         return
 
     day = line["today"]

@@ -221,6 +221,8 @@ class Sevilla(unittest.TestCase):
     def test_no_win_if_the_lifts_were_never_checked(self):
         with self.assertRaises(Unreadable):
             sevilla.combine((None, None), {}, NOW, NOON)
+        early = sevilla.combine((None, None), {}, NOW, NOON.replace(hour=6))
+        self.assertEqual((early["severity"], early["counts"]), ("clear", False))
 
     def test_devices_the_operator_ignores(self):
         answer = [{"AcrEstacion": "JB", "Dispositivo": "AS03", "Valor": "false"},
@@ -282,6 +284,11 @@ class Granada(unittest.TestCase):
         reading = granada.judge_board(self.board(empty=range(10, 15)))
         self.assertEqual((reading["severity"], reading["description"]),
                          ("incident", "No trams showing between Stop 10 and Stop 14"))
+
+    def test_empty_stops_at_closing_time_are_not_an_incident(self):
+        late = granada.judge_board(self.board(empty=range(1, 27)), open_now=False)
+        self.assertEqual(late["severity"], "closed")
+        self.assertEqual(granada.judge_board(self.board(), open_now=False)["severity"], "clear")
 
     def test_an_empty_or_missing_board_tells_us_nothing(self):
         with self.assertRaises(Unreadable):
