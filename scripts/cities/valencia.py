@@ -11,8 +11,8 @@ import re
 
 from bs4 import BeautifulSoup
 
-from .common import (SERVICE, Unreadable, clean, clear, incident, judge,
-                     list_problems, minor, unknown)
+from .common import (STOPPED, Unreadable, clean, clear, incident, judge,
+                     list_problems, minor)
 
 LINES = ["L1", "L2", "L3", "L5", "L7", "L9"]
 SITE = "metrovalencia.es"
@@ -73,7 +73,7 @@ def parse_notices(html):
         if category in SERVICE_NOTICES:
             kind = judge(text)
         elif category in WARNINGS:
-            kind = "incident" if SERVICE.search(text) else None
+            kind = "incident" if STOPPED.search(text) else None
         else:
             kind = None
         if kind:

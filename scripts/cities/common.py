@@ -36,6 +36,11 @@ def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
 
+def brief(error):
+    """An error on one short line, for the run's log."""
+    return f"{type(error).__name__}: {clean(str(error))[:160]}"
+
+
 def first_sentence(text):
     """Some notices run sentences together ("works.For transfers"), so allow for that."""
     text = clean(text)
@@ -64,10 +69,12 @@ def list_problems(problems, show=3):
 OVER = re.compile(
     r"(?<!be )\b(restored|resumed)\b|back to normal|restablecid|restablert|reanudad|"
     r"normalizad|normalitzad|solucionad", re.I)
+NOT_RUNNING = (
+    r"suspen|suspès|interrup|interrump|interromp|cancel|not running|running late|con retraso|"
+    r"\bno (\w+ )?service|sin servicio|sense servei")
+STOPPED = re.compile(NOT_RUNNING, re.I)
 SERVICE = re.compile(
-    r"suspen|suspès|interrup|interrump|interromp|cancel|not running|running late|delay|"
-    r"\bno (\w+ )?service|sin servicio|sense servei|retraso|\bretards?\b|"
-    r"strike|huelga|\bvaga\b|\bcorte\b|cortad|\btall\b", re.I)
+    NOT_RUNNING + r"|delay|retraso|\bretards?\b|strike|huelga|\bvaga\b|\bcorte\b|cortad|\btall\b", re.I)
 STATION = re.compile(
     r"\blifts?\b|elevator|escalator|\bstairs?\b|walkway|entrance|ascensor|\bescal(er)?[ae]s?\b|"
     r"\bacceso|\baccés|(station|estaci[oó]n?)\b.{0,60}\b(closed|cerrad|tancad)", re.I)

@@ -8,7 +8,7 @@ import time
 
 from bs4 import BeautifulSoup
 
-from .common import (Unreadable, clean, clear, first_sentence, incident,
+from .common import (Unreadable, brief, clean, clear, first_sentence, incident,
                      list_problems, minor, unknown)
 
 SITE = "metromadrid.es"
@@ -36,7 +36,7 @@ def read(browser, **_):
                 raise Unreadable(f"page answered {answer.status}")
             readings[line] = parse(page.content())
         except Exception as error:
-            print(f"    {line}: {str(error).splitlines()[0]}")
+            print(f"    {line}: {brief(error)}")
             readings[line] = unknown(f"Can't read {SITE} right now")
     return readings
 

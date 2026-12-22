@@ -11,8 +11,8 @@ has to be out in two of those checks in a row to count.
 import re
 from datetime import datetime, timedelta
 
-from .common import (Unreadable, clean, clear, for_display_only, incident, judge,
-                     list_problems, minor)
+from .common import (Unreadable, brief, clean, clear, for_display_only, incident,
+                     judge, list_problems, minor)
 
 LINES = ["SVQ_L1"]
 SITE = "metro-sevilla.es"
@@ -40,7 +40,7 @@ def read(browser, now, local, memory, **_):
         try:
             remember(memory, check_lifts(page), now)
         except Exception as error:
-            print(f"    lifts: {str(error).splitlines()[0]}")
+            print(f"    lifts: {brief(error)}")
     return {"SVQ_L1": combine(notice, memory, now, local)}
 
 
@@ -74,16 +74,24 @@ def check_lifts(page):
             continue
         picker.click(timeout=10_000)
         page.get_by_role("option", name=station, exact=True).click(timeout=10_000)
-        with page.expect_response(lambda r: "/estados-tce/" in r.url, timeout=15_000) as answer:
-            page.get_by_role("button", name="Consultar").click()
-        devices.update(parse_lifts(station, answer.value.json()))
+        answer = ask(page) or ask(page, after=5)
+        if not answer:
+            raise Unreadable(f"no answer for {station}")
+        if answer.status == 200:
+            devices.update(parse_lifts(station, answer.json()))
     return devices
 
 
+def ask(page, after=0.3):
+    """Press the button. 404 is a real answer: the two end stations have no data."""
+    page.wait_for_timeout(after * 1000)
+    with page.expect_response(lambda r: "/estados-tce/" in r.url, timeout=15_000) as answer:
+        page.get_by_role("button", name="Consultar").click()
+    return answer.value if answer.value.status in (200, 404) else None
+
+
 def parse_lifts(station, answer):
-    """{"Nervión AS01": works} for one station. The two end stations have no data."""
-    if not isinstance(answer, list):
-        return {}
+    """{"Nervión AS01": works} for each lift (AS) and escalator (ES) at one station."""
     return {f"{station} {d['Dispositivo']}": d.get("Valor") == "true" for d in answer
             if f"{d['AcrEstacion']} {d['Dispositivo']}" not in IGNORED}
 

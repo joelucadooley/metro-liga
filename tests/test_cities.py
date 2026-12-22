@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
+import league
 from cities import barcelona, bilbao, granada, madrid, malaga, palma, sevilla, valencia
 from cities.common import Unreadable, judge
 
@@ -163,8 +164,9 @@ class Valencia(unittest.TestCase):
         self.assertEqual([l for l, s in severities(readings).items() if s == "incident"], ["L1", "L2"])
 
     def test_a_weather_warning_alone_is_not_an_incident(self):
-        warning = notice("alerta_meteorologica", "Yellow-level wind warning on the coast", *range(1, 11))
-        self.assertEqual(set(severities(self.read(warning)).values()), {"clear"})
+        for text in ("Yellow-level wind warning on the coast", "Orange rain warning. Expect possible delays"):
+            warning = notice("alerta_meteorologica", text, *range(1, 11))
+            self.assertEqual(set(severities(self.read(warning)).values()), {"clear"})
         stopped = notice("alerta_meteorologica", "Service suspended because of the rain", *range(1, 11))
         self.assertEqual(set(severities(self.read(stopped)).values()), {"incident"})
 
@@ -190,7 +192,7 @@ class Valencia(unittest.TestCase):
 # ── Segunda ──────────────────────────────────────────────────────────────────
 
 NOW = datetime(2026, 12, 23, 11, 0, tzinfo=timezone.utc)  # midday in Spain
-NOON = NOW.astimezone(__import__("league").SPAIN)
+NOON = NOW.astimezone(league.SPAIN)
 
 
 class Sevilla(unittest.TestCase):
@@ -228,7 +230,6 @@ class Sevilla(unittest.TestCase):
         answer = [{"AcrEstacion": "JB", "Dispositivo": "AS03", "Valor": "false"},
                   {"AcrEstacion": "JB", "Dispositivo": "AS01", "Valor": "false"}]
         self.assertEqual(sevilla.parse_lifts("San Juan Bajo", answer), {"San Juan Bajo AS01": False})
-        self.assertEqual(sevilla.parse_lifts("Ciudad Expo", {"error": "not found"}), {})
 
 
 class Bilbao(unittest.TestCase):

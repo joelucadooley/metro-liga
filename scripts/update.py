@@ -18,7 +18,7 @@ from playwright.sync_api import sync_playwright
 
 import league
 from cities import barcelona, bilbao, granada, madrid, malaga, palma, sevilla, valencia
-from cities.common import unknown
+from cities.common import brief, unknown
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 
@@ -51,7 +51,7 @@ def read_city(city, chromium, now, memory):
             return city.read(browser=browser, now=now, local=now.astimezone(league.SPAIN),
                              memory=memory)
         except Exception as error:
-            print(f"    try {attempt}: {type(error).__name__}: {str(error).splitlines()[0]}")
+            print(f"    try {attempt}: {brief(error)}")
         finally:
             browser.close()
         if time.monotonic() - started > TOO_SLOW:
@@ -89,7 +89,7 @@ def main():
                             table["lines"][line]["noSource"] = not getattr(city, "HAS_SOURCE", True)
                     league.save(path, table)
             except Exception as error:  # one broken file can't stop the other leagues
-                print(f"  {filename} not updated: {type(error).__name__}: {error}")
+                print(f"  {filename} not updated: {brief(error)}")
         chromium.close()
 
 

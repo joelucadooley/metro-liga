@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 
 // ── City config ──────────────────────────────────────────────────────────────
-// Line colours are the ones each operator uses on its own site.
 
 const CITIES = {
   barcelona: {
