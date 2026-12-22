@@ -1,120 +1,120 @@
 {
-  "matchday": 22,
-  "lastMatchDate": "2026-12-22",
-  "lastResetMonth": "2026-12",
-  "updated": "2026-12-22T23:37:19.441930+00:00",
+  "format": 2,
+  "updated": "2026-12-22T23:41:31+00:00",
+  "month": "2026-12",
+  "day": "2026-12-23",
   "lines": {
     "L1": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 56,
-      "checks": 22,
-      "wins": 17,
-      "draws": 5,
-      "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    "L2": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "severity": "minor",
+      "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
+    },
+    "L2": {
+      "severity": "minor",
+      "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "L3": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 32,
-      "checks": 22,
-      "wins": 5,
-      "draws": 17,
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    "L4": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 64,
-      "checks": 22,
-      "wins": 21,
-      "draws": 1,
-      "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "L5": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    "L6": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
-      "draws": 0,
-      "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "L7": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
+    },
+    "L9": {
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     }
+  },
+  "lastMonth": null,
+  "memory": {
+    "valencia": {}
   }
 }

@@ -1,120 +1,142 @@
 {
-  "matchday": 22,
-  "lastMatchDate": "2026-12-22",
-  "lastResetMonth": "2026-12",
-  "updated": "2026-12-22T23:37:51.987482+00:00",
+  "format": 2,
+  "updated": "2026-12-22T23:41:31+00:00",
+  "month": "2026-12",
+  "day": "2026-12-23",
   "lines": {
     "SVQ_L1": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "BIL_L1": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "severity": "minor",
+      "description": "Stairs Ercilla-Eliptikoa are out of service",
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "BIL_L2": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "severity": "minor",
+      "description": "Stairs Ercilla-Eliptikoa are out of service · Platform lift at Urbinaga towards Kabiezes is out of service",
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "MAL_L1": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "severity": "unknown",
+      "description": "Metro de Málaga doesn't publish its service status",
+      "readAt": null,
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": true
     },
     "MAL_L2": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "severity": "unknown",
+      "description": "Metro de Málaga doesn't publish its service status",
+      "readAt": null,
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": true
     },
     "GRN_L1": {
-      "severity": "clear",
+      "severity": "unknown",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": null,
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-22T23:41:31+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     }
+  },
+  "lastMonth": null,
+  "memory": {
+    "sevilla": {},
+    "bilbao": {},
+    "malaga": {},
+    "granada": {},
+    "palma": {}
   }
 }
