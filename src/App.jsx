@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect } from "react";
 
 // ── City config ──────────────────────────────────────────────────────────────
 
@@ -10,21 +10,21 @@ const CITIES = {
       L1:{color:"#E3000B",text:"#fff"}, L2:{color:"#9B2D82",text:"#fff"},
       L3:{color:"#3FAA4B",text:"#fff"}, L4:{color:"#F5C300",text:"#000"},
       L5:{color:"#0069B4",text:"#fff"}, L9N:{color:"#F37021",text:"#fff"},
-      L9S:{color:"#F37021",text:"#fff"}, L10N:{color:"#009999",text:"#fff"},
-      L10S:{color:"#007DB8",text:"#fff"}, L11:{color:"#8DC63F",text:"#000"},
+      L9S:{color:"#F37021",text:"#fff"}, L10N:{color:"#31A8E0",text:"#000"},
+      L10S:{color:"#31A8E0",text:"#000"}, L11:{color:"#8DC63F",text:"#000"},
     },
   },
   madrid: {
     id:"madrid", name:"Madrid", code:"MAD", color:"#003087",
     statusUrl:"https://raw.githubusercontent.com/joelucadooley/metro-liga/main/data/madrid_status.json",
     lines:{
-      L1:{color:"#00AADF",text:"#fff"}, L2:{color:"#E84E0F",text:"#fff"},
-      L3:{color:"#F7C100",text:"#000"}, L4:{color:"#994B29",text:"#fff"},
-      L5:{color:"#00A650",text:"#fff"}, L6:{color:"#9B9B9B",text:"#fff"},
-      L7:{color:"#F69C00",text:"#000"}, L8:{color:"#E91E8C",text:"#fff"},
-      L9:{color:"#9B2743",text:"#fff"}, L10:{color:"#115EA4",text:"#fff"},
-      L11:{color:"#008B45",text:"#fff"}, L12:{color:"#A8007E",text:"#fff"},
-      R:{color:"#00AADF",text:"#fff"},
+      L1:{color:"#67C0DD",text:"#000"}, L2:{color:"#E0292F",text:"#fff"},
+      L3:{color:"#FDD700",text:"#000"}, L4:{color:"#CF7700",text:"#fff"},
+      L5:{color:"#98BE13",text:"#000"}, L6:{color:"#C0BAB0",text:"#000"},
+      L7:{color:"#F19C0C",text:"#000"}, L8:{color:"#EBA6C9",text:"#000"},
+      L9:{color:"#9E2F8A",text:"#fff"}, L10:{color:"#005FA9",text:"#fff"},
+      L11:{color:"#009739",text:"#fff"}, L12:{color:"#AF9F00",text:"#fff"},
+      R:{color:"#005FA9",text:"#fff"},
     },
   },
   valencia: {
@@ -32,9 +32,8 @@ const CITIES = {
     statusUrl:"https://raw.githubusercontent.com/joelucadooley/metro-liga/main/data/valencia_status.json",
     lines:{
       L1:{color:"#F5C400",text:"#000"}, L2:{color:"#E5007D",text:"#fff"},
-      L3:{color:"#EE1C25",text:"#fff"}, L4:{color:"#004B9D",text:"#fff"},
-      L5:{color:"#009A44",text:"#fff"}, L6:{color:"#F47920",text:"#fff"},
-      L7:{color:"#8DC63F",text:"#000"},
+      L3:{color:"#EE1C25",text:"#fff"}, L5:{color:"#009A44",text:"#fff"},
+      L7:{color:"#CE7D28",text:"#fff"}, L9:{color:"#A47E52",text:"#fff"},
     },
   },
   segunda: {
@@ -42,17 +41,18 @@ const CITIES = {
     statusUrl:"https://raw.githubusercontent.com/joelucadooley/metro-liga/main/data/segunda_status.json",
     lines:{
       SVQ_L1:{color:"#01820B",text:"#fff",pip:"L1",label:"Sevilla"},
-      BIL_L1:{color:"#EE1C25",text:"#fff",pip:"L1",label:"Bilbao"},
-      BIL_L2:{color:"#003082",text:"#fff",pip:"L2",label:"Bilbao"},
-      MAL_L1:{color:"#009E3A",text:"#fff",pip:"L1",label:"Málaga"},
-      MAL_L2:{color:"#00AADF",text:"#fff",pip:"L2",label:"Málaga"},
+      BIL_L1:{color:"#D93E14",text:"#fff",pip:"L1",label:"Bilbao"},
+      BIL_L2:{color:"#242324",text:"#fff",pip:"L2",label:"Bilbao"},
+      MAL_L1:{color:"#E03020",text:"#fff",pip:"L1",label:"Málaga"},
+      MAL_L2:{color:"#1F3BD1",text:"#fff",pip:"L2",label:"Málaga"},
       GRN_L1:{color:"#1FACA5",text:"#fff",pip:"L1",label:"Granada"},
-      PMI_M1:{color:"#F5A623",text:"#fff",pip:"M1",label:"Palma"},
+      PMI_M1:{color:"#FFDD00",text:"#000",pip:"M1",label:"Palma"},
     },
   },
 };
 
 const REFRESH_SEC = 300;
+const STALE_HOURS = 2;   // say so if the data hasn't been updated for this long
 const GITHUB_URL  = "https://github.com/joelucadooley/metro-liga";
 
 function buildStandings(lines) {
@@ -62,10 +62,43 @@ function buildStandings(lines) {
       seasonPts:d.seasonPts??0, checks:d.checks??0,
       wins:d.wins??0, draws:d.draws??0, losses:d.losses??0,
       recentForm:d.recentForm??[],
-      currentSeverity:d.severity??"clear",
+      currentSeverity:d.severity??"unknown",
       currentDetail:d.description??null,
+      noSource:d.noSource??false,
     }))
-    .sort((a,b) => b.seasonPts-a.seasonPts || b.wins-a.wins || a.name.localeCompare(b.name));
+    .sort((a,b) => b.seasonPts-a.seasonPts || b.wins-a.wins
+      || a.name.localeCompare(b.name, undefined, { numeric:true }));
+}
+
+// Three up and three down, or two and two in a table of six or fewer.
+function zoneSize(n) {
+  return n > 6 ? 3 : 2;
+}
+
+function plural(n, word) {
+  return `${n} ${word}${n === 1 ? "" : "s"}`;
+}
+
+function summarise(standings, updated) {
+  if (!updated || Date.now() - updated > STALE_HOURS * 3600e3) {
+    const when = updated?.toLocaleString("en-GB", {
+      weekday:"short", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit",
+    });
+    return when ? `No update since ${when}` : "Waiting for first data…";
+  }
+  const count = sev => standings.filter(s => s.currentSeverity === sev).length;
+  const incidents = count("incident");
+  const stations  = count("minor");
+  const unread    = count("unknown");
+  // Lines that normally report but can't be read right now
+  const lost      = standings.filter(s => s.currentSeverity === "unknown" && !s.noSource).length;
+
+  const parts = [];
+  if (incidents) parts.push(plural(incidents, "service incident"));
+  if (stations)  parts.push(`${stations} with station issues`);
+  if (lost)      parts.push(`${lost} not reporting`);
+  if (parts.length) return parts.join(" · ");
+  return unread ? "No problems reported" : "All lines clear";
 }
 
 // ── Styles ───────────────────────────────────────────────────────────────────
@@ -81,6 +114,7 @@ html, body, #root {
 
 .app {
   min-height: 100vh;
+  display: flow-root;   /* keeps the card's margin inside, so no white strip below it */
   font-family: 'Oswald', sans-serif;
   color: #111;
   transition: background 0.4s;
@@ -241,6 +275,7 @@ tr.zone-sep.releg td { color: #c0392b; border-left-color: #c0392b; background: #
 }
 .desc-text.minor    { color: #a06000; }
 .desc-text.incident { color: #c0392b; }
+.desc-text.unknown  { color: #999; }
 @keyframes marquee {
   0%   { transform: translateX(0); }
   100% { transform: translateX(-50%); }
@@ -321,8 +356,8 @@ tr.zone-sep.releg td { color: #c0392b; border-left-color: #c0392b; background: #
 
 function Row({ s, pos, total, city }) {
   const meta    = city.lines[s.name] || { color:"#999", text:"#fff" };
-  const isTop   = pos < 3;
-  const isReleg = total > 6 && pos >= total - 3;
+  const isTop   = pos < zoneSize(total);
+  const isReleg = pos >= total - zoneSize(total);
   const cls     = isTop ? "top" : isReleg ? "releg" : "mid";
 
   const form = [...Array(5)].map((_,i) => {
@@ -338,7 +373,8 @@ function Row({ s, pos, total, city }) {
 
   const nowEl = sev === "incident" ? <span className="now-inc">✗</span>
     : sev === "minor" ? <span className="now-alt">!</span>
-    :                   <span className="now-ok">✓</span>;
+    : sev === "clear" ? <span className="now-ok">✓</span>
+    :                   <span className="now-na" title="No data">?</span>;
 
   return (
     <tr className={cls}>
@@ -393,13 +429,11 @@ function Table({ standings, city }) {
   );
 
   const rows = [];
-  // Relegation zone only shown if it doesn't overlap mid-table (need >6 lines)
-  const showReleg  = n > 6;
-  const relegStart = n - 3;
+  const size = zoneSize(n);
   standings.forEach((s, i) => {
     if (i === 0)                      rows.push(<tr key="z0" className="zone-sep top"><td colSpan={4}>Champions Metro Zone</td></tr>);
-    if (i === 3 && n > 3)             rows.push(<tr key="z1" className="zone-sep mid"><td colSpan={4}>Mid-table</td></tr>);
-    if (showReleg && i === relegStart) rows.push(<tr key="z2" className="zone-sep releg"><td colSpan={4}>Relegation Zone</td></tr>);
+    if (i === size)                   rows.push(<tr key="z1" className="zone-sep mid"><td colSpan={4}>Mid-table</td></tr>);
+    if (i === n - size)               rows.push(<tr key="z2" className="zone-sep releg"><td colSpan={4}>Relegation Zone</td></tr>);
     rows.push(<Row key={s.name} s={s} pos={i} total={n} city={city} />);
   });
 
@@ -414,59 +448,41 @@ function Table({ standings, city }) {
 // ── App ──────────────────────────────────────────────────────────────────────
 
 export default function App() {
-  const [cityId, setCityId] = useState("barcelona");
-  const [data,   setData]   = useState(null);
-  const [loading,setLoading]= useState(true);
-  const [err,    setErr]    = useState(null);
-  const cdRef = useRef(REFRESH_SEC);
-  const busy  = useRef(false);
-  const city  = CITIES[cityId];
-
-  const fetchData = useCallback(async () => {
-    if (busy.current) return;
-    busy.current = true;
-    try {
-      const res = await fetch(`${city.statusUrl}?t=${Date.now()}`);
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      setData(await res.json());
-      setErr(null);
-    } catch(e) {
-      setErr(e.message);
-    } finally {
-      setLoading(false);
-      busy.current = false;
-    }
-  }, [city.statusUrl]);
+  const [cityId, setCityId]   = useState("barcelona");
+  const [results, setResults] = useState({});   // one entry per city: { data, err }
+  const city = CITIES[cityId];
+  const { data, err } = results[cityId] ?? {};
+  const loading = !results[cityId];
 
   useEffect(() => {
-    setData(null); setLoading(true); setErr(null);
-    cdRef.current = REFRESH_SEC;
-    fetchData();
-    const tick = setInterval(() => {
-      cdRef.current = Math.max(0, cdRef.current - 1);
-      if (cdRef.current <= 0) { cdRef.current = REFRESH_SEC; fetchData(); }
-    }, 1000);
-    return () => clearInterval(tick);
-  }, [fetchData]);
+    const stop = new AbortController();
+    const load = async () => {
+      try {
+        const res = await fetch(`${city.statusUrl}?t=${Date.now()}`, { signal: stop.signal });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const json = await res.json();
+        setResults(r => ({ ...r, [city.id]: { data: json, err: null } }));
+      } catch (e) {
+        if (stop.signal.aborted) return;   // switched to another city meanwhile
+        setResults(r => ({ ...r, [city.id]: { data: r[city.id]?.data, err: e.message } }));
+      }
+    };
+    load();
+    const timer = setInterval(load, REFRESH_SEC * 1000);
+    return () => { stop.abort(); clearInterval(timer); };
+  }, [city]);
 
   const standings = data?.lines ? buildStandings(data.lines) : null;
   const updated   = data?.updated ? new Date(data.updated) : null;
-  const incCount  = standings?.filter(s => s.currentSeverity === "incident").length ?? 0;
-  const altCount  = standings?.filter(s => s.currentSeverity === "minor").length ?? 0;
   const monthStr  = (updated ?? new Date()).toLocaleDateString("en-GB", { month:"long", year:"numeric" });
   const timeStr   = updated?.toLocaleTimeString("en-GB", { hour:"2-digit", minute:"2-digit" }) ?? "";
   const dateStr   = updated?.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short" }) ?? "";
+  const anyUnread = standings?.some(s => s.currentSeverity === "unknown");
 
   const statusText = loading ? "Loading…"
+    : standings ? summarise(standings, updated)
     : err ? "Could not load data"
-    : (() => {
-        if (!standings) return "Waiting for first data…";
-        if (incCount === 0 && altCount === 0) return "All lines clear";
-        const parts = [];
-        if (incCount > 0) parts.push(`${incCount} service incident${incCount > 1 ? "s" : ""}`);
-        if (altCount > 0) parts.push(`${altCount} with station issues`);
-        return parts.join(" · ");
-      })();
+    : "Waiting for first data…";
 
   const badgeBg = city.id === "segunda"
     ? "linear-gradient(135deg,#EE1C25,#003082)"
@@ -541,6 +557,11 @@ export default function App() {
             <div className="legend-item">
               <span style={{ color:"#c0392b", fontSize:"1rem" }}>✗</span> Service incident (0 pts)
             </div>
+            {anyUnread && (
+              <div className="legend-item">
+                <span style={{ color:"#aaa", fontSize:"1rem" }}>?</span> No data
+              </div>
+            )}
           </div>
         )}
 
