@@ -2,7 +2,7 @@
   "matchday": 22,
   "lastMatchDate": "2026-12-22",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-22T18:11:50.671372+00:00",
+  "updated": "2026-12-22T18:16:42.067475+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -165,8 +165,8 @@
       ]
     },
     "L11": {
-      "severity": "clear",
-      "description": null,
+      "severity": "minor",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Avda. de los Poblados impares to lobby Out of service. We are examining the reasons for t",
       "seasonPts": 34,
       "checks": 22,
       "wins": 6,
