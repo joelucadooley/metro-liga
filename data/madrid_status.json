@@ -2,7 +2,7 @@
   "matchday": 22,
   "lastMatchDate": "2026-12-22",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-22T22:11:49.652943+00:00",
+  "updated": "2026-12-22T22:16:43.870061+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -38,7 +38,7 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to hallway leading to platforms Out of service due to check-up. Coming into service in the",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of El Casar Out of service due to check-up. Coming into service in t",
       "seasonPts": 22,
       "checks": 22,
       "wins": 0,
