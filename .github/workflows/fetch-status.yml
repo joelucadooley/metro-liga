@@ -1,17 +1,24 @@
 name: Fetch Metro Status
 
 on:
-  repository_dispatch:
+  repository_dispatch:          # cron-job.org, every 5 minutes
     types: [fetch-status]
-  schedule:
-    - cron: '*/5 * * * *'
+  schedule:                     # GitHub's own timer, as a backup
+    - cron: '*/15 * * * *'
   workflow_dispatch:
+
+# One run at a time. Two at once used to overwrite each other and fail.
+concurrency:
+  group: fetch-status
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repo
@@ -27,29 +34,19 @@ jobs:
           pip install playwright beautifulsoup4
           playwright install chromium --with-deps
 
-      - name: Run Barcelona scraper
-        run: python scripts/fetch_status.py
+      - name: Read every city and update the leagues
+        run: python scripts/update.py
 
-      - name: Run Madrid scraper
-        run: python scripts/fetch_status_madrid.py
-
-      - name: Run Valencia scraper
-        run: python scripts/fetch_status_valencia.py
-
-      - name: Run Sevilla scraper
-        run: python scripts/fetch_status_sevilla.py
-
-      - name: Run Bilbao scraper
-        run: python scripts/fetch_status_bilbao.py
-
-      - name: Run Segunda División scraper
-        run: python scripts/fetch_status_segunda.py
-
-      - name: Commit updated status files
+      - name: Save the results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/status.json data/madrid_status.json data/valencia_status.json data/sevilla_status.json data/bilbao_status.json data/segunda_status.json
-          git diff --staged --quiet || git commit -m "chore: update metro status [skip ci]"
-          git pull --rebase origin main
-          git push
+          git add data
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: update metro status [skip ci]"
+          # If something else was pushed meanwhile, put this on top of it and try again.
+          for try in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
