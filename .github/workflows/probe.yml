@@ -1,28 +1,31 @@
-name: Probe sources (test branch only)
+name: Try the new scrapers (test branch only)
 
 on:
   push:
     branches: [fix/real-data]
-    paths: ['probe/**', '.github/workflows/probe.yml']
 
 concurrency:
   group: probe
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
-  probe:
+  try:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    permissions:
-      contents: read
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - run: |
           pip install -q playwright beautifulsoup4
           playwright install chromium --with-deps > /dev/null
-      - run: python probe/probe.py
+      - run: python -m unittest discover tests
+      - run: time python scripts/update.py
+      - run: python scripts/check_sources.py || true
+      - run: |
+          cat data/segunda_status.json
+          wc -c data/*.json

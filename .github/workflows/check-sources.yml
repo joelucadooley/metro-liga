@@ -1,0 +1,17 @@
+name: Daily source check
+
+# Fails, and so sends an email, if a city has stopped giving us data.
+on:
+  schedule:
+    - cron: '30 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_sources.py
