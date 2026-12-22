@@ -24,7 +24,6 @@ jobs:
           pip install -q playwright beautifulsoup4
           playwright install chromium --with-deps > /dev/null
       - run: python -m unittest discover tests
-      - run: time python scripts/update.py
       - name: Sevilla's lifts, whatever the time
         run: |
           cat > scripts/try_lifts.py <<'PY'
@@ -33,9 +32,11 @@ jobs:
           from cities import sevilla
           with sync_playwright() as p:
               page = p.chromium.launch().new_context(locale="en-GB").new_page()
+              t = time.time()
+              page.on("response", lambda r: print("   %5.1fs" % (time.time() - t), r.status, r.request.method, r.url.split(".es")[-1][:60], (r.text()[:60] if r.status != 200 else "")) if "estados-tce" in r.url or "/auth/" in r.url else None)
               page.goto(sevilla.URL, wait_until="domcontentloaded"); page.wait_for_timeout(3000)
-              t = time.time(); devices = sevilla.check_lifts(page)
+              devices = sevilla.check_lifts(page)
               broken = [d for d, ok in devices.items() if not ok]
-              print(len(devices), "devices in %.0fs," % (time.time() - t), len(broken), "off:", broken)
+              print(len(devices), "devices in %.0fs," % (time.time() - t), len(broken), "off")
           PY
           python scripts/try_lifts.py
