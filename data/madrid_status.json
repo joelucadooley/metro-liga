@@ -2,7 +2,7 @@
   "matchday": 22,
   "lastMatchDate": "2026-12-22",
   "lastResetMonth": "2026-12",
-  "updated": "2026-12-22T09:11:48.641131+00:00",
+  "updated": "2026-12-22T09:17:23.910645+00:00",
   "lines": {
     "L1": {
       "severity": "minor",
@@ -22,7 +22,7 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Interchange to lobby Out of service due to check-up. Coming into service in the next hour",
+      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From entrance Interchange to lobby Waiting for information. Services: Accessible station Lifts Escalato",
       "seasonPts": 24,
       "checks": 22,
       "wins": 1,
