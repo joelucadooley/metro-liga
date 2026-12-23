@@ -18,7 +18,7 @@ from playwright.sync_api import sync_playwright
 
 import league
 from cities import barcelona, bilbao, granada, madrid, malaga, palma, sevilla, valencia
-from cities.common import brief, unknown
+from cities.common import Busy, brief, unknown
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 
@@ -50,6 +50,9 @@ def read_city(city, chromium, now, memory):
         try:
             return city.read(browser=browser, now=now, local=now.astimezone(league.SPAIN),
                              memory=memory)
+        except Busy as error:
+            print(f"    {brief(error)}")
+            break
         except Exception as error:
             print(f"    try {attempt}: {brief(error)}")
         finally:
