@@ -24,5 +24,23 @@ jobs:
           pip install -q playwright beautifulsoup4
           playwright install chromium --with-deps > /dev/null
       - run: python -m unittest discover tests
-      - run: time python scripts/update.py
-      - run: python scripts/check_sources.py || true
+      - name: Sevilla, three turns
+        run: |
+          for turn in 1 2 3; do time python scripts/update.py sevilla; sleep 20; done
+          python -c "import json; print('MEMORY', json.dumps(json.load(open('data/segunda_status.json'))['memory'], ensure_ascii=False))"
+      - name: Valencia, every notice on the homepage
+        run: |
+          cat > scripts/look.py <<'PY'
+          from bs4 import BeautifulSoup
+          from playwright.sync_api import sync_playwright
+          from cities import valencia
+          with sync_playwright() as p:
+              page = p.chromium.launch().new_context(locale="en-GB").new_page()
+              page.goto(valencia.NOTICES_URL, wait_until="domcontentloaded")
+              page.wait_for_selector("ul.js-lista-avisos-circulacion > li", state="attached", timeout=25000); page.wait_for_timeout(1000)
+              for li in BeautifulSoup(page.content(), "html.parser").select("li.lista-avisos__item"):
+                  print("NOTICE", li.get("data-categoria"), [valencia.line_number(b) for b in li.select("span.linea")], " ".join(li.get_text(" ").split())[:200])
+              print("NOTICE parsed", valencia.parse_notices(page.content()))
+              page.goto(valencia.LIFTS_URL, wait_until="domcontentloaded"); print("NOTICE lifts", valencia.parse_lifts(page.content()))
+          PY
+          python scripts/look.py

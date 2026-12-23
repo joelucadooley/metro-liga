@@ -1,216 +1,246 @@
 {
-  "matchday": 22,
-  "lastMatchDate": "2026-12-22",
-  "lastResetMonth": "2026-12",
-  "updated": "2026-12-22T22:56:35.587788+00:00",
+  "format": 2,
+  "updated": "2026-12-23T08:16:09+00:00",
+  "month": "2026-12",
+  "day": "2026-12-23",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform on line 10 in the direction of Tres Olivos Out of service. We are examining the reaso",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "Chamartín: lifts out of service · Plaza de Castilla: lifts, escalators, walkways out of service · Menéndez Pelayo: lifts out of service · +1 more station",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L2": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of Las Rosas Out of service. We are examining the reasons for the st",
-      "seasonPts": 24,
-      "checks": 22,
-      "wins": 1,
-      "draws": 21,
+      "description": "Alsacia: lifts, escalators out of service · Goya: lifts out of service",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L3": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby to platform in the direction of El Casar Out of service due to check-up. Coming into service in t",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "San Cristóbal: lifts out of service · Legazpi: escalators out of service · Embajadores: lifts, escalators out of service · +1 more station",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L4": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From corridor of lobby Alberto Aguilera and corridor of line 4 platforms to line 6 platform in the dire",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "Alonso Martínez: escalators out of service · Goya: lifts out of service · Avenida de América: lifts out of service · +3 more stations",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L5": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators: Escalators From lobby Alcántara to hallway leading to platforms on line 6 Out of service due to check-up. Coming into service in",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "Núñez de Balboa: escalators out of service · Alonso Martínez: escalators out of service",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
-      "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
-    },
-    "L6": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
+    },
+    "L6": {
+      "severity": "minor",
+      "description": "Carpetana: escalators out of service · Legazpi: escalators out of service · Méndez Álvaro: escalators out of service · +8 more stations",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L7": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From entrance Doctor Fleming together Parque Doctor Fleming to lobby Out of service due to repair works. Exp",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "Coslada Central: lifts out of service · Barrio del Puerto: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · +7 more stations",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L8": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Centro Comercial corridor line 6 to platform 2 line 6 in the direction of Republica Argentina Out",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "Nuevos Ministerios: lifts out of service · Pinar del Rey: lifts out of service · Mar de Cristal: lifts out of service",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L9": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From lobby to platform in the direction of Paco de Lucía Waiting for information. Services: Accessible",
-      "seasonPts": 21,
-      "checks": 22,
+      "description": "Herrera Oria: escalators out of service · Barrio del Pilar: escalators out of service · Ventilla: escalators out of service · +7 more stations",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 21,
-      "losses": 1,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L10": {
       "severity": "incident",
-      "description": "Service disruption reported",
+      "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
+      "readAt": "2026-12-23T08:16:09+00:00",
       "seasonPts": 0,
-      "checks": 22,
+      "checks": 0,
       "wins": 0,
       "draws": 0,
-      "losses": 22,
-      "recentForm": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
+      "losses": 0,
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 37,
+        "incidentRun": 37,
+        "worst": "incident"
+      },
+      "noSource": false
     },
     "L11": {
-      "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Escalators From central platform on line 6 to hallway leading to platform to line 6, to hallway leading to platfor",
-      "seasonPts": 34,
-      "checks": 22,
-      "wins": 6,
-      "draws": 16,
-      "losses": 0,
-      "recentForm": [
-        "D",
-        "W",
-        "D",
-        "D",
-        "D"
-      ]
-    },
-    "L12": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
+    },
+    "L12": {
+      "severity": "minor",
+      "description": "Puerta del Sur: escalators out of service · Loranca: escalators out of service · Parque de los Estados: lifts, escalators out of service · +3 more stations",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 33,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "R": {
       "severity": "minor",
-      "description": "We regret to inform you of alterations in the operation of escalators and / or lifts: Lifts From lobby Paseo de la Florida to platform 1 on line 6 in the direction of Puerta del Ángel and platform on",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "Príncipe Pío: lifts out of service",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 37,
+        "minorRun": 34,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     }
+  },
+  "lastMonth": null,
+  "memory": {
+    "madrid": {}
   }
 }

@@ -1,168 +1,192 @@
 {
-  "matchday": 22,
-  "lastMatchDate": "2026-12-22",
-  "lastResetMonth": "2026-12",
-  "updated": "2026-12-22T22:56:06.218760+00:00",
+  "format": 2,
+  "updated": "2026-12-23T08:16:09+00:00",
+  "month": "2026-12",
+  "day": "2026-12-23",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "Enllaç tancat: From today, and until December 30th, the connection halls between both plattforms at L1, and the ones connecting both plattforma al L3 at Catalunya station, are closed due to improvement works. · Enllaç tancat: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work.",
-      "seasonPts": 24,
-      "checks": 22,
-      "wins": 1,
-      "draws": 21,
+      "description": "Catalunya: From today, and until December 30th, the connection halls between both plattforms at L1, and the ones connecting both plattforma al L3 at Catalunya station, are closed due to improvement works · Plaça de Sants: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 36,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L2": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 62,
-      "checks": 22,
-      "wins": 20,
-      "draws": 2,
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "L3": {
       "severity": "minor",
-      "description": "to: Until, January 14th, approximately, the escalator connecting the Zona Universitària plattform and the inferior lobby at Numancia's acces, at Sants Estació station, out of service due to improvement works. · to: Until 13 January, the escalator going up from the Trinitat Nova plattform at Palau Reial station is temporarily out of service due to improvement works.",
-      "seasonPts": 22,
-      "checks": 22,
+      "description": "Sants Estació: Until, January 14th, approximately, the escalator connecting the Zona Universitària plattform and the inferior lobby at Numancia's acces, at Sants Estació station, out of service due to improvement works · Palau Reial: Until 13 January, the escalator going up from the Trinitat Nova plattform at Palau Reial station is temporarily out of service due to improvement works · +1 more station",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 22,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 36,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L4": {
       "severity": "minor",
-      "description": "Escales mecàniques fora de servei: Until 01/02/2027, the escalator from the platform direction La Pau to the lobby of the Verdaguer station (L4) temporarily out of service. · Escales mecàniques fora de servei: Until 01/02/2027, the escalator from the platform direction Trinitat Nova to the lobby of the Verdaguer station (L4) temporarily out of service.",
-      "seasonPts": 24,
-      "checks": 22,
-      "wins": 1,
-      "draws": 21,
+      "description": "Verdaguer: Until 01/02/2027, the escalator from the platform direction La Pau to the lobby of the Verdaguer station (L4) temporarily out of service",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 36,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L5": {
       "severity": "minor",
-      "description": "to: Until 12/01/2027, the escalator that connects the main hall of Carrer de Sants with the lower hall, at Badal station will be out of service due to maintenance work. · to: Until 12/01/2027, the escalator that connects the lower hall with the main hall of Carrer de Sants at Badal station will be out of service due to maintenance work.",
-      "seasonPts": 24,
-      "checks": 22,
-      "wins": 1,
-      "draws": 21,
-      "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ]
-    },
-    "L9N": {
-      "severity": "clear",
-      "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "description": "Badal: Until 12/01/2027, the escalator that connects the main hall of Carrer de Sants with the lower hall, at Badal station will be out of service due to maintenance work · Plaça de Sants: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 36,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
+    },
+    "L9N": {
+      "severity": "minor",
+      "description": "Can Peixauet: Starting November 30th and for approximately 5 weeks, the elevator at Can Peixauet station — which provides access to the outside from the main hall —will be out of service",
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 36,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
     },
     "L9S": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "L10N": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "L10S": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     },
     "L11": {
       "severity": "clear",
       "description": null,
-      "seasonPts": 66,
-      "checks": 22,
-      "wins": 22,
+      "readAt": "2026-12-23T08:16:09+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
+      "recentForm": [],
+      "today": {
+        "readings": 36,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
+      },
+      "noSource": false
     }
+  },
+  "lastMonth": null,
+  "memory": {
+    "barcelona": {}
   }
 }

@@ -1,11 +1,12 @@
 """Sevilla, from the "Próximos trenes" page on Metro de Sevilla's site.
 
-The page loads the current service incident, if there is one. It also has a station
-picker that shows which lifts and escalators are working at each station.
+Opening the page for a station loads two things: the current service incident, if there
+is one, and which of that station's lifts and escalators are working.
 
-Going through every station takes about half a minute, so that part runs once an
-hour, and only while the metro is open (at night they're all switched off). A lift
-has to be out in two of those checks in a row to count.
+The site stops answering if you ask about many stations in a row, so each run opens the
+page for just one of them and they take turns. That's about an hour and a half for the
+whole line. A lift has to be out two turns running to count. Lifts are only looked at
+while the metro is open, because at night they're all switched off.
 """
 
 import re
@@ -18,30 +19,64 @@ LINES = ["SVQ_L1"]
 SITE = "metro-sevilla.es"
 URL = "https://www.metro-sevilla.es/proximos"
 
-LIFT_HOURS = range(8, 22)
-LIFTS_EVERY = timedelta(minutes=55)
-LIFTS_LAST = timedelta(hours=14)  # long enough to carry last night's result to the morning
-
-KINDS = {"AS": "lift", "ES": "escalator"}
+# In order along the line. The two end stations, Ciudad Expo and Olivar de Quintos,
+# are left out because the site has no lift data for them.
+STATIONS = {
+    "CA": "Cavaleri", "JA": "San Juan Alto", "JB": "San Juan Bajo", "BI": "Blas Infante",
+    "PP": "Parque de los Príncipes", "PC": "Plaza de Cuba", "PJ": "Puerta Jerez",
+    "PS": "Prado de San Sebastián", "SB": "San Bernardo", "NE": "Nervión",
+    "GP": "Gran Plaza", "MA": "1º de Mayo", "AM": "Amate", "LP": "La Plata",
+    "CO": "Cocheras", "UP": "Pablo de Olavide", "CQ": "Condequinto", "MQ": "Montequinto",
+    "EU": "Europa",
+}
 IGNORED = {"JB AS03", "CO AS03", "CO AS04"}  # the operator's own page leaves these out
+
+LIFT_HOURS = range(8, 22)
+LIFTS_LAST = timedelta(hours=14)  # long enough to carry last night's result to the morning
+ENOUGH = 15                       # stations we need to know about before the day counts
 
 
 def read(browser, now, local, memory, **_):
-    page = browser.new_page()
-    with page.expect_response(lambda r: "/incidenciasmetro/" in r.url, timeout=40_000) as answer:
-        page.goto(URL, wait_until="domcontentloaded", timeout=30_000)
-    if answer.value.status != 200:
-        raise Unreadable(f"the incident feed answered {answer.value.status}")
-    notice = parse_incident(answer.value.json())
+    code = next_station(memory) if local.hour in LIFT_HOURS else None
 
-    last = memory.get("checkedAt")
-    due = not last or now - datetime.fromisoformat(last) >= LIFTS_EVERY
-    if due and local.hour in LIFT_HOURS:
+    answers = {}
+    def listen(response):
+        if "/incidenciasmetro/" in response.url:
+            answers["incident"] = response
+        elif code and f"/estados-tce/{code}/" in response.url:
+            answers["lifts"] = response
+
+    page = browser.new_page()
+    page.on("response", listen)
+    page.goto(f"{URL}?acr={code}" if code else URL, wait_until="domcontentloaded", timeout=30_000)
+    for _ in range(100):
+        if "incident" in answers and ("lifts" in answers or not code):
+            break
+        page.wait_for_timeout(250)
+
+    notice = parse_incident(body_of(answers.get("incident"), "the incident feed"))
+    if code:
         try:
-            remember(memory, check_lifts(page), now)
+            devices = body_of(answers.get("lifts"), STATIONS[code])
+            remember(memory, code, parse_lifts(devices), now)
         except Exception as error:
             print(f"    lifts: {brief(error)}")
-    return {"SVQ_L1": combine(notice, memory, now, local)}
+    return {"SVQ_L1": combine(notice, memory, now)}
+
+
+def next_station(memory):
+    """Whose turn it is. Counts every try, so one silent station can't hold up the rest."""
+    turn = memory.get("turns", 0)
+    memory["turns"] = turn + 1
+    return list(STATIONS)[turn % len(STATIONS)]
+
+
+def body_of(answer, what):
+    if not answer:
+        raise Unreadable(f"no answer from {what}")
+    if answer.status != 200:
+        raise Unreadable(f"{what} answered {answer.status}")
+    return answer.json()
 
 
 def parse_incident(feed):
@@ -55,83 +90,49 @@ def parse_incident(feed):
     return (judge(text), text) if text else (None, None)
 
 
-def check_lifts(page):
-    """Ask the station picker about each station, the way a passenger would."""
-    no_cookies = page.locator("#CybotCookiebotDialogBodyButtonDecline")
-    if no_cookies.is_visible():
-        no_cookies.click()
-
-    picker = page.locator(".MuiSelect-root").first
-    options = page.locator("li[role=option]")
-    picker.click(timeout=10_000)
-    options.first.wait_for(timeout=10_000)
-    stations = [clean(name) for name in options.all_inner_texts()]
-    page.keyboard.press("Escape")
-
-    devices = {}
-    for station in stations:
-        if station.startswith("Selecciona"):
-            continue
-        picker.click(timeout=10_000)
-        page.get_by_role("option", name=station, exact=True).click(timeout=10_000)
-        answer = ask(page) or ask(page, after=5)
-        if not answer:
-            raise Unreadable(f"no answer for {station}")
-        if answer.status == 200:
-            devices.update(parse_lifts(station, answer.json()))
-    return devices
-
-
-def ask(page, after=0.3):
-    """Press the button. 404 is a real answer: the two end stations have no data."""
-    page.wait_for_timeout(after * 1000)
-    with page.expect_response(lambda r: "/estados-tce/" in r.url, timeout=15_000) as answer:
-        page.get_by_role("button", name="Consultar").click()
-    return answer.value if answer.value.status in (200, 404) else None
-
-
-def parse_lifts(station, answer):
-    """{"Nervión AS01": works} for each lift (AS) and escalator (ES) at one station."""
-    return {f"{station} {d['Dispositivo']}": d.get("Valor") == "true" for d in answer
+def parse_lifts(answer):
+    """{"AS01": True if it works} for each lift (AS) and escalator (ES) at a station."""
+    if not isinstance(answer, list):
+        raise Unreadable("the lift data has changed")
+    return {d["Dispositivo"]: d.get("Valor") == "true" for d in answer
             if f"{d['AcrEstacion']} {d['Dispositivo']}" not in IGNORED}
 
 
-def remember(memory, devices, now):
-    """Keep what's broken now, and what was already broken in the check before."""
-    broken = sorted(name for name, works in devices.items() if not works)
-    if len(devices) < 40:
-        raise Unreadable(f"only {len(devices)} lifts and escalators listed")
-    if len(broken) > len(devices) * 0.3:
-        raise Unreadable("they look switched off, so the metro is probably closed")
-    memory["confirmed"] = [name for name in broken if name in memory.get("broken", [])]
-    memory["broken"] = broken
-    memory["checkedAt"] = now.isoformat(timespec="seconds")
+def remember(memory, code, devices, now):
+    """Keep what's broken now, and what was already broken last time round."""
+    stations = memory.setdefault("stations", {})
+    before = stations.get(code, {}).get("broken", [])
+    broken = sorted(device for device, works in devices.items() if not works)
+    stations[code] = {
+        "at": now.isoformat(timespec="seconds"), "devices": len(devices),
+        "broken": broken, "confirmed": [device for device in broken if device in before],
+    }
 
 
-def combine(notice, memory, now, local):
+def combine(notice, memory, now):
     kind, text = notice
     if kind == "incident":
         return incident(text)
 
+    known = {code: station for code, station in memory.get("stations", {}).items()
+             if code in STATIONS and now - datetime.fromisoformat(station["at"]) <= LIFTS_LAST}
+    enough = len(known) >= ENOUGH
+    if not enough and memory.get("turns", 0) > 2 * len(STATIONS):
+        raise Unreadable(f"only {len(known)} stations are answering about their lifts")
+
+    out = sum(len(station["confirmed"]) for station in known.values())
+    if out > 0.3 * sum(station["devices"] for station in known.values()):
+        raise Unreadable("the lifts look switched off, so the metro is probably closed")
+
     problems = [text] if kind == "minor" else []
-    last = memory.get("checkedAt")
-    lifts_known = last and now - datetime.fromisoformat(last) <= LIFTS_LAST
-    if lifts_known:
-        problems += describe(memory["confirmed"])
-    elif local.hour in LIFT_HOURS:
-        raise Unreadable("the lifts haven't been checked")
-
+    problems += [describe(STATIONS[code], known[code]["confirmed"])
+                 for code in STATIONS if code in known and known[code]["confirmed"]]
     reading = minor(list_problems(problems)) if problems else clear()
-    return reading if lifts_known else for_display_only(reading)
+    return reading if enough else for_display_only(reading)
 
 
-def describe(broken):
-    """["Nervión AS01", "Nervión ES02"] -> ["Nervión: lift, escalator out of service"]."""
-    stations = {}
-    for name in broken:
-        station, code = name.rsplit(" ", 1)
-        kind = KINDS.get(code[:2], "lift")
-        kinds = stations.setdefault(station, [])
-        if kind not in kinds:
-            kinds.append(kind)
-    return [f"{station}: {', '.join(kinds)} out of service" for station, kinds in stations.items()]
+def describe(station, broken):
+    """"Nervión: lift, escalator out of service"."""
+    kinds = [name for code, name in (("AS", "lift"), ("ES", "escalator"))
+             if any(device.startswith(code) for device in broken)]
+    return f"{station}: {', '.join(kinds) or 'lift'} out of service"

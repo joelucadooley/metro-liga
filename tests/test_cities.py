@@ -9,7 +9,6 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-import league
 from cities import barcelona, bilbao, granada, madrid, malaga, palma, sevilla, valencia
 from cities.common import Unreadable, judge
 
@@ -192,13 +191,19 @@ class Valencia(unittest.TestCase):
 # ── Segunda ──────────────────────────────────────────────────────────────────
 
 NOW = datetime(2026, 12, 23, 11, 0, tzinfo=timezone.utc)  # midday in Spain
-NOON = NOW.astimezone(league.SPAIN)
 
 
 class Sevilla(unittest.TestCase):
-    def devices(self, *broken):
-        names = [f"Station {n} {kind}0{i}" for n in range(12) for kind in ("AS", "ES") for i in (1, 2)]
-        return {name: name not in broken for name in names}
+    def lap(self, memory, when, broken=(), silent=()):
+        """One turn for every station. `broken` is {"NE": ["AS01"]}."""
+        for _ in sevilla.STATIONS:
+            code = sevilla.next_station(memory)
+            if code in silent:
+                continue
+            answer = [{"AcrEstacion": code, "Dispositivo": d, "Label": sevilla.STATIONS[code],
+                       "Valor": "false" if d in dict(broken).get(code, ()) else "true"}
+                      for d in ("AS01", "AS02", "ES01", "ES02")]
+            sevilla.remember(memory, code, sevilla.parse_lifts(answer), when)
 
     def test_incident_feed(self):
         self.assertEqual(sevilla.parse_incident({"count": 0, "results": []}), (None, None))
@@ -207,29 +212,50 @@ class Sevilla(unittest.TestCase):
         with self.assertRaises(Unreadable):
             sevilla.parse_incident({"error": "invalid_token"})
 
-    def test_a_lift_has_to_be_out_in_two_checks(self):
+    def test_stations_take_turns(self):
         memory = {}
-        sevilla.remember(memory, self.devices("Station 1 AS01"), NOW)
-        self.assertEqual(sevilla.combine((None, None), memory, NOW, NOON)["severity"], "clear")
-        sevilla.remember(memory, self.devices("Station 1 AS01", "Station 1 ES02"), NOW + timedelta(hours=1))
-        reading = sevilla.combine((None, None), memory, NOW + timedelta(hours=1), NOON)
-        self.assertEqual((reading["severity"], reading["description"]), ("minor", "Station 1: lift out of service"))
+        first_lap = [sevilla.next_station(memory) for _ in sevilla.STATIONS]
+        self.assertEqual(first_lap, list(sevilla.STATIONS))
+        self.assertEqual(sevilla.next_station(memory), first_lap[0])
 
-    def test_lifts_switched_off_at_night_are_not_faults(self):
-        off = {name: "AS" not in name for name in self.devices()}
-        with self.assertRaises(Unreadable):
-            sevilla.remember({}, off, NOW)
+    def test_a_lift_has_to_be_out_two_turns_running(self):
+        memory = {}
+        self.lap(memory, NOW, {"NE": ["AS01"]})
+        self.assertEqual(sevilla.combine((None, None), memory, NOW)["severity"], "clear")
+        self.lap(memory, NOW + timedelta(hours=2), {"NE": ["AS01", "ES02"], "GP": ["AS02"]})
+        reading = sevilla.combine((None, None), memory, NOW + timedelta(hours=2))
+        self.assertEqual((reading["severity"], reading["description"]),
+                         ("minor", "Nervión: lift out of service"))
 
-    def test_no_win_if_the_lifts_were_never_checked(self):
+    def test_the_day_does_not_count_until_most_stations_are_known(self):
+        memory = {}
+        sevilla.remember(memory, sevilla.next_station(memory), {"AS01": True}, NOW)
+        self.assertEqual(sevilla.combine((None, None), memory, NOW)["counts"], False)
+        self.lap(memory, NOW)
+        self.assertNotIn("counts", sevilla.combine((None, None), memory, NOW))
+
+    def test_one_silent_station_does_not_matter_but_most_of_them_do(self):
+        memory = {}
+        for hour in (0, 2, 4):
+            self.lap(memory, NOW + timedelta(hours=hour), silent=("NE",))
+        self.assertEqual(sevilla.combine((None, None), memory, NOW + timedelta(hours=4))["severity"], "clear")
+        with self.assertRaises(Unreadable):  # nothing has answered since yesterday
+            sevilla.combine((None, None), memory, NOW + timedelta(hours=24))
+
+    def test_an_incident_counts_whatever_the_lifts_say(self):
+        self.assertEqual(sevilla.combine(("incident", "Servicio suspendido"), {}, NOW)["severity"], "incident")
+
+    def test_lifts_switched_off_are_not_faults(self):
+        memory, off = {}, {code: ["AS01", "AS02"] for code in sevilla.STATIONS}
+        self.lap(memory, NOW, off)
+        self.lap(memory, NOW + timedelta(hours=2), off)
         with self.assertRaises(Unreadable):
-            sevilla.combine((None, None), {}, NOW, NOON)
-        early = sevilla.combine((None, None), {}, NOW, NOON.replace(hour=6))
-        self.assertEqual((early["severity"], early["counts"]), ("clear", False))
+            sevilla.combine((None, None), memory, NOW + timedelta(hours=2))
 
     def test_devices_the_operator_ignores(self):
         answer = [{"AcrEstacion": "JB", "Dispositivo": "AS03", "Valor": "false"},
                   {"AcrEstacion": "JB", "Dispositivo": "AS01", "Valor": "false"}]
-        self.assertEqual(sevilla.parse_lifts("San Juan Bajo", answer), {"San Juan Bajo AS01": False})
+        self.assertEqual(sevilla.parse_lifts(answer), {"AS01": False})
 
 
 class Bilbao(unittest.TestCase):
