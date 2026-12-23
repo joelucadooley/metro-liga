@@ -34,7 +34,10 @@ POINTS = {"W": 3, "D": 1, "L": 0}
 TALLY = {"W": "wins", "D": "draws", "L": "losses"}
 RANK = {"clear": 0, "minor": 1, "incident": 2}
 
-DAY_STARTS = 6                      # hour of the day, Spanish time
+HOURS = (6, 24)                     # the part of the day that counts, Spanish time
+# Metros close early on the evenings of 24 and 31 December and open late the next
+# morning. That's planned, so nobody should lose points for it.
+SPECIAL_HOURS = {"12-24": (6, 20), "12-25": (10, 24), "12-31": (6, 20), "01-01": (10, 24)}
 CONFIRM = 2                         # readings in a row before a problem counts
 MIN_READINGS = 12                   # good readings needed for a clean day (about an hour)
 KEEP_LAST_FOR = timedelta(hours=1)  # show the last good status this long before "?"
@@ -52,6 +55,12 @@ def blank_line():
         "seasonPts": 0, "checks": 0, "wins": 0, "draws": 0, "losses": 0,
         "recentForm": [], "today": blank_day(),
     }
+
+
+def counts_now(local):
+    """Is this one of the hours that count towards the day's result?"""
+    first, last = SPECIAL_HOURS.get(f"{local:%m-%d}", HOURS)
+    return first <= local.hour < last
 
 
 def new_league(names):
@@ -99,7 +108,7 @@ def update(league, readings, now=None):
     for name, line in league["lines"].items():
         reading = readings.get(name)
         if reading:
-            record(line, reading, now, counts=local.hour >= DAY_STARTS)
+            record(line, reading, now, counts=counts_now(local))
 
     league["updated"] = now.isoformat(timespec="seconds")
     return league

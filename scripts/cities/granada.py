@@ -24,12 +24,12 @@ STOPS = 26
 GAP = 3  # stops in a row without trams before we call it an incident
 
 
-def read(browser, local, **_):
+def read(browser, local, is_open=True, **_):
     page = browser.new_page()
     page.goto(URL, wait_until="domcontentloaded", timeout=30_000)
     page.wait_for_selector("table.tablahorarios td.HRdato", timeout=25_000)
     board = parse(page.content())
-    return {"GRN_L1": judge_board(board, open_now=local.hour in WATCH)}
+    return {"GRN_L1": judge_board(board, open_now=is_open and local.hour in WATCH)}
 
 
 def parse(html):

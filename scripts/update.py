@@ -48,8 +48,9 @@ def read_city(city, chromium, now, memory):
         browser.route("**/*", lambda route: route.abort()
                       if route.request.resource_type in SKIP else route.continue_())
         try:
-            return city.read(browser=browser, now=now, local=now.astimezone(league.SPAIN),
-                             memory=memory)
+            local = now.astimezone(league.SPAIN)
+            return city.read(browser=browser, now=now, local=local, memory=memory,
+                             is_open=league.counts_now(local))
         except Busy as error:
             print(f"    {brief(error)}")
             break

@@ -82,6 +82,20 @@ class ScoringADay(unittest.TestCase):
         season.jump("2026-12-11T00:02").play(clear())
         self.assertEqual(season.record, (3, 1, 0, 0))
 
+    def test_early_closing_at_christmas_is_nobodys_fault(self):
+        season = Season("2026-12-24T06:00").play(clear(), 160)
+        season.jump("2026-12-24T22:00").play(incident("No service"), 24)
+        season.jump("2026-12-25T00:02").play(incident("No service"), 100)  # until 08:15
+        self.assertEqual(season.record, (3, 1, 0, 0))
+        season.jump("2026-12-25T10:00").play(clear(), 100)
+        season.jump("2026-12-26T00:02").play(clear())
+        self.assertEqual(season.record, (6, 2, 0, 0))
+
+    def test_a_real_incident_at_christmas_still_counts(self):
+        season = Season("2026-12-24T12:00").play(incident("No trains"), 3).play(clear(), 50)
+        season.jump("2026-12-25T00:02").play(clear())
+        self.assertEqual(season.record, (0, 0, 0, 1))
+
     def test_the_day_ends_at_midnight_in_spain_not_utc(self):
         season = Season("2026-07-10T06:00").play(clear(), 100)
         league.update(season.table, {"L1": clear()}, datetime.fromisoformat("2026-07-10T21:55:00+00:00"))

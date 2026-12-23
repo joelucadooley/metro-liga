@@ -24,21 +24,5 @@ jobs:
           time pip install -q playwright beautifulsoup4
           time playwright install chromium | tail -2
       - run: python -m unittest discover tests
-      - name: Two of the links that are off by one
-        run: |
-          cat > scripts/try_links.py <<'PY'
-          import json, time
-          from datetime import datetime, timezone
-          from playwright.sync_api import sync_playwright
-          import league, update
-          from cities import sevilla
-          sevilla.LIFT_HOURS = range(24)
-          with sync_playwright() as p:
-              chromium = p.chromium.launch()
-              for link in ("CQ", "OQ"):
-                  memory = {"turns": sevilla.LINKS.index(link)}
-                  found = update.read_city(sevilla, chromium, datetime.now(timezone.utc), memory)
-                  print("LINK", link, found["SVQ_L1"]["severity"], json.dumps(memory["stations"] if "stations" in memory else memory))
-                  time.sleep(75)
-          PY
-          python scripts/try_links.py
+      - run: time python scripts/update.py
+      - run: python scripts/check_sources.py
