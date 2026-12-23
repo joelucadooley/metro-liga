@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-23T05:06:14+00:00",
+  "updated": "2026-12-23T05:11:11+00:00",
   "month": "2026-12",
   "day": "2026-12-23",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -15,7 +15,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -25,7 +25,7 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -33,7 +33,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -43,7 +43,7 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -51,7 +51,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -61,7 +61,7 @@
     "L4": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -69,7 +69,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -79,7 +79,7 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -87,7 +87,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -97,7 +97,7 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -105,7 +105,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -115,7 +115,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -123,7 +123,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -133,7 +133,7 @@
     "L8": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -141,7 +141,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -151,7 +151,7 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -159,7 +159,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -169,7 +169,7 @@
     "L10": {
       "severity": "incident",
       "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -177,9 +177,9 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
-        "minorRun": 2,
-        "incidentRun": 2,
+        "readings": 3,
+        "minorRun": 3,
+        "incidentRun": 3,
         "worst": "incident"
       },
       "noSource": false
@@ -187,7 +187,7 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -195,7 +195,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -205,7 +205,7 @@
     "L12": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -213,7 +213,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -223,7 +223,7 @@
     "R": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T05:06:14+00:00",
+      "readAt": "2026-12-23T05:11:11+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -231,7 +231,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 2,
+        "readings": 3,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
