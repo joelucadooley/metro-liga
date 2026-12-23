@@ -31,17 +31,22 @@ STATIONS = {
 }
 IGNORED = {"JB AS03", "CO AS03", "CO AS04"}  # the operator's own page leaves these out
 
+# The links to open, one per run (?acr=CA). The site's own links are off by one after
+# Cocheras: the one for Condequinto shows Pablo de Olavide, and so on. So we note down
+# whichever station answers, and the last stop's link is here to reach Europa.
+LINKS = [*STATIONS, "OQ"]
+
 LIFT_HOURS = range(8, 22)
 LIFTS_LAST = timedelta(hours=14)  # long enough to carry last night's result to the morning
 ENOUGH = 15                       # stations we need to know about before the day counts
 
 
 def read(browser, now, local, memory, **_):
-    code = next_station(memory) if local.hour in LIFT_HOURS else None
+    link = next_link(memory) if local.hour in LIFT_HOURS else None
 
     wanted = {"incident": "/incidenciasmetro/"}
-    if code:
-        wanted["lifts"] = f"/estados-tce/{code}/"
+    if link:
+        wanted["lifts"] = "/estados-tce/"
     answers = {}
 
     def listen(response):
@@ -55,27 +60,33 @@ def read(browser, now, local, memory, **_):
 
     page = browser.new_page()
     page.on("response", listen)
-    page.goto(f"{URL}?acr={code}" if code else URL, wait_until="domcontentloaded", timeout=30_000)
+    page.goto(f"{URL}?acr={link}" if link else URL, wait_until="domcontentloaded", timeout=30_000)
     for _ in range(80):  # up to 20 seconds
         if all(name in answers and answers[name].status == 200 for name in wanted):
             break
         page.wait_for_timeout(250)
 
     notice = parse_incident(body_of(answers.get("incident"), "the incident feed"))
-    if code:
+    if link:
         try:
-            devices = body_of(answers.get("lifts"), STATIONS[code])
-            remember(memory, code, parse_lifts(devices), now)
+            answer = answers.get("lifts")
+            devices = parse_lifts(body_of(answer, f"the link for {link}"))
+            remember(memory, station_in(answer.url), devices, now)
         except Exception as error:
             print(f"    lifts: {brief(error)}")
     return {"SVQ_L1": combine(notice, memory, now)}
 
 
-def next_station(memory):
+def next_link(memory):
     """Whose turn it is. Counts every try, so one silent station can't hold up the rest."""
     turn = memory.get("turns", 0)
     memory["turns"] = turn + 1
-    return list(STATIONS)[turn % len(STATIONS)]
+    return LINKS[turn % len(LINKS)]
+
+
+def station_in(address):
+    """The station an answer is about: ".../estados-tce/NE/" is Nervión."""
+    return re.search(r"/estados-tce/(\w+)/", address)[1]
 
 
 def body_of(answer, what):
@@ -126,7 +137,7 @@ def combine(notice, memory, now):
     known = {code: station for code, station in memory.get("stations", {}).items()
              if code in STATIONS and now - datetime.fromisoformat(station["at"]) <= LIFTS_LAST}
     enough = len(known) >= ENOUGH
-    if not enough and memory.get("turns", 0) > 2 * len(STATIONS):
+    if not enough and memory.get("turns", 0) > 2 * len(LINKS):
         raise Unreadable(f"only {len(known)} stations are answering about their lifts")
 
     out = sum(len(station["confirmed"]) for station in known.values())

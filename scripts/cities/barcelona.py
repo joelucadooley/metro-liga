@@ -55,7 +55,8 @@ def parse_line(item):
     if status.lower() in NO_INFO:
         return unknown("TMB has no information for this line right now")
     if status.lower() != "normal service":
-        reasons = [t for t in sentences(traffic) if t]
+        # Sometimes the notice only repeats the status ("Part service").
+        reasons = [text for text in sentences(traffic) if len(text.split()) > 3]
         return incident(f"{status}: {reasons[0]}" if reasons else status)
 
     problems = station_problems(stations)
