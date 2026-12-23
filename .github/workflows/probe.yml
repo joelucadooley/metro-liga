@@ -21,10 +21,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: |
-          pip install -q playwright beautifulsoup4
-          playwright install chromium --with-deps > /dev/null
+          time pip install -q playwright beautifulsoup4
+          time playwright install chromium | tail -2
       - run: python -m unittest discover tests
-      - name: Sevilla, one turn
-        run: |
-          time python scripts/update.py sevilla
-          python -c "import json; print('MEMORY', json.dumps(json.load(open('data/segunda_status.json'))['memory']['sevilla'], ensure_ascii=False))"
+      - run: time python scripts/update.py

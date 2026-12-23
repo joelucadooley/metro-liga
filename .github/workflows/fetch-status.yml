@@ -18,7 +18,7 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
 
     steps:
       - name: Checkout repo
@@ -29,10 +29,12 @@ jobs:
         with:
           python-version: '3.11'
 
+      # GitHub's machines already have what Chromium needs. Installing it again with
+      # --with-deps downloads dozens of fonts, which once held a run up for 15 minutes.
       - name: Install dependencies
         run: |
           pip install playwright beautifulsoup4
-          playwright install chromium --with-deps
+          playwright install chromium
 
       - name: Read every city and update the leagues
         run: python scripts/update.py
