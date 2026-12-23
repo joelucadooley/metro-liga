@@ -7,6 +7,10 @@ class Unreadable(Exception):
     """The page didn't load, or no longer looks the way we expect."""
 
 
+class Busy(Unreadable):
+    """The site asked us to slow down, so leave it alone until the next run."""
+
+
 def clear():
     return {"severity": "clear", "description": None}
 

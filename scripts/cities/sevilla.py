@@ -3,16 +3,16 @@
 Opening the page for a station loads two things: the current service incident, if there
 is one, and which of that station's lifts and escalators are working.
 
-The site stops answering if you ask about many stations in a row, so each run opens the
-page for just one of them and they take turns. That's about an hour and a half for the
-whole line. A lift has to be out two turns running to count. Lifts are only looked at
-while the metro is open, because at night they're all switched off.
+The site answers "too many requests" very quickly, so each run opens just one page, for
+one station, and the stations take turns. That's about an hour and a half for the whole
+line. A lift has to be out two turns running to count. Lifts are only looked at while
+the metro is open, because at night they're all switched off.
 """
 
 import re
 from datetime import datetime, timedelta
 
-from .common import (Unreadable, brief, clean, clear, for_display_only, incident,
+from .common import (Busy, Unreadable, brief, clean, clear, for_display_only, incident,
                      judge, list_problems, minor)
 
 LINES = ["SVQ_L1"]
@@ -39,18 +39,25 @@ ENOUGH = 15                       # stations we need to know about before the da
 def read(browser, now, local, memory, **_):
     code = next_station(memory) if local.hour in LIFT_HOURS else None
 
+    wanted = {"incident": "/incidenciasmetro/"}
+    if code:
+        wanted["lifts"] = f"/estados-tce/{code}/"
     answers = {}
+
     def listen(response):
-        if "/incidenciasmetro/" in response.url:
-            answers["incident"] = response
-        elif code and f"/estados-tce/{code}/" in response.url:
-            answers["lifts"] = response
+        for name, address in wanted.items():
+            # The page asks for some things twice. One good answer is all we need.
+            if address in response.url and (response.status == 200 or name not in answers):
+                answers[name] = response
+            # It starts by getting itself a visitor's pass. Without one, nothing else follows.
+            if "/auth/" in response.url and response.status == 429:
+                answers.setdefault(name, response)
 
     page = browser.new_page()
     page.on("response", listen)
     page.goto(f"{URL}?acr={code}" if code else URL, wait_until="domcontentloaded", timeout=30_000)
-    for _ in range(100):
-        if "incident" in answers and ("lifts" in answers or not code):
+    for _ in range(80):  # up to 20 seconds
+        if all(name in answers and answers[name].status == 200 for name in wanted):
             break
         page.wait_for_timeout(250)
 
@@ -74,6 +81,8 @@ def next_station(memory):
 def body_of(answer, what):
     if not answer:
         raise Unreadable(f"no answer from {what}")
+    if answer.status == 429:
+        raise Busy(f"{what} says we're asking too often")
     if answer.status != 200:
         raise Unreadable(f"{what} answered {answer.status}")
     return answer.json()

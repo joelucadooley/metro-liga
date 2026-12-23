@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from cities import barcelona, bilbao, granada, madrid, malaga, palma, sevilla, valencia
-from cities.common import Unreadable, judge
+from cities.common import Busy, Unreadable, judge
 
 
 def severities(readings):
@@ -251,6 +251,15 @@ class Sevilla(unittest.TestCase):
         self.lap(memory, NOW + timedelta(hours=2), off)
         with self.assertRaises(Unreadable):
             sevilla.combine((None, None), memory, NOW + timedelta(hours=2))
+
+    def test_slows_down_when_the_site_asks(self):
+        class Answer:
+            status = 429
+        with self.assertRaises(Busy):
+            sevilla.body_of(Answer, "the incident feed")
+        Answer.status = 500
+        with self.assertRaises(Unreadable):
+            sevilla.body_of(Answer, "the incident feed")
 
     def test_devices_the_operator_ignores(self):
         answer = [{"AcrEstacion": "JB", "Dispositivo": "AS03", "Valor": "false"},
