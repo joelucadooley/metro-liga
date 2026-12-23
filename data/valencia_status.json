@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-23T22:50:58+00:00",
+  "updated": "2026-12-23T22:55:55+00:00",
   "month": "2026-12",
   "day": "2026-12-23",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Patraix: lift out of service (Andén destino Lliria / Bétera)",
-      "readAt": "2026-12-23T22:50:58+00:00",
+      "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
+      "readAt": "2026-12-23T22:55:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -15,8 +15,8 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 213,
-        "minorRun": 213,
+        "readings": 214,
+        "minorRun": 214,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -24,8 +24,8 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Patraix: lift out of service (Andén destino Lliria / Bétera)",
-      "readAt": "2026-12-23T22:50:58+00:00",
+      "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
+      "readAt": "2026-12-23T22:55:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -33,17 +33,17 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 213,
-        "minorRun": 213,
+        "readings": 214,
+        "minorRun": 214,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "L3": {
-      "severity": "minor",
-      "description": "Faitanar: lift out of service",
-      "readAt": "2026-12-23T22:50:58+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-23T22:55:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -51,17 +51,17 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 213,
-        "minorRun": 35,
+        "readings": 214,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "L5": {
-      "severity": "minor",
-      "description": "Faitanar: lift out of service",
-      "readAt": "2026-12-23T22:50:58+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-23T22:55:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -69,17 +69,17 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 213,
-        "minorRun": 35,
+        "readings": 214,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "L7": {
-      "severity": "minor",
-      "description": "Patraix: lift out of service (Andén destino Lliria / Bétera)",
-      "readAt": "2026-12-23T22:50:58+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-23T22:55:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -87,17 +87,17 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 213,
-        "minorRun": 43,
+        "readings": 214,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "L9": {
-      "severity": "minor",
-      "description": "Faitanar: lift out of service",
-      "readAt": "2026-12-23T22:50:58+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-23T22:55:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -105,8 +105,8 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 213,
-        "minorRun": 35,
+        "readings": 214,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
       },
