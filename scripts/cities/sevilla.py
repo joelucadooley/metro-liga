@@ -41,8 +41,8 @@ LIFTS_LAST = timedelta(hours=14)  # long enough to carry last night's result to 
 ENOUGH = 15                       # stations we need to know about before the day counts
 
 
-def read(browser, now, local, memory, **_):
-    link = next_link(memory) if local.hour in LIFT_HOURS else None
+def read(browser, now, local, memory, is_open=True, **_):
+    link = next_link(memory) if is_open and local.hour in LIFT_HOURS else None
 
     wanted = {"incident": "/incidenciasmetro/"}
     if link:

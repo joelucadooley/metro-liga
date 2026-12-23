@@ -21,6 +21,7 @@ Each metro line is treated like a football team, and each day is a match. Every 
 
 - A problem has to show up in two checks in a row to count, so a glitch on an operator's website can't cost a line its day.
 - If a line can't be read, it shows **?** and gets no result. It never gets a free win.
+- On 24 and 31 December only the hours up to 20:00 count, and on 25 December and 1 January only those from 10:00, because metros close early and open late.
 - Tables go back to zero on the 1st of each month.
 
 Lines are ranked by points, with wins as tiebreaker. The table is divided into Champions Metro Zone, Mid-table, and Relegation Zone — just like a real football league.
