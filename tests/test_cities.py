@@ -62,6 +62,15 @@ class Barcelona(unittest.TestCase):
             page = tmb_page(tmb_line("L1", 1, f'<p class="line-status__status">{status}</p>', LIFT_OUT))
             self.assertEqual(severities(barcelona.parse(page))["L1"], "incident", status)
 
+    def test_an_incident_shows_the_reason_if_there_is_one(self):
+        def shown(notice):
+            traffic = f"""<p class="line-status__status">Partial Service</p>
+              <p class="line-status__content">{notice}</p>"""
+            return barcelona.parse(tmb_page(tmb_line("L4", 4, traffic)))["L4"]["description"]
+        self.assertEqual(shown("Part service"), "Partial Service")
+        self.assertEqual(shown("No trains between Verdaguer and Bogatell."),
+                         "Partial Service: No trains between Verdaguer and Bogatell.")
+
     def test_no_information_is_not_an_incident(self):
         page = tmb_page(tmb_line("L1", 1, '<p class="line-status__status">Info not available</p>'))
         self.assertEqual(severities(barcelona.parse(page))["L1"], "unknown")
@@ -194,11 +203,22 @@ NOW = datetime(2026, 12, 23, 11, 0, tzinfo=timezone.utc)  # midday in Spain
 
 
 class Sevilla(unittest.TestCase):
-    def lap(self, memory, when, broken=(), silent=()):
-        """One turn for every station. `broken` is {"NE": ["AS01"]}."""
-        for _ in sevilla.STATIONS:
-            code = sevilla.next_station(memory)
-            if code in silent:
+    # The operator's list of stations, with the number each one has. There's no 16.
+    NUMBERS = dict(zip(["CE", *sevilla.STATIONS, "OQ"], [*range(16), *range(17, 22)]))
+
+    def station_shown(self, link, fixed=False):
+        """What the operator's page does with a link: takes the station's place in the
+        list, then looks for the station with that number."""
+        if fixed:
+            return link
+        place = list(self.NUMBERS).index(link)
+        return next((code for code, number in self.NUMBERS.items() if number == place), None)
+
+    def lap(self, memory, when, broken=(), silent=(), fixed=False):
+        """One turn for every link. `broken` is {"NE": ["AS01"]}."""
+        for _ in sevilla.LINKS:
+            code = self.station_shown(sevilla.next_link(memory), fixed)
+            if code in silent or code not in sevilla.STATIONS:
                 continue
             answer = [{"AcrEstacion": code, "Dispositivo": d, "Label": sevilla.STATIONS[code],
                        "Valor": "false" if d in dict(broken).get(code, ()) else "true"}
@@ -214,9 +234,19 @@ class Sevilla(unittest.TestCase):
 
     def test_stations_take_turns(self):
         memory = {}
-        first_lap = [sevilla.next_station(memory) for _ in sevilla.STATIONS]
-        self.assertEqual(first_lap, list(sevilla.STATIONS))
-        self.assertEqual(sevilla.next_station(memory), first_lap[0])
+        first_lap = [sevilla.next_link(memory) for _ in sevilla.LINKS]
+        self.assertEqual(first_lap, sevilla.LINKS)
+        self.assertEqual(sevilla.next_link(memory), first_lap[0])
+
+    def test_every_station_is_reached_even_though_the_links_are_off_by_one(self):
+        self.assertEqual(self.station_shown("CQ"), "UP")  # as seen on the site, 24 Dec 2026
+        for fixed in (False, True):  # and it keeps working if they fix it
+            memory = {}
+            self.lap(memory, NOW, fixed=fixed)
+            self.assertEqual(set(memory["stations"]), set(sevilla.STATIONS))
+
+    def test_the_answer_says_which_station_it_is(self):
+        self.assertEqual(sevilla.station_in("https://www.metro-sevilla.es/api/proxy/estados-tce/UP/"), "UP")
 
     def test_a_lift_has_to_be_out_two_turns_running(self):
         memory = {}
@@ -229,7 +259,7 @@ class Sevilla(unittest.TestCase):
 
     def test_the_day_does_not_count_until_most_stations_are_known(self):
         memory = {}
-        sevilla.remember(memory, sevilla.next_station(memory), {"AS01": True}, NOW)
+        sevilla.remember(memory, sevilla.next_link(memory), {"AS01": True}, NOW)
         self.assertEqual(sevilla.combine((None, None), memory, NOW)["counts"], False)
         self.lap(memory, NOW)
         self.assertNotIn("counts", sevilla.combine((None, None), memory, NOW))
