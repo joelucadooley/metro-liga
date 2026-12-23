@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-23T19:46:02+00:00",
+  "updated": "2026-12-23T19:51:21+00:00",
   "month": "2026-12",
   "day": "2026-12-23",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "Puerta Jerez: lift out of service · Prado de San Sebastián: escalator out of service",
-      "readAt": "2026-12-23T19:46:02+00:00",
+      "readAt": "2026-12-23T19:51:21+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -15,17 +15,17 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 122,
-        "minorRun": 110,
+        "readings": 123,
+        "minorRun": 111,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "BIL_L1": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2026-12-23T19:46:02+00:00",
+      "severity": "minor",
+      "description": "Platform lift at Basarrate towards Etxebarri/Basauri is out of service",
+      "readAt": "2026-12-23T19:51:21+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -33,17 +33,17 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 176,
-        "minorRun": 0,
+        "readings": 177,
+        "minorRun": 1,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "BIL_L2": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2026-12-23T19:46:02+00:00",
+      "severity": "minor",
+      "description": "Platform lift at Basarrate towards Etxebarri/Basauri is out of service",
+      "readAt": "2026-12-23T19:51:21+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -51,8 +51,8 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 176,
-        "minorRun": 0,
+        "readings": 177,
+        "minorRun": 1,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -97,7 +97,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T19:46:02+00:00",
+      "readAt": "2026-12-23T19:51:21+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -105,7 +105,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 176,
+        "readings": 177,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -115,7 +115,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-23T19:46:02+00:00",
+      "readAt": "2026-12-23T19:51:21+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -123,7 +123,7 @@
       "losses": 0,
       "recentForm": [],
       "today": {
-        "readings": 176,
+        "readings": 177,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -134,7 +134,7 @@
   "lastMonth": null,
   "memory": {
     "sevilla": {
-      "turns": 136,
+      "turns": 137,
       "stations": {
         "CA": {
           "at": "2026-12-23T19:35:50+00:00",
@@ -155,7 +155,7 @@
           "confirmed": []
         },
         "BI": {
-          "at": "2026-12-23T18:16:05+00:00",
+          "at": "2026-12-23T19:51:21+00:00",
           "devices": 2,
           "broken": [],
           "confirmed": []
