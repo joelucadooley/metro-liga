@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-24T07:16:13+00:00",
+  "updated": "2026-12-24T07:20:56+00:00",
   "month": "2026-12",
   "day": "2026-12-24",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Pinar de Chamartín: escalators out of service · Chamartín: lifts, escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · +5 more stations",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -17,8 +17,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -27,7 +27,7 @@
     "L2": {
       "severity": "minor",
       "description": "Avenida de Guadalajara: escalators out of service · Alsacia: escalators out of service · Sol: escalators out of service",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -37,8 +37,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -47,7 +47,7 @@
     "L3": {
       "severity": "minor",
       "description": "Villaverde Alto: escalators out of service · San Cristóbal: lifts out of service · Ciudad de los Ángeles: escalators out of service · +4 more stations",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -57,8 +57,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -67,7 +67,7 @@
     "L4": {
       "severity": "minor",
       "description": "Alonso Martínez: escalators out of service · Arturo Soria: escalators out of service · Esperanza: escalators out of service · +5 more stations",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -77,8 +77,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -87,7 +87,7 @@
     "L5": {
       "severity": "minor",
       "description": "Alonso Martínez: escalators out of service · Gran Vía: lifts out of service · Callao: escalators out of service",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -97,8 +97,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -107,7 +107,7 @@
     "L6": {
       "severity": "minor",
       "description": "Usera: escalators out of service · Méndez Álvaro: escalators out of service · Pacífico: escalators out of service · +6 more stations",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 0,
       "checks": 1,
       "wins": 0,
@@ -117,8 +117,8 @@
         "L"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -127,7 +127,7 @@
     "L7": {
       "severity": "minor",
       "description": "Hospital del Henares: escalators out of service · Barrio del Puerto: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · +7 more stations",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -137,8 +137,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -147,7 +147,7 @@
     "L8": {
       "severity": "minor",
       "description": "Nuevos Ministerios: escalators, rampa out of service · Pinar del Rey: lifts out of service · Mar de Cristal: lifts out of service",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -157,8 +157,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -167,7 +167,7 @@
     "L9": {
       "severity": "minor",
       "description": "Plaza de Castilla: lifts, escalators, walkways out of service · Vinateros: escalators out of service · Valdebernardo: escalators out of service · +2 more stations",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -177,8 +177,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -187,7 +187,7 @@
     "L10": {
       "severity": "incident",
       "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 0,
       "checks": 1,
       "wins": 0,
@@ -197,9 +197,9 @@
         "L"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 28,
-        "incidentRun": 28,
+        "readings": 29,
+        "minorRun": 29,
+        "incidentRun": 29,
         "worst": "incident"
       },
       "noSource": false
@@ -207,7 +207,7 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -217,7 +217,7 @@
         "D"
       ],
       "today": {
-        "readings": 28,
+        "readings": 29,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -227,7 +227,7 @@
     "L12": {
       "severity": "minor",
       "description": "Puerta del Sur: escalators out of service · Parque Oeste: escalators out of service · Manuela Malasaña: escalators out of service · +4 more stations",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -237,8 +237,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -247,7 +247,7 @@
     "R": {
       "severity": "minor",
       "description": "Príncipe Pío: lifts out of service",
-      "readAt": "2026-12-24T07:16:13+00:00",
+      "readAt": "2026-12-24T07:20:56+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -257,8 +257,8 @@
         "D"
       ],
       "today": {
-        "readings": 28,
-        "minorRun": 25,
+        "readings": 29,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
