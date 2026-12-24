@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-24T02:57:11+00:00",
+  "updated": "2026-12-24T03:01:26+00:00",
   "month": "2026-12",
   "day": "2026-12-24",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "Prado de San Sebastián: escalator out of service",
-      "readAt": "2026-12-24T02:57:11+00:00",
+      "readAt": "2026-12-24T03:01:26+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -27,7 +27,7 @@
     "BIL_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T02:57:11+00:00",
+      "readAt": "2026-12-24T03:01:26+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -47,7 +47,7 @@
     "BIL_L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T02:57:11+00:00",
+      "readAt": "2026-12-24T03:01:26+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -123,7 +123,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T02:57:11+00:00",
+      "readAt": "2026-12-24T03:01:26+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
