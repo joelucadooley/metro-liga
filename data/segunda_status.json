@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-24T06:51:02+00:00",
+  "updated": "2026-12-24T06:55:41+00:00",
   "month": "2026-12",
   "day": "2026-12-24",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "Prado de San Sebastián: escalator out of service",
-      "readAt": "2026-12-24T06:51:02+00:00",
+      "readAt": "2026-12-24T06:55:41+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -17,8 +17,8 @@
         "D"
       ],
       "today": {
-        "readings": 23,
-        "minorRun": 23,
+        "readings": 24,
+        "minorRun": 24,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -27,7 +27,7 @@
     "BIL_L1": {
       "severity": "minor",
       "description": "Platform lift at Basarrate towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-24T06:51:02+00:00",
+      "readAt": "2026-12-24T06:55:41+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -37,8 +37,8 @@
         "D"
       ],
       "today": {
-        "readings": 23,
-        "minorRun": 3,
+        "readings": 24,
+        "minorRun": 4,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -47,7 +47,7 @@
     "BIL_L2": {
       "severity": "minor",
       "description": "Platform lift at Basarrate towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-24T06:51:02+00:00",
+      "readAt": "2026-12-24T06:55:41+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -57,8 +57,8 @@
         "D"
       ],
       "today": {
-        "readings": 23,
-        "minorRun": 3,
+        "readings": 24,
+        "minorRun": 4,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -103,7 +103,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T06:51:02+00:00",
+      "readAt": "2026-12-24T06:55:41+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -113,7 +113,7 @@
         "W"
       ],
       "today": {
-        "readings": 21,
+        "readings": 22,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -123,7 +123,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T06:51:02+00:00",
+      "readAt": "2026-12-24T06:55:41+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -133,7 +133,7 @@
         "W"
       ],
       "today": {
-        "readings": 23,
+        "readings": 24,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
