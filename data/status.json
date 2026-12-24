@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-24T03:50:56+00:00",
+  "updated": "2026-12-24T03:55:48+00:00",
   "month": "2026-12",
   "day": "2026-12-24",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Catalunya: From today, and until December 30th, the connection halls between both plattforms at L1, and the ones connecting both plattforma al L3 at Catalunya station, are closed due to improvement works · Plaça de Sants: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work",
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -27,7 +27,7 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -47,7 +47,7 @@
     "L3": {
       "severity": "minor",
       "description": "Sants Estació: Until, January 14th, approximately, the escalator connecting the Zona Universitària plattform and the inferior lobby at Numancia's acces, at Sants Estació station, out of service due to improvement works · Palau Reial: Until 13 January, the escalator going up from the Trinitat Nova plattform at Palau Reial station is temporarily out of service due to improvement works · +1 more station",
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -67,7 +67,7 @@
     "L4": {
       "severity": "minor",
       "description": "Verdaguer: Until 01/02/2027, the escalator from the platform direction La Pau to the lobby of the Verdaguer station (L4) temporarily out of service",
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 0,
       "checks": 1,
       "wins": 0,
@@ -87,7 +87,7 @@
     "L5": {
       "severity": "minor",
       "description": "Badal: Until 12/01/2027, the escalator that connects the main hall of Carrer de Sants with the lower hall, at Badal station will be out of service due to maintenance work · Plaça de Sants: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work",
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -107,7 +107,7 @@
     "L9N": {
       "severity": "minor",
       "description": "Can Peixauet: Starting November 30th and for approximately 5 weeks, the elevator at Can Peixauet station — which provides access to the outside from the main hall —will be out of service",
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -127,7 +127,7 @@
     "L9S": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -147,7 +147,7 @@
     "L10N": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -167,7 +167,7 @@
     "L10S": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -187,7 +187,7 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T03:50:56+00:00",
+      "readAt": "2026-12-24T03:55:48+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
