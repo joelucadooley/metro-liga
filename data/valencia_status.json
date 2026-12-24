@@ -1,103 +1,108 @@
 {
   "format": 2,
-  "updated": "2026-12-24T22:55:52+00:00",
+  "updated": "2026-12-24T23:01:22+00:00",
   "month": "2026-12",
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
-      "readAt": "2026-12-24T22:55:52+00:00",
-      "seasonPts": 1,
-      "checks": 1,
+      "readAt": "2026-12-24T23:01:22+00:00",
+      "seasonPts": 2,
+      "checks": 2,
       "wins": 0,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
       "recentForm": [
+        "D",
         "D"
       ],
       "today": {
-        "readings": 168,
-        "minorRun": 168,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
-      "readAt": "2026-12-24T22:55:52+00:00",
-      "seasonPts": 1,
-      "checks": 1,
+      "readAt": "2026-12-24T23:01:22+00:00",
+      "seasonPts": 2,
+      "checks": 2,
       "wins": 0,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
       "recentForm": [
+        "D",
         "D"
       ],
       "today": {
-        "readings": 168,
-        "minorRun": 168,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T22:55:52+00:00",
-      "seasonPts": 1,
-      "checks": 1,
+      "readAt": "2026-12-24T23:01:22+00:00",
+      "seasonPts": 2,
+      "checks": 2,
       "wins": 0,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
       "recentForm": [
+        "D",
         "D"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T22:55:52+00:00",
-      "seasonPts": 1,
-      "checks": 1,
+      "readAt": "2026-12-24T23:01:22+00:00",
+      "seasonPts": 2,
+      "checks": 2,
       "wins": 0,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
       "recentForm": [
+        "D",
         "D"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T22:55:52+00:00",
-      "seasonPts": 1,
-      "checks": 1,
-      "wins": 0,
+      "readAt": "2026-12-24T23:01:22+00:00",
+      "seasonPts": 4,
+      "checks": 2,
+      "wins": 1,
       "draws": 1,
       "losses": 0,
       "recentForm": [
-        "D"
+        "D",
+        "W"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -107,20 +112,21 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T22:55:52+00:00",
-      "seasonPts": 1,
-      "checks": 1,
+      "readAt": "2026-12-24T23:01:22+00:00",
+      "seasonPts": 2,
+      "checks": 2,
       "wins": 0,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
       "recentForm": [
+        "D",
         "D"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     }
