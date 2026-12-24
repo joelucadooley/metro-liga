@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-24T07:01:26+00:00",
+  "updated": "2026-12-24T07:05:50+00:00",
   "month": "2026-12",
   "day": "2026-12-24",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
-      "readAt": "2026-12-24T07:01:26+00:00",
+      "readAt": "2026-12-24T07:05:50+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -17,8 +17,8 @@
         "D"
       ],
       "today": {
-        "readings": 25,
-        "minorRun": 25,
+        "readings": 26,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -27,7 +27,7 @@
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35)",
-      "readAt": "2026-12-24T07:01:26+00:00",
+      "readAt": "2026-12-24T07:05:50+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -37,8 +37,8 @@
         "D"
       ],
       "today": {
-        "readings": 25,
-        "minorRun": 25,
+        "readings": 26,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -47,7 +47,7 @@
     "L3": {
       "severity": "minor",
       "description": "Xàtiva: lift out of service (Pasillo peatonal entre Xátiva y Alacant) · Benimaclet: lift out of service (Andén destino Aeroport / Riba-roja de Túria)",
-      "readAt": "2026-12-24T07:01:26+00:00",
+      "readAt": "2026-12-24T07:05:50+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -57,8 +57,8 @@
         "D"
       ],
       "today": {
-        "readings": 25,
-        "minorRun": 22,
+        "readings": 26,
+        "minorRun": 23,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -67,7 +67,7 @@
     "L5": {
       "severity": "minor",
       "description": "Xàtiva: lift out of service (Pasillo peatonal entre Xátiva y Alacant)",
-      "readAt": "2026-12-24T07:01:26+00:00",
+      "readAt": "2026-12-24T07:05:50+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -77,8 +77,8 @@
         "D"
       ],
       "today": {
-        "readings": 25,
-        "minorRun": 22,
+        "readings": 26,
+        "minorRun": 23,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -87,7 +87,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-24T07:01:26+00:00",
+      "readAt": "2026-12-24T07:05:50+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -97,7 +97,7 @@
         "D"
       ],
       "today": {
-        "readings": 25,
+        "readings": 26,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -107,7 +107,7 @@
     "L9": {
       "severity": "minor",
       "description": "Xàtiva: lift out of service (Pasillo peatonal entre Xátiva y Alacant) · Benimaclet: lift out of service (Andén destino Aeroport / Riba-roja de Túria)",
-      "readAt": "2026-12-24T07:01:26+00:00",
+      "readAt": "2026-12-24T07:05:50+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -117,8 +117,8 @@
         "D"
       ],
       "today": {
-        "readings": 25,
-        "minorRun": 22,
+        "readings": 26,
+        "minorRun": 23,
         "incidentRun": 0,
         "worst": "minor"
       },
