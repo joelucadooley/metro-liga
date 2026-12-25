@@ -1,69 +1,72 @@
 {
   "format": 2,
-  "updated": "2026-12-25T22:55:48+00:00",
+  "updated": "2026-12-25T23:01:20+00:00",
   "month": "2026-12",
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "Prado de San Sebastián: escalator out of service",
-      "readAt": "2026-12-25T22:55:48+00:00",
-      "seasonPts": 2,
-      "checks": 2,
+      "readAt": "2026-12-25T23:01:20+00:00",
+      "seasonPts": 3,
+      "checks": 3,
       "wins": 0,
-      "draws": 2,
+      "draws": 3,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 161,
-        "minorRun": 161,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "BIL_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T22:55:48+00:00",
-      "seasonPts": 2,
-      "checks": 2,
+      "readAt": "2026-12-25T23:01:20+00:00",
+      "seasonPts": 3,
+      "checks": 3,
       "wins": 0,
-      "draws": 2,
+      "draws": 3,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "BIL_L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T22:55:48+00:00",
-      "seasonPts": 2,
-      "checks": 2,
+      "readAt": "2026-12-25T23:01:20+00:00",
+      "seasonPts": 3,
+      "checks": 3,
       "wins": 0,
-      "draws": 2,
+      "draws": 3,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
@@ -106,18 +109,19 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T22:55:48+00:00",
-      "seasonPts": 6,
-      "checks": 2,
-      "wins": 2,
+      "readAt": "2026-12-25T23:01:20+00:00",
+      "seasonPts": 9,
+      "checks": 3,
+      "wins": 3,
       "draws": 0,
       "losses": 0,
       "recentForm": [
         "W",
+        "W",
         "W"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -127,18 +131,19 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T22:55:48+00:00",
-      "seasonPts": 6,
-      "checks": 2,
-      "wins": 2,
+      "readAt": "2026-12-25T23:01:20+00:00",
+      "seasonPts": 9,
+      "checks": 3,
+      "wins": 3,
       "draws": 0,
       "losses": 0,
       "recentForm": [
         "W",
+        "W",
         "W"
       ],
       "today": {
-        "readings": 168,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
