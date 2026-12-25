@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-25T00:21:12+00:00",
+  "updated": "2026-12-25T00:25:43+00:00",
   "month": "2026-12",
   "day": "2026-12-25",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Pinar de Chamartín: lifts, escalators out of service · Bambú: escalators out of service · Chamartín: lifts, escalators, rampa out of service · +19 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -28,7 +28,7 @@
     "L2": {
       "severity": "minor",
       "description": "Las Rosas: lifts, escalators out of service · Avenida de Guadalajara: lifts, escalators out of service · Alsacia: lifts, escalators out of service · +10 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -49,7 +49,7 @@
     "L3": {
       "severity": "minor",
       "description": "El Casar: lifts, escalators out of service · Villaverde Alto: lifts, escalators out of service · San Cristóbal: lifts, escalators out of service · +16 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 1,
       "checks": 2,
       "wins": 0,
@@ -70,7 +70,7 @@
     "L4": {
       "severity": "minor",
       "description": "Argüelles: lifts, escalators out of service · Bilbao: lifts out of service · Alonso Martínez: escalators out of service · +15 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -91,7 +91,7 @@
     "L5": {
       "severity": "minor",
       "description": "Alameda de Osuna: lifts, escalators out of service · El Capricho: lifts, escalators out of service · Canillejas: escalators out of service · +16 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -112,7 +112,7 @@
     "L6": {
       "severity": "incident",
       "description": "Service interrupted on Line 6 from 11:00 p.m., Sunday to Thursday.",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 1,
       "checks": 2,
       "wins": 0,
@@ -133,7 +133,7 @@
     "L7": {
       "severity": "minor",
       "description": "Hospital del Henares: lifts, escalators out of service · Henares: lifts, escalators out of service · Jarama: lifts, escalators out of service · +27 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -154,7 +154,7 @@
     "L8": {
       "severity": "minor",
       "description": "Nuevos Ministerios: lifts, escalators, walkways, rampa out of service · Colombia: lifts, escalators out of service · Pinar del Rey: lifts, escalators out of service · +5 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -175,7 +175,7 @@
     "L9": {
       "severity": "minor",
       "description": "Paco de Lucía: escalators out of service · Mirasierra: lifts, escalators out of service · Herrera Oria: escalators out of service · +26 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -196,7 +196,7 @@
     "L10": {
       "severity": "incident",
       "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 0,
       "checks": 2,
       "wins": 0,
@@ -217,7 +217,7 @@
     "L11": {
       "severity": "minor",
       "description": "Plaza Elíptica: lifts, escalators, walkways out of service · Abrantes: lifts, escalators out of service · Pan Bendito: lifts, escalators out of service · +4 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -238,7 +238,7 @@
     "L12": {
       "severity": "minor",
       "description": "Puerta del Sur: escalators out of service · Parque de Lisboa: lifts, escalators out of service · Alcorcón Central: lifts, escalators out of service · +25 more stations",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -259,7 +259,7 @@
     "R": {
       "severity": "minor",
       "description": "Ópera: lifts, escalators out of service · Príncipe Pío: lifts, escalators out of service",
-      "readAt": "2026-12-25T00:21:12+00:00",
+      "readAt": "2026-12-25T00:25:43+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
