@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-25T14:05:49+00:00",
+  "updated": "2026-12-25T14:10:55+00:00",
   "month": "2026-12",
   "day": "2026-12-25",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · Jesús: lift out of service (Andén destino Torrent Avinguda /Castelló) · +1 more station",
-      "readAt": "2026-12-25T14:05:49+00:00",
+      "readAt": "2026-12-25T14:10:55+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -18,8 +18,8 @@
         "D"
       ],
       "today": {
-        "readings": 62,
-        "minorRun": 62,
+        "readings": 63,
+        "minorRun": 63,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -28,7 +28,7 @@
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · Jesús: lift out of service (Andén destino Torrent Avinguda /Castelló) · +1 more station",
-      "readAt": "2026-12-25T14:05:49+00:00",
+      "readAt": "2026-12-25T14:10:55+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -39,8 +39,8 @@
         "D"
       ],
       "today": {
-        "readings": 62,
-        "minorRun": 62,
+        "readings": 63,
+        "minorRun": 63,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -49,7 +49,7 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T14:05:49+00:00",
+      "readAt": "2026-12-25T14:10:55+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -60,7 +60,7 @@
         "D"
       ],
       "today": {
-        "readings": 62,
+        "readings": 63,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -70,7 +70,7 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T14:05:49+00:00",
+      "readAt": "2026-12-25T14:10:55+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -81,7 +81,7 @@
         "D"
       ],
       "today": {
-        "readings": 62,
+        "readings": 63,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -91,7 +91,7 @@
     "L7": {
       "severity": "minor",
       "description": "Jesús: lift out of service (Andén destino Torrent Avinguda /Castelló) · Patraix: lift out of service (Andén destino Torrent Avinguda / Castelló)",
-      "readAt": "2026-12-25T14:05:49+00:00",
+      "readAt": "2026-12-25T14:10:55+00:00",
       "seasonPts": 4,
       "checks": 2,
       "wins": 1,
@@ -102,8 +102,8 @@
         "W"
       ],
       "today": {
-        "readings": 62,
-        "minorRun": 45,
+        "readings": 63,
+        "minorRun": 46,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -112,7 +112,7 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T14:05:49+00:00",
+      "readAt": "2026-12-25T14:10:55+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -123,7 +123,7 @@
         "D"
       ],
       "today": {
-        "readings": 62,
+        "readings": 63,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
