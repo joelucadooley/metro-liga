@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-25T04:25:50+00:00",
+  "updated": "2026-12-25T04:31:14+00:00",
   "month": "2026-12",
   "day": "2026-12-25",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -28,7 +28,7 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -49,7 +49,7 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 1,
       "checks": 2,
       "wins": 0,
@@ -70,7 +70,7 @@
     "L4": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -91,7 +91,7 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -112,7 +112,7 @@
     "L6": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 1,
       "checks": 2,
       "wins": 0,
@@ -133,7 +133,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -154,7 +154,7 @@
     "L8": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -175,7 +175,7 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -196,7 +196,7 @@
     "L10": {
       "severity": "incident",
       "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 0,
       "checks": 2,
       "wins": 0,
@@ -217,7 +217,7 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -238,7 +238,7 @@
     "L12": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -259,7 +259,7 @@
     "R": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T04:25:50+00:00",
+      "readAt": "2026-12-25T04:31:14+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
