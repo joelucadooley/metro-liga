@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-25T00:55:47+00:00",
+  "updated": "2026-12-25T01:01:41+00:00",
   "month": "2026-12",
   "day": "2026-12-25",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16)",
-      "readAt": "2026-12-25T00:55:47+00:00",
+      "readAt": "2026-12-25T01:01:41+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -28,7 +28,7 @@
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16)",
-      "readAt": "2026-12-25T00:55:47+00:00",
+      "readAt": "2026-12-25T01:01:41+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -49,7 +49,7 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T00:55:47+00:00",
+      "readAt": "2026-12-25T01:01:41+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -70,7 +70,7 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T00:55:47+00:00",
+      "readAt": "2026-12-25T01:01:41+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
@@ -91,7 +91,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T00:55:47+00:00",
+      "readAt": "2026-12-25T01:01:41+00:00",
       "seasonPts": 4,
       "checks": 2,
       "wins": 1,
@@ -112,7 +112,7 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-25T00:55:47+00:00",
+      "readAt": "2026-12-25T01:01:41+00:00",
       "seasonPts": 2,
       "checks": 2,
       "wins": 0,
