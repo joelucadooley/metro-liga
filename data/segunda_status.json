@@ -1,13 +1,35 @@
 {
   "format": 2,
-  "updated": "2026-12-26T15:55:44+00:00",
+  "updated": "2026-12-26T16:01:28+00:00",
   "month": "2026-12",
   "day": "2026-12-26",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "San Juan Alto: escalator out of service · Prado de San Sebastián: escalator out of service",
-      "readAt": "2026-12-26T15:55:44+00:00",
+      "readAt": "2026-12-26T16:01:28+00:00",
+      "seasonPts": 3,
+      "checks": 3,
+      "wins": 0,
+      "draws": 3,
+      "losses": 0,
+      "recentForm": [
+        "D",
+        "D",
+        "D"
+      ],
+      "today": {
+        "readings": 134,
+        "minorRun": 134,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
+    },
+    "BIL_L1": {
+      "severity": "minor",
+      "description": "Platform lift at Santutxu towards Etxebarri/Basauri is out of service",
+      "readAt": "2026-12-26T16:01:28+00:00",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
@@ -20,29 +42,7 @@
       ],
       "today": {
         "readings": 133,
-        "minorRun": 133,
-        "incidentRun": 0,
-        "worst": "minor"
-      },
-      "noSource": false
-    },
-    "BIL_L1": {
-      "severity": "minor",
-      "description": "Platform lift at Santutxu towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-26T15:55:44+00:00",
-      "seasonPts": 3,
-      "checks": 3,
-      "wins": 0,
-      "draws": 3,
-      "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D"
-      ],
-      "today": {
-        "readings": 132,
-        "minorRun": 39,
+        "minorRun": 40,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -51,7 +51,7 @@
     "BIL_L2": {
       "severity": "minor",
       "description": "Platform lift at Santutxu towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-26T15:55:44+00:00",
+      "readAt": "2026-12-26T16:01:28+00:00",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
@@ -63,8 +63,8 @@
         "D"
       ],
       "today": {
-        "readings": 132,
-        "minorRun": 39,
+        "readings": 133,
+        "minorRun": 40,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -109,7 +109,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-26T15:55:44+00:00",
+      "readAt": "2026-12-26T16:01:28+00:00",
       "seasonPts": 9,
       "checks": 3,
       "wins": 3,
@@ -121,7 +121,7 @@
         "W"
       ],
       "today": {
-        "readings": 126,
+        "readings": 127,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -131,7 +131,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-26T15:55:44+00:00",
+      "readAt": "2026-12-26T16:01:28+00:00",
       "seasonPts": 9,
       "checks": 3,
       "wins": 3,
@@ -143,7 +143,7 @@
         "W"
       ],
       "today": {
-        "readings": 133,
+        "readings": 134,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -154,7 +154,7 @@
   "lastMonth": null,
   "memory": {
     "sevilla": {
-      "turns": 555,
+      "turns": 556,
       "stations": {
         "CA": {
           "at": "2026-12-26T14:51:14+00:00",
