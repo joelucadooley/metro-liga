@@ -1,13 +1,35 @@
 {
   "format": 2,
-  "updated": "2026-12-26T16:20:55+00:00",
+  "updated": "2026-12-26T16:25:53+00:00",
   "month": "2026-12",
   "day": "2026-12-26",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "San Juan Alto: escalator out of service · Prado de San Sebastián: escalator out of service",
-      "readAt": "2026-12-26T16:20:55+00:00",
+      "readAt": "2026-12-26T16:25:53+00:00",
+      "seasonPts": 3,
+      "checks": 3,
+      "wins": 0,
+      "draws": 3,
+      "losses": 0,
+      "recentForm": [
+        "D",
+        "D",
+        "D"
+      ],
+      "today": {
+        "readings": 139,
+        "minorRun": 139,
+        "incidentRun": 0,
+        "worst": "minor"
+      },
+      "noSource": false
+    },
+    "BIL_L1": {
+      "severity": "minor",
+      "description": "Outdoor elevator at Santutxu station out of service · Lutxana platform lift out of service · Platform lift at Santutxu towards Etxebarri/Basauri is out of service",
+      "readAt": "2026-12-26T16:25:53+00:00",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
@@ -20,29 +42,7 @@
       ],
       "today": {
         "readings": 138,
-        "minorRun": 138,
-        "incidentRun": 0,
-        "worst": "minor"
-      },
-      "noSource": false
-    },
-    "BIL_L1": {
-      "severity": "minor",
-      "description": "Outdoor elevator at Santutxu station out of service · Lutxana platform lift out of service · Platform lift at Santutxu towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-26T16:20:55+00:00",
-      "seasonPts": 3,
-      "checks": 3,
-      "wins": 0,
-      "draws": 3,
-      "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D"
-      ],
-      "today": {
-        "readings": 137,
-        "minorRun": 44,
+        "minorRun": 45,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -51,7 +51,7 @@
     "BIL_L2": {
       "severity": "minor",
       "description": "Outdoor elevator at Santutxu station out of service · Platform lift at Santutxu towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-26T16:20:55+00:00",
+      "readAt": "2026-12-26T16:25:53+00:00",
       "seasonPts": 3,
       "checks": 3,
       "wins": 0,
@@ -63,8 +63,8 @@
         "D"
       ],
       "today": {
-        "readings": 137,
-        "minorRun": 44,
+        "readings": 138,
+        "minorRun": 45,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -109,7 +109,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-26T16:20:55+00:00",
+      "readAt": "2026-12-26T16:25:53+00:00",
       "seasonPts": 9,
       "checks": 3,
       "wins": 3,
@@ -121,7 +121,7 @@
         "W"
       ],
       "today": {
-        "readings": 131,
+        "readings": 132,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -131,7 +131,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-26T16:20:55+00:00",
+      "readAt": "2026-12-26T16:25:53+00:00",
       "seasonPts": 9,
       "checks": 3,
       "wins": 3,
@@ -143,7 +143,7 @@
         "W"
       ],
       "today": {
-        "readings": 138,
+        "readings": 139,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -154,10 +154,10 @@
   "lastMonth": null,
   "memory": {
     "sevilla": {
-      "turns": 560,
+      "turns": 561,
       "stations": {
         "CA": {
-          "at": "2026-12-26T14:51:14+00:00",
+          "at": "2026-12-26T16:25:53+00:00",
           "devices": 4,
           "broken": [],
           "confirmed": []
