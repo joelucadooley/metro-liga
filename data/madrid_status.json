@@ -1,292 +1,305 @@
 {
   "format": 2,
-  "updated": "2026-12-26T22:55:46+00:00",
+  "updated": "2026-12-26T23:01:23+00:00",
   "month": "2026-12",
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "Plaza de Castilla: lifts, escalators, walkways out of service · Sol: escalators out of service · Pacífico: escalators out of service · +1 more station",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "description": "Plaza de Castilla: lifts, escalators, walkways out of service · Pacífico: escalators out of service · Buenos Aires: escalators out of service",
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "minor",
-      "description": "Alsacia: escalators out of service · La Elipa: escalators out of service · Príncipe de Vergara: lifts out of service · +1 more station",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "description": "Alsacia: escalators out of service · La Elipa: escalators out of service · Príncipe de Vergara: lifts out of service",
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L3": {
       "severity": "minor",
-      "description": "San Cristóbal: lifts out of service · Ciudad de los Ángeles: escalators out of service · Sol: escalators out of service · +3 more stations",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 2,
-      "checks": 3,
+      "description": "San Cristóbal: lifts out of service · Ciudad de los Ángeles: escalators out of service · Plaza de España: escalators out of service · +2 more stations",
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 3,
+      "checks": 4,
       "wins": 0,
-      "draws": 2,
+      "draws": 3,
       "losses": 1,
       "recentForm": [
         "D",
         "L",
+        "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L4": {
       "severity": "minor",
       "description": "Argüelles: lifts, escalators out of service · Alonso Martínez: escalators out of service · Esperanza: escalators out of service · +2 more stations",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L5": {
       "severity": "minor",
       "description": "Torre Arias: escalators out of service · Alonso Martínez: escalators out of service",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L6": {
       "severity": "incident",
       "description": "Service on Line 6 is suspended between Ciudad Universitaria and Plaza Elíptica stations, in both directions, due to automation works.",
-      "readAt": "2026-12-26T22:55:46+00:00",
+      "readAt": "2026-12-26T23:01:23+00:00",
       "seasonPts": 2,
-      "checks": 3,
+      "checks": 4,
       "wins": 0,
       "draws": 2,
-      "losses": 1,
+      "losses": 2,
       "recentForm": [
         "L",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 218,
-        "incidentRun": 218,
-        "worst": "incident"
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
       },
       "noSource": false
     },
     "L7": {
       "severity": "minor",
-      "description": "San Fernando: lifts out of service · Barrio del Puerto: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · +8 more stations",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "description": "San Fernando: lifts out of service · Barrio del Puerto: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · +7 more stations",
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L8": {
       "severity": "minor",
       "description": "Nuevos Ministerios: lifts, escalators out of service · Pinar del Rey: lifts out of service · Mar de Cristal: lifts out of service · +1 more station",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9": {
       "severity": "minor",
       "description": "Barrio del Pilar: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · Príncipe de Vergara: lifts out of service · +3 more stations",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L10": {
       "severity": "incident",
       "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2026-12-26T22:55:46+00:00",
+      "readAt": "2026-12-26T23:01:23+00:00",
       "seasonPts": 0,
-      "checks": 3,
+      "checks": 4,
       "wins": 0,
       "draws": 0,
-      "losses": 3,
+      "losses": 4,
       "recentForm": [
+        "L",
         "L",
         "L",
         "L"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 218,
-        "incidentRun": 218,
-        "worst": "incident"
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
       },
       "noSource": false
     },
     "L11": {
       "severity": "minor",
       "description": "Plaza Elíptica: escalators out of service",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L12": {
       "severity": "minor",
       "description": "Puerta del Sur: escalators out of service · Pradillo: escalators out of service · Loranca: lifts, escalators out of service · +4 more stations",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "R": {
       "severity": "minor",
       "description": "Príncipe Pío: lifts out of service",
-      "readAt": "2026-12-26T22:55:46+00:00",
-      "seasonPts": 3,
-      "checks": 3,
+      "readAt": "2026-12-26T23:01:23+00:00",
+      "seasonPts": 4,
+      "checks": 4,
       "wins": 0,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
+        "D",
         "D",
         "D",
         "D"
       ],
       "today": {
-        "readings": 218,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     }
