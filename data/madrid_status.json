@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-27T05:01:28+00:00",
+  "updated": "2026-12-27T05:05:47+00:00",
   "month": "2026-12",
   "day": "2026-12-27",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -20,7 +20,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -30,7 +30,7 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -43,7 +43,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -53,7 +53,7 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 3,
       "checks": 4,
       "wins": 0,
@@ -66,7 +66,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -76,7 +76,7 @@
     "L4": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -89,7 +89,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -99,7 +99,7 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -112,7 +112,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -122,7 +122,7 @@
     "L6": {
       "severity": "incident",
       "description": "Service on Line 6 is suspended between Ciudad Universitaria and Plaza Elíptica stations, in both directions, due to automation works.",
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 2,
       "checks": 4,
       "wins": 0,
@@ -135,17 +135,17 @@
         "L"
       ],
       "today": {
-        "readings": 1,
-        "minorRun": 1,
-        "incidentRun": 1,
-        "worst": "clear"
+        "readings": 2,
+        "minorRun": 2,
+        "incidentRun": 2,
+        "worst": "incident"
       },
       "noSource": false
     },
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -158,7 +158,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -168,7 +168,7 @@
     "L8": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -181,7 +181,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -191,7 +191,7 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -204,7 +204,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -214,7 +214,7 @@
     "L10": {
       "severity": "incident",
       "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 0,
       "checks": 4,
       "wins": 0,
@@ -227,17 +227,17 @@
         "L"
       ],
       "today": {
-        "readings": 1,
-        "minorRun": 1,
-        "incidentRun": 1,
-        "worst": "clear"
+        "readings": 2,
+        "minorRun": 2,
+        "incidentRun": 2,
+        "worst": "incident"
       },
       "noSource": false
     },
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -250,7 +250,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -260,7 +260,7 @@
     "L12": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -273,7 +273,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -283,7 +283,7 @@
     "R": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-27T05:01:28+00:00",
+      "readAt": "2026-12-27T05:05:47+00:00",
       "seasonPts": 4,
       "checks": 4,
       "wins": 0,
@@ -296,7 +296,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
