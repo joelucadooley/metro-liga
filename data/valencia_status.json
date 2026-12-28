@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-28T13:31:16+00:00",
+  "updated": "2026-12-28T13:35:53+00:00",
   "month": "2026-12",
   "day": "2026-12-28",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · L'Alcúdia: lift out of service (Andén destino Bétera / Seminari CEU)",
-      "readAt": "2026-12-28T13:31:16+00:00",
+      "readAt": "2026-12-28T13:35:53+00:00",
       "seasonPts": 5,
       "checks": 5,
       "wins": 0,
@@ -21,8 +21,8 @@
         "D"
       ],
       "today": {
-        "readings": 103,
-        "minorRun": 103,
+        "readings": 104,
+        "minorRun": 104,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -31,7 +31,7 @@
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16)",
-      "readAt": "2026-12-28T13:31:16+00:00",
+      "readAt": "2026-12-28T13:35:53+00:00",
       "seasonPts": 5,
       "checks": 5,
       "wins": 0,
@@ -45,8 +45,8 @@
         "D"
       ],
       "today": {
-        "readings": 103,
-        "minorRun": 103,
+        "readings": 104,
+        "minorRun": 104,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -55,7 +55,7 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T13:31:16+00:00",
+      "readAt": "2026-12-28T13:35:53+00:00",
       "seasonPts": 9,
       "checks": 5,
       "wins": 2,
@@ -69,7 +69,7 @@
         "D"
       ],
       "today": {
-        "readings": 103,
+        "readings": 104,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -79,7 +79,7 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T13:31:16+00:00",
+      "readAt": "2026-12-28T13:35:53+00:00",
       "seasonPts": 9,
       "checks": 5,
       "wins": 2,
@@ -93,7 +93,7 @@
         "D"
       ],
       "today": {
-        "readings": 103,
+        "readings": 104,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
@@ -103,7 +103,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T13:31:16+00:00",
+      "readAt": "2026-12-28T13:35:53+00:00",
       "seasonPts": 9,
       "checks": 5,
       "wins": 2,
@@ -117,7 +117,7 @@
         "D"
       ],
       "today": {
-        "readings": 103,
+        "readings": 104,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
@@ -127,7 +127,7 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T13:31:16+00:00",
+      "readAt": "2026-12-28T13:35:53+00:00",
       "seasonPts": 9,
       "checks": 5,
       "wins": 2,
@@ -141,7 +141,7 @@
         "D"
       ],
       "today": {
-        "readings": 103,
+        "readings": 104,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
