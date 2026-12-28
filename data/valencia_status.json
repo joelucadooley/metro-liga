@@ -1,17 +1,17 @@
 {
   "format": 2,
-  "updated": "2026-12-28T22:55:49+00:00",
+  "updated": "2026-12-28T23:01:43+00:00",
   "month": "2026-12",
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · L'Alcúdia: lift out of service (Andén destino Bétera / Seminari CEU)",
-      "readAt": "2026-12-28T22:55:49+00:00",
-      "seasonPts": 5,
-      "checks": 5,
+      "readAt": "2026-12-28T23:01:43+00:00",
+      "seasonPts": 6,
+      "checks": 6,
       "wins": 0,
-      "draws": 5,
+      "draws": 6,
       "losses": 0,
       "recentForm": [
         "D",
@@ -21,21 +21,21 @@
         "D"
       ],
       "today": {
-        "readings": 215,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16)",
-      "readAt": "2026-12-28T22:55:49+00:00",
-      "seasonPts": 5,
-      "checks": 5,
+      "readAt": "2026-12-28T23:01:43+00:00",
+      "seasonPts": 6,
+      "checks": 6,
       "wins": 0,
-      "draws": 5,
+      "draws": 6,
       "losses": 0,
       "recentForm": [
         "D",
@@ -45,31 +45,31 @@
         "D"
       ],
       "today": {
-        "readings": 215,
-        "minorRun": 215,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T22:55:49+00:00",
-      "seasonPts": 9,
-      "checks": 5,
-      "wins": 2,
+      "readAt": "2026-12-28T23:01:43+00:00",
+      "seasonPts": 12,
+      "checks": 6,
+      "wins": 3,
       "draws": 3,
       "losses": 0,
       "recentForm": [
         "D",
+        "W",
+        "W",
         "D",
-        "W",
-        "W",
-        "D"
+        "W"
       ],
       "today": {
-        "readings": 215,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -79,69 +79,69 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T22:55:49+00:00",
-      "seasonPts": 9,
-      "checks": 5,
+      "readAt": "2026-12-28T23:01:43+00:00",
+      "seasonPts": 10,
+      "checks": 6,
       "wins": 2,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
         "D",
+        "W",
+        "W",
         "D",
-        "W",
-        "W",
         "D"
       ],
       "today": {
-        "readings": 215,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T22:55:49+00:00",
-      "seasonPts": 9,
-      "checks": 5,
+      "readAt": "2026-12-28T23:01:43+00:00",
+      "seasonPts": 10,
+      "checks": 6,
       "wins": 2,
-      "draws": 3,
+      "draws": 4,
       "losses": 0,
       "recentForm": [
-        "D",
         "W",
         "D",
         "W",
+        "D",
         "D"
       ],
       "today": {
-        "readings": 215,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-28T22:55:49+00:00",
-      "seasonPts": 9,
-      "checks": 5,
-      "wins": 2,
+      "readAt": "2026-12-28T23:01:43+00:00",
+      "seasonPts": 12,
+      "checks": 6,
+      "wins": 3,
       "draws": 3,
       "losses": 0,
       "recentForm": [
         "D",
+        "W",
+        "W",
         "D",
-        "W",
-        "W",
-        "D"
+        "W"
       ],
       "today": {
-        "readings": 215,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
