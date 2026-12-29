@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-29T08:31:10+00:00",
+  "updated": "2026-12-29T08:35:52+00:00",
   "month": "2026-12",
   "day": "2026-12-29",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "Prado de San Sebastián: escalator out of service",
-      "readAt": "2026-12-29T08:31:10+00:00",
+      "readAt": "2026-12-29T08:35:52+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -21,8 +21,8 @@
         "D"
       ],
       "today": {
-        "readings": 43,
-        "minorRun": 43,
+        "readings": 44,
+        "minorRun": 44,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -31,7 +31,7 @@
     "BIL_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-29T08:31:10+00:00",
+      "readAt": "2026-12-29T08:35:52+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -45,7 +45,7 @@
         "D"
       ],
       "today": {
-        "readings": 43,
+        "readings": 44,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -55,7 +55,7 @@
     "BIL_L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-29T08:31:10+00:00",
+      "readAt": "2026-12-29T08:35:52+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -69,7 +69,7 @@
         "D"
       ],
       "today": {
-        "readings": 43,
+        "readings": 44,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -115,7 +115,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-29T08:31:10+00:00",
+      "readAt": "2026-12-29T08:35:52+00:00",
       "seasonPts": 18,
       "checks": 6,
       "wins": 6,
@@ -129,7 +129,7 @@
         "W"
       ],
       "today": {
-        "readings": 43,
+        "readings": 44,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -139,7 +139,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-29T08:31:10+00:00",
+      "readAt": "2026-12-29T08:35:52+00:00",
       "seasonPts": 18,
       "checks": 6,
       "wins": 6,
@@ -153,7 +153,7 @@
         "W"
       ],
       "today": {
-        "readings": 43,
+        "readings": 44,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -164,7 +164,7 @@
   "lastMonth": null,
   "memory": {
     "sevilla": {
-      "turns": 971,
+      "turns": 972,
       "stations": {
         "CA": {
           "at": "2026-12-29T07:41:00+00:00",
@@ -237,7 +237,7 @@
           "confirmed": []
         },
         "MA": {
-          "at": "2026-12-28T20:55:50+00:00",
+          "at": "2026-12-29T08:35:52+00:00",
           "devices": 6,
           "broken": [],
           "confirmed": []
