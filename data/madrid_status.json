@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-29T11:55:50+00:00",
+  "updated": "2026-12-29T12:01:20+00:00",
   "month": "2026-12",
   "day": "2026-12-29",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Chamartín: lifts out of service · Plaza de Castilla: lifts, escalators, walkways out of service · Tribunal: lifts out of service · +4 more stations",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -21,8 +21,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -31,7 +31,7 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -45,7 +45,7 @@
         "D"
       ],
       "today": {
-        "readings": 85,
+        "readings": 86,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
@@ -54,8 +54,8 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "San Cristóbal: lifts out of service · Ciudad de los Ángeles: escalators out of service · Plaza de España: escalators out of service · +1 more station",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "description": "San Cristóbal: lifts out of service · Ciudad de los Ángeles: escalators out of service · Palos de la Frontera: lifts out of service · +2 more stations",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 4,
       "checks": 6,
       "wins": 0,
@@ -69,8 +69,8 @@
         "L"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -79,7 +79,7 @@
     "L4": {
       "severity": "minor",
       "description": "Alonso Martínez: escalators out of service · Mar de Cristal: lifts out of service · Hortaleza: escalators out of service",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -93,8 +93,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -103,7 +103,7 @@
     "L5": {
       "severity": "minor",
       "description": "Alonso Martínez: escalators out of service · Campamento: lifts out of service",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -117,8 +117,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -127,7 +127,7 @@
     "L6": {
       "severity": "incident",
       "description": "Service on Line 6 is suspended between Ciudad Universitaria and Plaza Elíptica stations, in both directions, due to automation works.",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 2,
       "checks": 6,
       "wins": 0,
@@ -141,9 +141,9 @@
         "L"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 85,
-        "incidentRun": 85,
+        "readings": 86,
+        "minorRun": 86,
+        "incidentRun": 86,
         "worst": "incident"
       },
       "noSource": false
@@ -151,7 +151,7 @@
     "L7": {
       "severity": "minor",
       "description": "Estadio Metropolitano: escalators out of service · Simancas: escalators out of service · Barrio de la Concepción: escalators out of service · +3 more stations",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -165,8 +165,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -174,8 +174,8 @@
     },
     "L8": {
       "severity": "minor",
-      "description": "Pinar del Rey: lifts out of service · Mar de Cristal: lifts out of service",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "description": "Colombia: escalators out of service · Pinar del Rey: lifts out of service · Mar de Cristal: lifts out of service",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -189,8 +189,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -198,8 +198,8 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "Barrio del Pilar: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · Estrella: escalators out of service · +2 more stations",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "description": "Barrio del Pilar: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · Colombia: escalators out of service · +2 more stations",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -213,8 +213,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -223,7 +223,7 @@
     "L10": {
       "severity": "incident",
       "description": "Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 0,
       "checks": 6,
       "wins": 0,
@@ -237,9 +237,9 @@
         "L"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 85,
-        "incidentRun": 85,
+        "readings": 86,
+        "minorRun": 86,
+        "incidentRun": 86,
         "worst": "incident"
       },
       "noSource": false
@@ -247,7 +247,7 @@
     "L11": {
       "severity": "minor",
       "description": "La Peseta: escalators out of service",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -261,8 +261,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 15,
+        "readings": 86,
+        "minorRun": 16,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -271,7 +271,7 @@
     "L12": {
       "severity": "minor",
       "description": "Puerta del Sur: escalators out of service · Loranca: escalators out of service · Fuenlabrada Central: lifts out of service · +4 more stations",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -285,8 +285,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -295,7 +295,7 @@
     "R": {
       "severity": "minor",
       "description": "Príncipe Pío: lifts out of service",
-      "readAt": "2026-12-29T11:55:50+00:00",
+      "readAt": "2026-12-29T12:01:20+00:00",
       "seasonPts": 6,
       "checks": 6,
       "wins": 0,
@@ -309,8 +309,8 @@
         "D"
       ],
       "today": {
-        "readings": 85,
-        "minorRun": 82,
+        "readings": 86,
+        "minorRun": 83,
         "incidentRun": 0,
         "worst": "minor"
       },
