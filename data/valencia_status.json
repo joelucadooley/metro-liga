@@ -1,17 +1,17 @@
 {
   "format": 2,
-  "updated": "2026-12-30T22:51:11+00:00",
+  "updated": "2026-12-30T23:06:10+00:00",
   "month": "2026-12",
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · Jesús: lift out of service (Acceso C/ Mora de Rubielos, 7 y andenes)",
-      "readAt": "2026-12-30T22:51:11+00:00",
-      "seasonPts": 7,
-      "checks": 7,
+      "readAt": "2026-12-30T23:06:10+00:00",
+      "seasonPts": 8,
+      "checks": 8,
       "wins": 0,
-      "draws": 7,
+      "draws": 8,
       "losses": 0,
       "recentForm": [
         "D",
@@ -21,21 +21,21 @@
         "D"
       ],
       "today": {
-        "readings": 216,
-        "minorRun": 216,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · Jesús: lift out of service (Acceso C/ Mora de Rubielos, 7 y andenes)",
-      "readAt": "2026-12-30T22:51:11+00:00",
-      "seasonPts": 7,
-      "checks": 7,
+      "readAt": "2026-12-30T23:06:10+00:00",
+      "seasonPts": 8,
+      "checks": 8,
       "wins": 0,
-      "draws": 7,
+      "draws": 8,
       "losses": 0,
       "recentForm": [
         "D",
@@ -45,106 +45,106 @@
         "D"
       ],
       "today": {
-        "readings": 216,
-        "minorRun": 216,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-30T22:51:11+00:00",
-      "seasonPts": 13,
-      "checks": 7,
+      "readAt": "2026-12-30T23:06:10+00:00",
+      "seasonPts": 14,
+      "checks": 8,
       "wins": 3,
-      "draws": 4,
+      "draws": 5,
       "losses": 0,
       "recentForm": [
         "W",
-        "W",
         "D",
         "W",
+        "D",
         "D"
       ],
       "today": {
-        "readings": 216,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-30T22:51:11+00:00",
+      "readAt": "2026-12-30T23:06:10+00:00",
       "seasonPts": 11,
-      "checks": 7,
+      "checks": 8,
       "wins": 2,
       "draws": 5,
-      "losses": 0,
+      "losses": 1,
       "recentForm": [
         "W",
-        "W",
         "D",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "today": {
-        "readings": 216,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "incident"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L7": {
       "severity": "minor",
       "description": "Jesús: lift out of service (Acceso C/ Mora de Rubielos, 7 y andenes)",
-      "readAt": "2026-12-30T22:51:11+00:00",
+      "readAt": "2026-12-30T23:06:10+00:00",
       "seasonPts": 11,
-      "checks": 7,
+      "checks": 8,
       "wins": 2,
       "draws": 5,
-      "losses": 0,
+      "losses": 1,
       "recentForm": [
-        "D",
         "W",
         "D",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "today": {
-        "readings": 216,
-        "minorRun": 98,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "incident"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-30T22:51:11+00:00",
-      "seasonPts": 13,
-      "checks": 7,
+      "readAt": "2026-12-30T23:06:10+00:00",
+      "seasonPts": 14,
+      "checks": 8,
       "wins": 3,
-      "draws": 4,
+      "draws": 5,
       "losses": 0,
       "recentForm": [
         "W",
-        "W",
         "D",
         "W",
+        "D",
         "D"
       ],
       "today": {
-        "readings": 216,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     }
