@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-30T22:25:50+00:00",
+  "updated": "2026-12-30T22:31:24+00:00",
   "month": "2026-12",
   "day": "2026-12-30",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · Jesús: lift out of service (Acceso C/ Mora de Rubielos, 7 y andenes)",
-      "readAt": "2026-12-30T22:25:50+00:00",
+      "readAt": "2026-12-30T22:31:24+00:00",
       "seasonPts": 7,
       "checks": 7,
       "wins": 0,
@@ -21,8 +21,8 @@
         "D"
       ],
       "today": {
-        "readings": 211,
-        "minorRun": 211,
+        "readings": 212,
+        "minorRun": 212,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -31,7 +31,7 @@
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16) · Jesús: lift out of service (Acceso C/ Mora de Rubielos, 7 y andenes)",
-      "readAt": "2026-12-30T22:25:50+00:00",
+      "readAt": "2026-12-30T22:31:24+00:00",
       "seasonPts": 7,
       "checks": 7,
       "wins": 0,
@@ -45,17 +45,17 @@
         "D"
       ],
       "today": {
-        "readings": 211,
-        "minorRun": 211,
+        "readings": 212,
+        "minorRun": 212,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "L3": {
-      "severity": "minor",
-      "description": "Alameda: lift out of service (Andén destino Marítim)",
-      "readAt": "2026-12-30T22:25:50+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-30T22:31:24+00:00",
       "seasonPts": 13,
       "checks": 7,
       "wins": 3,
@@ -69,17 +69,17 @@
         "D"
       ],
       "today": {
-        "readings": 211,
-        "minorRun": 93,
+        "readings": 212,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "L5": {
-      "severity": "minor",
-      "description": "Alameda: lift out of service (Andén destino Marítim)",
-      "readAt": "2026-12-30T22:25:50+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-30T22:31:24+00:00",
       "seasonPts": 11,
       "checks": 7,
       "wins": 2,
@@ -93,8 +93,8 @@
         "D"
       ],
       "today": {
-        "readings": 211,
-        "minorRun": 93,
+        "readings": 212,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "incident"
       },
@@ -102,8 +102,8 @@
     },
     "L7": {
       "severity": "minor",
-      "description": "Alameda: lift out of service (Andén destino Marítim) · Jesús: lift out of service (Acceso C/ Mora de Rubielos, 7 y andenes)",
-      "readAt": "2026-12-30T22:25:50+00:00",
+      "description": "Jesús: lift out of service (Acceso C/ Mora de Rubielos, 7 y andenes)",
+      "readAt": "2026-12-30T22:31:24+00:00",
       "seasonPts": 11,
       "checks": 7,
       "wins": 2,
@@ -117,17 +117,17 @@
         "D"
       ],
       "today": {
-        "readings": 211,
-        "minorRun": 93,
+        "readings": 212,
+        "minorRun": 94,
         "incidentRun": 0,
         "worst": "incident"
       },
       "noSource": false
     },
     "L9": {
-      "severity": "minor",
-      "description": "Alameda: lift out of service (Andén destino Marítim)",
-      "readAt": "2026-12-30T22:25:50+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-30T22:31:24+00:00",
       "seasonPts": 13,
       "checks": 7,
       "wins": 3,
@@ -141,8 +141,8 @@
         "D"
       ],
       "today": {
-        "readings": 211,
-        "minorRun": 93,
+        "readings": 212,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
       },
