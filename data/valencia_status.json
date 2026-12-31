@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-31T08:35:46+00:00",
+  "updated": "2026-12-31T08:40:59+00:00",
   "month": "2026-12",
   "day": "2026-12-31",
   "lines": {
     "L1": {
       "severity": "incident",
       "description": "Per vehicle interceptant la via, els trens amb destinació Seminari-CEU i Bétera circulen per la via 4 de Picassent.",
-      "readAt": "2026-12-31T08:35:46+00:00",
+      "readAt": "2026-12-31T08:40:59+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -21,9 +21,9 @@
         "D"
       ],
       "today": {
-        "readings": 44,
-        "minorRun": 44,
-        "incidentRun": 3,
+        "readings": 45,
+        "minorRun": 45,
+        "incidentRun": 4,
         "worst": "incident"
       },
       "noSource": false
@@ -31,7 +31,7 @@
     "L2": {
       "severity": "minor",
       "description": "Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 35) · Beniferri: lift out of service (Acceso Av de las Cortes Valencianas, 16)",
-      "readAt": "2026-12-31T08:35:46+00:00",
+      "readAt": "2026-12-31T08:40:59+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -45,8 +45,8 @@
         "D"
       ],
       "today": {
-        "readings": 44,
-        "minorRun": 44,
+        "readings": 45,
+        "minorRun": 45,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -55,7 +55,7 @@
     "L3": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T08:35:46+00:00",
+      "readAt": "2026-12-31T08:40:59+00:00",
       "seasonPts": 14,
       "checks": 8,
       "wins": 3,
@@ -69,7 +69,7 @@
         "D"
       ],
       "today": {
-        "readings": 44,
+        "readings": 45,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -79,7 +79,7 @@
     "L5": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T08:35:46+00:00",
+      "readAt": "2026-12-31T08:40:59+00:00",
       "seasonPts": 11,
       "checks": 8,
       "wins": 2,
@@ -93,7 +93,7 @@
         "L"
       ],
       "today": {
-        "readings": 44,
+        "readings": 45,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -103,7 +103,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T08:35:46+00:00",
+      "readAt": "2026-12-31T08:40:59+00:00",
       "seasonPts": 11,
       "checks": 8,
       "wins": 2,
@@ -117,7 +117,7 @@
         "L"
       ],
       "today": {
-        "readings": 44,
+        "readings": 45,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -127,7 +127,7 @@
     "L9": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T08:35:46+00:00",
+      "readAt": "2026-12-31T08:40:59+00:00",
       "seasonPts": 14,
       "checks": 8,
       "wins": 3,
@@ -141,7 +141,7 @@
         "D"
       ],
       "today": {
-        "readings": 44,
+        "readings": 45,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
