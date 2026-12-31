@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-31T16:31:07+00:00",
+  "updated": "2026-12-31T16:35:49+00:00",
   "month": "2026-12",
   "day": "2026-12-31",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T16:31:07+00:00",
+      "readAt": "2026-12-31T16:35:49+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -21,7 +21,7 @@
         "D"
       ],
       "today": {
-        "readings": 140,
+        "readings": 141,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "incident"
@@ -31,7 +31,7 @@
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T16:31:07+00:00",
+      "readAt": "2026-12-31T16:35:49+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -45,7 +45,7 @@
         "D"
       ],
       "today": {
-        "readings": 140,
+        "readings": 141,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
@@ -54,8 +54,8 @@
     },
     "L3": {
       "severity": "minor",
-      "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria) · Faitanar: lift out of service",
-      "readAt": "2026-12-31T16:31:07+00:00",
+      "description": "Faitanar: lift out of service",
+      "readAt": "2026-12-31T16:35:49+00:00",
       "seasonPts": 14,
       "checks": 8,
       "wins": 3,
@@ -69,8 +69,8 @@
         "D"
       ],
       "today": {
-        "readings": 140,
-        "minorRun": 65,
+        "readings": 141,
+        "minorRun": 66,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -78,8 +78,8 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria) · Faitanar: lift out of service",
-      "readAt": "2026-12-31T16:31:07+00:00",
+      "description": "Faitanar: lift out of service",
+      "readAt": "2026-12-31T16:35:49+00:00",
       "seasonPts": 11,
       "checks": 8,
       "wins": 2,
@@ -93,17 +93,17 @@
         "L"
       ],
       "today": {
-        "readings": 140,
-        "minorRun": 65,
+        "readings": 141,
+        "minorRun": 66,
         "incidentRun": 0,
         "worst": "minor"
       },
       "noSource": false
     },
     "L7": {
-      "severity": "minor",
-      "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria)",
-      "readAt": "2026-12-31T16:31:07+00:00",
+      "severity": "clear",
+      "description": null,
+      "readAt": "2026-12-31T16:35:49+00:00",
       "seasonPts": 11,
       "checks": 8,
       "wins": 2,
@@ -117,8 +117,8 @@
         "L"
       ],
       "today": {
-        "readings": 140,
-        "minorRun": 65,
+        "readings": 141,
+        "minorRun": 0,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -126,8 +126,8 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria) · Faitanar: lift out of service",
-      "readAt": "2026-12-31T16:31:07+00:00",
+      "description": "Faitanar: lift out of service",
+      "readAt": "2026-12-31T16:35:49+00:00",
       "seasonPts": 14,
       "checks": 8,
       "wins": 3,
@@ -141,8 +141,8 @@
         "D"
       ],
       "today": {
-        "readings": 140,
-        "minorRun": 65,
+        "readings": 141,
+        "minorRun": 66,
         "incidentRun": 0,
         "worst": "minor"
       },
