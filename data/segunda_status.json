@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-31T05:01:25+00:00",
+  "updated": "2026-12-31T05:05:57+00:00",
   "month": "2026-12",
   "day": "2026-12-31",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "1º de Mayo: lift out of service",
-      "readAt": "2026-12-31T05:01:25+00:00",
+      "readAt": "2026-12-31T05:05:57+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -21,17 +21,17 @@
         "D"
       ],
       "today": {
-        "readings": 1,
-        "minorRun": 1,
+        "readings": 2,
+        "minorRun": 2,
         "incidentRun": 0,
-        "worst": "clear"
+        "worst": "minor"
       },
       "noSource": false
     },
     "BIL_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T05:01:25+00:00",
+      "readAt": "2026-12-31T05:05:57+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -45,7 +45,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -55,7 +55,7 @@
     "BIL_L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T05:01:25+00:00",
+      "readAt": "2026-12-31T05:05:57+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -69,7 +69,7 @@
         "D"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -115,7 +115,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T05:01:25+00:00",
+      "readAt": "2026-12-31T05:05:57+00:00",
       "seasonPts": 24,
       "checks": 8,
       "wins": 8,
@@ -129,7 +129,7 @@
         "W"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -139,7 +139,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T05:01:25+00:00",
+      "readAt": "2026-12-31T05:05:57+00:00",
       "seasonPts": 24,
       "checks": 8,
       "wins": 8,
@@ -153,7 +153,7 @@
         "W"
       ],
       "today": {
-        "readings": 1,
+        "readings": 2,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
