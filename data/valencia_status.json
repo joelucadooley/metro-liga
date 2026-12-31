@@ -1,155 +1,159 @@
 {
   "format": 2,
-  "updated": "2026-12-31T22:55:45+00:00",
-  "month": "2026-12",
-  "day": "2026-12-31",
+  "updated": "2026-12-31T23:01:27+00:00",
+  "month": "2027-01",
+  "day": "2027-01-01",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "incident"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L3": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 14,
-      "checks": 8,
-      "wins": 3,
-      "draws": 5,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "D",
-        "W",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 94,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L5": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 11,
-      "checks": 8,
-      "wins": 2,
-      "draws": 5,
-      "losses": 1,
-      "recentForm": [
-        "W",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 94,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 11,
-      "checks": 8,
-      "wins": 2,
-      "draws": 5,
-      "losses": 1,
-      "recentForm": [
-        "W",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 14,
-      "checks": 8,
-      "wins": 3,
-      "draws": 5,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "D",
-        "W",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 94,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     }
   },
-  "lastMonth": null,
+  "lastMonth": {
+    "month": "2026-12",
+    "lines": {
+      "L1": {
+        "seasonPts": 8,
+        "wins": 0,
+        "draws": 8,
+        "losses": 1
+      },
+      "L2": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L3": {
+        "seasonPts": 15,
+        "wins": 3,
+        "draws": 6,
+        "losses": 0
+      },
+      "L5": {
+        "seasonPts": 12,
+        "wins": 2,
+        "draws": 6,
+        "losses": 1
+      },
+      "L7": {
+        "seasonPts": 12,
+        "wins": 2,
+        "draws": 6,
+        "losses": 1
+      },
+      "L9": {
+        "seasonPts": 15,
+        "wins": 3,
+        "draws": 6,
+        "losses": 0
+      }
+    }
+  },
   "memory": {
     "valencia": {}
   }

@@ -1,51 +1,39 @@
 {
   "format": 2,
-  "updated": "2026-12-31T22:55:45+00:00",
-  "month": "2026-12",
-  "day": "2026-12-31",
+  "updated": "2026-12-31T23:01:27+00:00",
+  "month": "2027-01",
+  "day": "2027-01-01",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Espanya: Enllaç tancat a l'estació Espanya entre les línies L1, L3 · Plaça de Sants: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 163,
-        "minorRun": 163,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 21,
-      "checks": 8,
-      "wins": 7,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
-      "losses": 1,
-      "recentForm": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 163,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -55,117 +43,87 @@
     "L3": {
       "severity": "minor",
       "description": "Tarragona: Vestíbul València de Tarragona a L3 tancat · Poble Sec: Vestíbul Parlament de Poble Sec a L3 tancat · +2 more stations",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 7,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 7,
-      "losses": 1,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "L",
-        "D"
-      ],
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 163,
-        "minorRun": 163,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L4": {
       "severity": "minor",
       "description": "Verdaguer: Until 01/02/2027, the escalator from the platform direction La Pau to the lobby of the Verdaguer station (L4) temporarily out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 6,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 6,
-      "losses": 2,
-      "recentForm": [
-        "D",
-        "D",
-        "L",
-        "D",
-        "D"
-      ],
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 163,
-        "minorRun": 163,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L5": {
       "severity": "minor",
       "description": "Badal: Until 12/01/2027, the escalator that connects the main hall of Carrer de Sants with the lower hall, at Badal station will be out of service due to maintenance work · Plaça de Sants: Until approximately March 27, 2027, the passageway between L1 and L5 at Plaça de Sants station will be closed due to improvement work",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 163,
-        "minorRun": 163,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9N": {
       "severity": "minor",
       "description": "Can Peixauet: Starting November 30th and for approximately 5 weeks, the elevator at Can Peixauet station — which provides access to the outside from the main hall —will be out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 163,
-        "minorRun": 163,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9S": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 24,
-      "checks": 8,
-      "wins": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 163,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -175,21 +133,15 @@
     "L10N": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 24,
-      "checks": 8,
-      "wins": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 163,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -199,21 +151,15 @@
     "L10S": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 24,
-      "checks": 8,
-      "wins": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 163,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -223,21 +169,15 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 24,
-      "checks": 8,
-      "wins": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 163,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -245,7 +185,71 @@
       "noSource": false
     }
   },
-  "lastMonth": null,
+  "lastMonth": {
+    "month": "2026-12",
+    "lines": {
+      "L1": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L2": {
+        "seasonPts": 24,
+        "wins": 8,
+        "draws": 0,
+        "losses": 1
+      },
+      "L3": {
+        "seasonPts": 8,
+        "wins": 0,
+        "draws": 8,
+        "losses": 1
+      },
+      "L4": {
+        "seasonPts": 7,
+        "wins": 0,
+        "draws": 7,
+        "losses": 2
+      },
+      "L5": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L9N": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L9S": {
+        "seasonPts": 27,
+        "wins": 9,
+        "draws": 0,
+        "losses": 0
+      },
+      "L10N": {
+        "seasonPts": 27,
+        "wins": 9,
+        "draws": 0,
+        "losses": 0
+      },
+      "L10S": {
+        "seasonPts": 27,
+        "wins": 9,
+        "draws": 0,
+        "losses": 0
+      },
+      "L11": {
+        "seasonPts": 27,
+        "wins": 9,
+        "draws": 0,
+        "losses": 0
+      }
+    }
+  },
   "memory": {
     "barcelona": {}
   }

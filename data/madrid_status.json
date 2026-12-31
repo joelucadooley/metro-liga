@@ -1,323 +1,327 @@
 {
   "format": 2,
-  "updated": "2026-12-31T22:55:45+00:00",
-  "month": "2026-12",
-  "day": "2026-12-31",
+  "updated": "2026-12-31T23:01:27+00:00",
+  "month": "2027-01",
+  "day": "2027-01-01",
   "lines": {
     "L1": {
       "severity": "incident",
       "description": "Sol station is closed by order of the police.",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 7,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 7,
-      "losses": 1,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 169,
-        "incidentRun": 24,
-        "worst": "incident"
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "incident",
       "description": "Sol station is closed by order of the police.",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 7,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 7,
-      "losses": 1,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 24,
-        "incidentRun": 24,
-        "worst": "incident"
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
       },
       "noSource": false
     },
     "L3": {
       "severity": "incident",
       "description": "Sol station is closed by order of the police.",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 5,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 5,
-      "losses": 3,
-      "recentForm": [
-        "D",
-        "D",
-        "L",
-        "D",
-        "L"
-      ],
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 169,
-        "incidentRun": 24,
-        "worst": "incident"
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
       },
       "noSource": false
     },
     "L4": {
       "severity": "minor",
       "description": "Alonso Martínez: escalators out of service · Hortaleza: escalators out of service · Manoteras: lifts out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 166,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L5": {
       "severity": "minor",
       "description": "Pueblo Nuevo: walkways out of service · Núñez de Balboa: escalators, walkways out of service · Alonso Martínez: escalators out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 7,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 7,
-      "losses": 1,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 166,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L6": {
       "severity": "incident",
       "description": "Service on Line 6 is suspended between Ciudad Universitaria and Plaza Elíptica stations, in both directions, due to automation works.",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 2,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 2,
-      "losses": 6,
-      "recentForm": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
+      "draws": 0,
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 169,
-        "incidentRun": 169,
-        "worst": "incident"
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
       },
       "noSource": false
     },
     "L7": {
       "severity": "minor",
-      "description": "San Fernando: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · Simancas: escalators out of service · +5 more stations",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "description": "San Fernando: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · Simancas: escalators out of service · +6 more stations",
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 166,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L8": {
       "severity": "minor",
-      "description": "Nuevos Ministerios: escalators, walkways, rampa out of service · Pinar del Rey: lifts out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "description": "Nuevos Ministerios: lifts, escalators, walkways, rampa out of service · Pinar del Rey: lifts out of service",
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 166,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9": {
       "severity": "minor",
       "description": "Mirasierra: escalators out of service · Barrio del Pilar: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · +5 more stations",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 166,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L10": {
       "severity": "incident",
       "description": "Traffic suspended on Línea 10 between Cuatro Vientos and Joaquín Vilumbrales stations, in both directions due to incident on train for estimated duration of more than 15 minutes",
-      "readAt": "2026-12-31T22:55:45+00:00",
+      "readAt": "2026-12-31T23:01:27+00:00",
       "seasonPts": 0,
-      "checks": 8,
+      "checks": 0,
       "wins": 0,
       "draws": 0,
-      "losses": 8,
-      "recentForm": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
+      "losses": 0,
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 169,
-        "incidentRun": 169,
-        "worst": "incident"
+        "readings": 0,
+        "minorRun": 0,
+        "incidentRun": 0,
+        "worst": "clear"
       },
       "noSource": false
     },
     "L11": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "severity": "minor",
+      "description": "Plaza Elíptica: escalators out of service",
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L12": {
       "severity": "minor",
       "description": "Puerta del Sur: escalators out of service · Fuenlabrada Central: lifts out of service · Parque de los Estados: escalators out of service · +2 more stations",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 166,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "R": {
       "severity": "minor",
       "description": "Príncipe Pío: lifts out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 166,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     }
   },
-  "lastMonth": null,
+  "lastMonth": {
+    "month": "2026-12",
+    "lines": {
+      "L1": {
+        "seasonPts": 7,
+        "wins": 0,
+        "draws": 7,
+        "losses": 2
+      },
+      "L2": {
+        "seasonPts": 7,
+        "wins": 0,
+        "draws": 7,
+        "losses": 2
+      },
+      "L3": {
+        "seasonPts": 5,
+        "wins": 0,
+        "draws": 5,
+        "losses": 4
+      },
+      "L4": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L5": {
+        "seasonPts": 8,
+        "wins": 0,
+        "draws": 8,
+        "losses": 1
+      },
+      "L6": {
+        "seasonPts": 2,
+        "wins": 0,
+        "draws": 2,
+        "losses": 7
+      },
+      "L7": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L8": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L9": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L10": {
+        "seasonPts": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 9
+      },
+      "L11": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "L12": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "R": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      }
+    }
+  },
   "memory": {
     "madrid": {}
   }

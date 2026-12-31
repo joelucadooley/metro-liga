@@ -1,78 +1,60 @@
 {
   "format": 2,
-  "updated": "2026-12-31T22:55:45+00:00",
-  "month": "2026-12",
-  "day": "2026-12-31",
+  "updated": "2026-12-31T23:01:27+00:00",
+  "month": "2027-01",
+  "day": "2027-01-01",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "1º de Mayo: lift out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 169,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "BIL_L1": {
       "severity": "minor",
       "description": "Outdoor elevator at Santutxu station out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 2,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "BIL_L2": {
       "severity": "minor",
       "description": "Outdoor elevator at Santutxu station out of service",
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 8,
-      "checks": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
       "wins": 0,
-      "draws": 8,
+      "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
-        "minorRun": 2,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
@@ -116,20 +98,14 @@
       "severity": "clear",
       "description": null,
       "readAt": "2026-12-31T20:35:45+00:00",
-      "seasonPts": 24,
-      "checks": 8,
-      "wins": 8,
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -139,21 +115,15 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T22:55:45+00:00",
-      "seasonPts": 24,
-      "checks": 8,
-      "wins": 8,
+      "readAt": "2026-12-31T23:01:27+00:00",
+      "seasonPts": 0,
+      "checks": 0,
+      "wins": 0,
       "draws": 0,
       "losses": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
+      "recentForm": [],
       "today": {
-        "readings": 169,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -161,7 +131,53 @@
       "noSource": false
     }
   },
-  "lastMonth": null,
+  "lastMonth": {
+    "month": "2026-12",
+    "lines": {
+      "SVQ_L1": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "BIL_L1": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "BIL_L2": {
+        "seasonPts": 9,
+        "wins": 0,
+        "draws": 9,
+        "losses": 0
+      },
+      "MAL_L1": {
+        "seasonPts": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0
+      },
+      "MAL_L2": {
+        "seasonPts": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0
+      },
+      "GRN_L1": {
+        "seasonPts": 27,
+        "wins": 9,
+        "draws": 0,
+        "losses": 0
+      },
+      "PMI_M1": {
+        "seasonPts": 27,
+        "wins": 9,
+        "draws": 0,
+        "losses": 0
+      }
+    }
+  },
   "memory": {
     "sevilla": {
       "turns": 1435,
