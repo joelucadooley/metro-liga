@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2026-12-31T08:56:04+00:00",
+  "updated": "2026-12-31T09:01:29+00:00",
   "month": "2026-12",
   "day": "2026-12-31",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "1º de Mayo: lift out of service",
-      "readAt": "2026-12-31T08:56:04+00:00",
+      "readAt": "2026-12-31T09:01:29+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -21,8 +21,8 @@
         "D"
       ],
       "today": {
-        "readings": 48,
-        "minorRun": 48,
+        "readings": 49,
+        "minorRun": 49,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -31,7 +31,7 @@
     "BIL_L1": {
       "severity": "minor",
       "description": "Platform lift at Abando towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-31T08:56:04+00:00",
+      "readAt": "2026-12-31T09:01:29+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -45,8 +45,8 @@
         "D"
       ],
       "today": {
-        "readings": 48,
-        "minorRun": 25,
+        "readings": 49,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -55,7 +55,7 @@
     "BIL_L2": {
       "severity": "minor",
       "description": "Platform lift at Abando towards Etxebarri/Basauri is out of service",
-      "readAt": "2026-12-31T08:56:04+00:00",
+      "readAt": "2026-12-31T09:01:29+00:00",
       "seasonPts": 8,
       "checks": 8,
       "wins": 0,
@@ -69,8 +69,8 @@
         "D"
       ],
       "today": {
-        "readings": 48,
-        "minorRun": 25,
+        "readings": 49,
+        "minorRun": 26,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -115,7 +115,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T08:56:04+00:00",
+      "readAt": "2026-12-31T09:01:29+00:00",
       "seasonPts": 24,
       "checks": 8,
       "wins": 8,
@@ -129,7 +129,7 @@
         "W"
       ],
       "today": {
-        "readings": 48,
+        "readings": 49,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -139,7 +139,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2026-12-31T08:56:04+00:00",
+      "readAt": "2026-12-31T09:01:29+00:00",
       "seasonPts": 24,
       "checks": 8,
       "wins": 8,
@@ -153,7 +153,7 @@
         "W"
       ],
       "today": {
-        "readings": 48,
+        "readings": 49,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -164,7 +164,7 @@
   "lastMonth": null,
   "memory": {
     "sevilla": {
-      "turns": 1314,
+      "turns": 1315,
       "stations": {
         "CA": {
           "at": "2026-12-31T07:50:54+00:00",
@@ -255,7 +255,7 @@
           "confirmed": []
         },
         "CO": {
-          "at": "2026-12-31T07:21:05+00:00",
+          "at": "2026-12-31T09:01:29+00:00",
           "devices": 4,
           "broken": [],
           "confirmed": []
