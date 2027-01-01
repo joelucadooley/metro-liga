@@ -1,114 +1,126 @@
 {
   "format": 2,
-  "updated": "2027-01-01T22:55:46+00:00",
+  "updated": "2027-01-01T23:01:24+00:00",
   "month": "2027-01",
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "lines": {
     "L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-01T22:55:46+00:00",
-      "seasonPts": 0,
-      "checks": 0,
+      "readAt": "2027-01-01T23:01:24+00:00",
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
-      "recentForm": [],
+      "recentForm": [
+        "D"
+      ],
       "today": {
-        "readings": 170,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L2": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-01T22:55:46+00:00",
-      "seasonPts": 0,
-      "checks": 0,
+      "readAt": "2027-01-01T23:01:24+00:00",
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
-      "recentForm": [],
+      "recentForm": [
+        "D"
+      ],
       "today": {
-        "readings": 170,
+        "readings": 0,
         "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L3": {
       "severity": "minor",
       "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria)",
-      "readAt": "2027-01-01T22:55:46+00:00",
-      "seasonPts": 0,
-      "checks": 0,
+      "readAt": "2027-01-01T23:01:24+00:00",
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
-      "recentForm": [],
+      "recentForm": [
+        "D"
+      ],
       "today": {
-        "readings": 170,
-        "minorRun": 114,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L5": {
       "severity": "minor",
       "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria)",
-      "readAt": "2027-01-01T22:55:46+00:00",
-      "seasonPts": 0,
-      "checks": 0,
+      "readAt": "2027-01-01T23:01:24+00:00",
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
-      "recentForm": [],
+      "recentForm": [
+        "D"
+      ],
       "today": {
-        "readings": 170,
-        "minorRun": 114,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L7": {
       "severity": "minor",
       "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria)",
-      "readAt": "2027-01-01T22:55:46+00:00",
-      "seasonPts": 0,
-      "checks": 0,
+      "readAt": "2027-01-01T23:01:24+00:00",
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
-      "recentForm": [],
+      "recentForm": [
+        "D"
+      ],
       "today": {
-        "readings": 170,
-        "minorRun": 150,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     },
     "L9": {
       "severity": "minor",
       "description": "Alameda: lift out of service (Acceso Paseo Alameda y andén destino Aeroport/ Riba-roja de Túria)",
-      "readAt": "2027-01-01T22:55:46+00:00",
-      "seasonPts": 0,
-      "checks": 0,
+      "readAt": "2027-01-01T23:01:24+00:00",
+      "seasonPts": 1,
+      "checks": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
-      "recentForm": [],
+      "recentForm": [
+        "D"
+      ],
       "today": {
-        "readings": 170,
-        "minorRun": 114,
+        "readings": 0,
+        "minorRun": 0,
         "incidentRun": 0,
-        "worst": "minor"
+        "worst": "clear"
       },
       "noSource": false
     }
