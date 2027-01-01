@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2027-01-01T05:10:56+00:00",
+  "updated": "2027-01-01T05:15:52+00:00",
   "month": "2027-01",
   "day": "2027-01-01",
   "lines": {
     "L1": {
       "severity": "incident",
       "description": "Sol station is closed by order of the police.",
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -25,7 +25,7 @@
     "L2": {
       "severity": "incident",
       "description": "Sol station is closed by order of the police.",
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -43,7 +43,7 @@
     "L3": {
       "severity": "incident",
       "description": "Sol station is closed by order of the police.",
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -59,9 +59,9 @@
       "noSource": false
     },
     "L4": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Argüelles: lifts out of service · Bilbao: lifts out of service · Alonso Martínez: escalators out of service · +15 more stations",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -77,9 +77,9 @@
       "noSource": false
     },
     "L5": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Alameda de Osuna: lifts out of service · El Capricho: lifts out of service · Canillejas: escalators out of service · +16 more stations",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -97,7 +97,7 @@
     "L6": {
       "severity": "incident",
       "description": "Service on Line 6 is suspended between Ciudad Universitaria and Plaza Elíptica stations, in both directions, due to automation works.",
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -113,9 +113,9 @@
       "noSource": false
     },
     "L7": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Hospital del Henares: lifts out of service · Henares: lifts, escalators out of service · Jarama: lifts, escalators out of service · +28 more stations",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -131,9 +131,9 @@
       "noSource": false
     },
     "L8": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Nuevos Ministerios: lifts, escalators, walkways, rampa out of service · Colombia: lifts, escalators out of service · Pinar del Rey: lifts out of service · +5 more stations",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -149,9 +149,9 @@
       "noSource": false
     },
     "L9": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Paco de Lucía: escalators out of service · Mirasierra: lifts, escalators out of service · Barrio del Pilar: escalators out of service · +19 more stations",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -169,7 +169,7 @@
     "L10": {
       "severity": "incident",
       "description": "Traffic suspended on Línea 10 between Cuatro Vientos and Joaquín Vilumbrales stations, in both directions due to incident on train for estimated duration of more than 15 minutes",
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -185,9 +185,9 @@
       "noSource": false
     },
     "L11": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Plaza Elíptica: lifts, walkways out of service · Abrantes: lifts, escalators out of service · Pan Bendito: lifts, escalators out of service · +4 more stations",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -203,9 +203,9 @@
       "noSource": false
     },
     "L12": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Puerta del Sur: escalators out of service · Parque de Lisboa: lifts out of service · Alcorcón Central: lifts out of service · +19 more stations",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -221,9 +221,9 @@
       "noSource": false
     },
     "R": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T05:10:56+00:00",
+      "severity": "minor",
+      "description": "Ópera: lifts, escalators out of service · Príncipe Pío: lifts out of service",
+      "readAt": "2027-01-01T05:15:52+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
