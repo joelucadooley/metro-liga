@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2027-01-01T00:55:42+00:00",
+  "updated": "2027-01-01T01:01:23+00:00",
   "month": "2027-01",
   "day": "2027-01-01",
   "lines": {
     "L1": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T00:55:42+00:00",
+      "severity": "minor",
+      "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
+      "readAt": "2027-01-01T01:01:23+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -23,9 +23,9 @@
       "noSource": false
     },
     "L2": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T00:55:42+00:00",
+      "severity": "minor",
+      "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
+      "readAt": "2027-01-01T01:01:23+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -41,9 +41,9 @@
       "noSource": false
     },
     "L3": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T00:55:42+00:00",
+      "severity": "minor",
+      "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
+      "readAt": "2027-01-01T01:01:23+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -59,9 +59,9 @@
       "noSource": false
     },
     "L5": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T00:55:42+00:00",
+      "severity": "minor",
+      "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
+      "readAt": "2027-01-01T01:01:23+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -79,7 +79,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-01T00:55:42+00:00",
+      "readAt": "2027-01-01T01:01:23+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -95,9 +95,9 @@
       "noSource": false
     },
     "L9": {
-      "severity": "clear",
-      "description": null,
-      "readAt": "2027-01-01T00:55:42+00:00",
+      "severity": "minor",
+      "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
+      "readAt": "2027-01-01T01:01:23+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
