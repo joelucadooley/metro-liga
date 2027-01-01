@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2027-01-01T08:15:51+00:00",
+  "updated": "2027-01-01T08:20:55+00:00",
   "month": "2027-01",
   "day": "2027-01-01",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Plaza de Castilla: lifts, walkways out of service · Sol: escalators out of service · Atocha: lifts out of service · +1 more station",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -25,7 +25,7 @@
     "L2": {
       "severity": "minor",
       "description": "Sol: escalators out of service",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -43,7 +43,7 @@
     "L3": {
       "severity": "minor",
       "description": "El Casar: escalators out of service · San Cristóbal: lifts out of service · Legazpi: lifts out of service · +3 more stations",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -61,7 +61,7 @@
     "L4": {
       "severity": "minor",
       "description": "Alonso Martínez: escalators out of service · Avenida de América: escalators out of service · Mar de Cristal: escalators out of service · +1 more station",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -79,7 +79,7 @@
     "L5": {
       "severity": "minor",
       "description": "Núñez de Balboa: escalators out of service · Alonso Martínez: escalators out of service · Pirámides: escalators out of service",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -97,7 +97,7 @@
     "L6": {
       "severity": "incident",
       "description": "Service on Line 6 is suspended between Ciudad Universitaria and Plaza Elíptica stations, in both directions, due to automation works.",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -115,7 +115,7 @@
     "L7": {
       "severity": "minor",
       "description": "San Fernando: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · Simancas: escalators out of service · +5 more stations",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -133,7 +133,7 @@
     "L8": {
       "severity": "minor",
       "description": "Nuevos Ministerios: rampa out of service · Pinar del Rey: lifts out of service · Mar de Cristal: escalators out of service",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -151,7 +151,7 @@
     "L9": {
       "severity": "minor",
       "description": "Mirasierra: escalators out of service · Barrio del Pilar: escalators out of service · Plaza de Castilla: lifts, walkways out of service · +5 more stations",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -169,7 +169,7 @@
     "L10": {
       "severity": "incident",
       "description": "Traffic suspended on Línea 10 between Cuatro Vientos and Joaquín Vilumbrales stations, in both directions due to incident on train for estimated duration of more than 15 minutes",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -187,7 +187,7 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -205,7 +205,7 @@
     "L12": {
       "severity": "minor",
       "description": "Puerta del Sur: escalators out of service · Pradillo: lifts out of service · Fuenlabrada Central: lifts out of service · +4 more stations",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -223,7 +223,7 @@
     "R": {
       "severity": "minor",
       "description": "Príncipe Pío: lifts out of service",
-      "readAt": "2027-01-01T08:15:51+00:00",
+      "readAt": "2027-01-01T08:20:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
