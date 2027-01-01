@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2027-01-01T00:40:54+00:00",
+  "updated": "2027-01-01T00:45:55+00:00",
   "month": "2027-01",
   "day": "2027-01-01",
   "lines": {
     "L1": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2027-01-01T00:40:54+00:00",
+      "readAt": "2027-01-01T00:45:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -25,7 +25,7 @@
     "L2": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2027-01-01T00:40:54+00:00",
+      "readAt": "2027-01-01T00:45:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -43,7 +43,7 @@
     "L3": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2027-01-01T00:40:54+00:00",
+      "readAt": "2027-01-01T00:45:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -61,7 +61,7 @@
     "L5": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2027-01-01T00:40:54+00:00",
+      "readAt": "2027-01-01T00:45:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -79,7 +79,7 @@
     "L7": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-01T00:40:54+00:00",
+      "readAt": "2027-01-01T00:45:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
@@ -97,7 +97,7 @@
     "L9": {
       "severity": "minor",
       "description": "Àngel Guimerà: lift out of service (Andén destinos Aeroport / Riba-roja de Túria / Rafelbunyol / Marítim)",
-      "readAt": "2027-01-01T00:40:54+00:00",
+      "readAt": "2027-01-01T00:45:55+00:00",
       "seasonPts": 0,
       "checks": 0,
       "wins": 0,
