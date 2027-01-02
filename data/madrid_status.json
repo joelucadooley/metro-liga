@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2027-01-01T23:55:44+00:00",
+  "updated": "2027-01-02T00:01:19+00:00",
   "month": "2027-01",
   "day": "2027-01-02",
   "lines": {
     "L1": {
       "severity": "minor",
-      "description": "Pinar de Chamartín: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · Gran Vía: lifts out of service · +3 more stations",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "description": "Pinar de Chamartín: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · Atocha: lifts out of service · +2 more stations",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -26,8 +26,8 @@
     },
     "L2": {
       "severity": "minor",
-      "description": "La Almudena: lifts out of service · Goya: lifts out of service · Ópera: lifts out of service",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "description": "La Almudena: lifts out of service · Ópera: lifts out of service",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -47,7 +47,7 @@
     "L3": {
       "severity": "minor",
       "description": "San Cristóbal: lifts out of service · Legazpi: lifts out of service · Plaza de España: escalators out of service · +1 more station",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -66,8 +66,8 @@
     },
     "L4": {
       "severity": "minor",
-      "description": "Alonso Martínez: escalators out of service · Goya: lifts out of service · Hortaleza: escalators out of service · +1 more station",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "description": "Alonso Martínez: escalators out of service · Hortaleza: escalators out of service · Pinar de Chamartín: escalators out of service",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -86,8 +86,8 @@
     },
     "L5": {
       "severity": "minor",
-      "description": "Pueblo Nuevo: walkways out of service · Núñez de Balboa: escalators out of service · Alonso Martínez: escalators out of service · +3 more stations",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "description": "Pueblo Nuevo: walkways out of service · Núñez de Balboa: escalators out of service · Alonso Martínez: escalators out of service · +2 more stations",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -107,7 +107,7 @@
     "L6": {
       "severity": "incident",
       "description": "Service on Line 6 is suspended between Ciudad Universitaria and Plaza Elíptica stations, in both directions, due to automation works.",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 0,
       "checks": 1,
       "wins": 0,
@@ -127,7 +127,7 @@
     "L7": {
       "severity": "minor",
       "description": "San Fernando: lifts out of service · Estadio Metropolitano: lifts, escalators out of service · Simancas: escalators out of service · +4 more stations",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -147,7 +147,7 @@
     "L8": {
       "severity": "minor",
       "description": "Nuevos Ministerios: escalators, rampa out of service · Pinar del Rey: lifts out of service",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -166,8 +166,8 @@
     },
     "L9": {
       "severity": "minor",
-      "description": "Mirasierra: escalators out of service · Barrio del Pilar: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · +4 more stations",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "description": "Mirasierra: escalators out of service · Barrio del Pilar: escalators out of service · Plaza de Castilla: lifts, escalators, walkways out of service · +3 more stations",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -187,7 +187,7 @@
     "L10": {
       "severity": "incident",
       "description": "Traffic suspended on Línea 10 between Nuevos Ministerios and Cuzco stations, in both directions due to modernization works Service suspended on Line 10 between Nuevos Ministerios and Cuzco stations, in both directions, due to renovation and accessibility works at Santiago Bernabéu station.",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 0,
       "checks": 1,
       "wins": 0,
@@ -207,7 +207,7 @@
     "L11": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -226,8 +226,8 @@
     },
     "L12": {
       "severity": "minor",
-      "description": "Puerta del Sur: escalators out of service · Pradillo: escalators out of service · Fuenlabrada Central: lifts out of service · +2 more stations",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "description": "Puerta del Sur: escalators out of service · Pradillo: escalators out of service · Fuenlabrada Central: lifts out of service · +3 more stations",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -247,7 +247,7 @@
     "R": {
       "severity": "minor",
       "description": "Ópera: lifts out of service · Príncipe Pío: lifts, escalators out of service",
-      "readAt": "2027-01-01T23:55:44+00:00",
+      "readAt": "2027-01-02T00:01:19+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
