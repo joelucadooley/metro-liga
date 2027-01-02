@@ -1,13 +1,13 @@
 {
   "format": 2,
-  "updated": "2027-01-02T08:40:54+00:00",
+  "updated": "2027-01-02T08:45:49+00:00",
   "month": "2027-01",
   "day": "2027-01-02",
   "lines": {
     "SVQ_L1": {
       "severity": "minor",
       "description": "1º de Mayo: lift out of service",
-      "readAt": "2027-01-02T08:40:54+00:00",
+      "readAt": "2027-01-02T08:45:49+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -17,8 +17,8 @@
         "D"
       ],
       "today": {
-        "readings": 45,
-        "minorRun": 45,
+        "readings": 46,
+        "minorRun": 46,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -27,7 +27,7 @@
     "BIL_L1": {
       "severity": "minor",
       "description": "The Mamariga access is closed due to funiculars being out of service · Outdoor elevator at Santutxu station out of service",
-      "readAt": "2027-01-02T08:40:54+00:00",
+      "readAt": "2027-01-02T08:45:49+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -37,8 +37,8 @@
         "D"
       ],
       "today": {
-        "readings": 45,
-        "minorRun": 45,
+        "readings": 46,
+        "minorRun": 46,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -47,7 +47,7 @@
     "BIL_L2": {
       "severity": "minor",
       "description": "The Mamariga access is closed due to funiculars being out of service · Outdoor elevator at Santutxu station out of service",
-      "readAt": "2027-01-02T08:40:54+00:00",
+      "readAt": "2027-01-02T08:45:49+00:00",
       "seasonPts": 1,
       "checks": 1,
       "wins": 0,
@@ -57,8 +57,8 @@
         "D"
       ],
       "today": {
-        "readings": 45,
-        "minorRun": 45,
+        "readings": 46,
+        "minorRun": 46,
         "incidentRun": 0,
         "worst": "minor"
       },
@@ -103,7 +103,7 @@
     "GRN_L1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-02T08:40:54+00:00",
+      "readAt": "2027-01-02T08:45:49+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -113,7 +113,7 @@
         "W"
       ],
       "today": {
-        "readings": 38,
+        "readings": 39,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -123,7 +123,7 @@
     "PMI_M1": {
       "severity": "clear",
       "description": null,
-      "readAt": "2027-01-02T08:40:54+00:00",
+      "readAt": "2027-01-02T08:45:49+00:00",
       "seasonPts": 3,
       "checks": 1,
       "wins": 1,
@@ -133,7 +133,7 @@
         "W"
       ],
       "today": {
-        "readings": 45,
+        "readings": 46,
         "minorRun": 0,
         "incidentRun": 0,
         "worst": "clear"
@@ -190,7 +190,7 @@
   },
   "memory": {
     "sevilla": {
-      "turns": 1609,
+      "turns": 1610,
       "stations": {
         "CA": {
           "at": "2027-01-02T08:01:20+00:00",
@@ -247,7 +247,7 @@
           "confirmed": []
         },
         "NE": {
-          "at": "2027-01-02T07:05:46+00:00",
+          "at": "2027-01-02T08:45:49+00:00",
           "devices": 6,
           "broken": [],
           "confirmed": []
